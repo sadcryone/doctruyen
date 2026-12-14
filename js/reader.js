@@ -12,7 +12,7 @@
     ttsRate: 1,
     ttsVoice: "",
     ttsAutoNext: true,
-    currentBookId: "86-vol6",
+    currentBookId: "86-vol8",
     bookProgress: {}, // { [bookId]: { chapterIndex: 0, scrollY: 0 } }
     bookmarks: []     // [{ bookId, chapterIndex, chapterTitle, paraIndex, preview, createdAt }]
   };
@@ -252,14 +252,7 @@
 
     appendFormattedText(p, item.text);
 
-    // Double-click paragraph to toggle bookmark at exact paragraph
-    p.title = "Nhấp đúp để đánh dấu đoạn này";
-    p.addEventListener("dblclick", () => {
-      toggleBookmark(book.id, chIdx, idx, item.text || "");
-      p.classList.add("bookmarked-para");
-      setTimeout(() => p.classList.remove("bookmarked-para"), 1400);
-    });
-
+    // Bookmark by double-click is handled once on #chapterBody (event delegation)
     return p;
   }
 
@@ -452,6 +445,7 @@
     nextTopBtn.disabled = safeIdx === book.chapters.length - 1;
     nextBottomBtn.disabled = safeIdx === book.chapters.length - 1;
     updateBookmarkBtnState(book.id, safeIdx);
+    if (typeof syncBottomBar === "function" && typeof bottomBar !== "undefined") syncBottomBar();
 
     if (opts.paraIndex != null) {
       const target = chapterBody.querySelector(`[data-para-index="${opts.paraIndex}"]`);
@@ -474,7 +468,15 @@
     }
   }
 
-  function switchBook(bookId) {
+  async function switchBook(bookId) {
+    showToast("Đang tải truyện…");
+    try {
+      await window.NOVEL_LIBRARY.loadBook(bookId);
+    } catch (err) {
+      showToast("Không tải được truyện. Kiểm tra kết nối mạng và thử lại.");
+      return;
+    }
+    ttsStop();
     state.currentBookId = bookId;
     saveState();
     const book = getActiveBook();
@@ -591,7 +593,7 @@
 
       const tag = document.createElement("span");
       tag.className = "book-card-tag";
-      tag.textContent = `${(b.chapters || []).length} chương/phần`;
+      tag.textContent = `${window.NOVEL_LIBRARY.chapterCount(b)} chương/phần`;
 
       const title = document.createElement("h3");
       title.className = "book-card-title";
@@ -602,11 +604,12 @@
       desc.textContent = b.description || "";
 
       const prog = getBookProgress(b.id);
-      const curCh = (b.chapters || [])[prog.chapterIndex || 0];
       const actionBtn = document.createElement("button");
       actionBtn.type = "button";
       actionBtn.className = "nav-btn nav-btn-primary";
-      actionBtn.textContent = curCh ? `Đọc tiếp (${curCh.badge})` : "Mở truyện";
+      actionBtn.textContent = (prog.chapterIndex || 0) > 0 || prog.scrollY > 0
+        ? `Đọc tiếp (phần ${(prog.chapterIndex || 0) + 1})`
+        : "Bắt đầu đọc";
       actionBtn.addEventListener("click", () => switchBook(b.id));
 
       info.appendChild(tag);
@@ -801,7 +804,25 @@
     });
   }
 
-  searchInput.addEventListener("input", (e) => runSearch(e.target.value));
+  let searchTimer = null;
+  searchInput.addEventListener("input", (e) => {
+    clearTimeout(searchTimer);
+    const v = e.target.value;
+    searchTimer = setTimeout(() => runSearch(v), 180);
+  });
+
+  // Double-click (or double-tap) a paragraph to bookmark it
+  chapterBody.addEventListener("dblclick", (e) => {
+    const p = e.target.closest("p[data-para-index]");
+    if (!p) return;
+    const book = getActiveBook();
+    const chIdx = getBookProgress(book.id).chapterIndex || 0;
+    const idx = parseInt(p.dataset.paraIndex, 10);
+    const item = (book.chapters[chIdx].content || [])[idx] || {};
+    toggleBookmark(book.id, chIdx, idx, item.text || p.textContent);
+    p.classList.add("bookmarked-para");
+    setTimeout(() => p.classList.remove("bookmarked-para"), 1400);
+  });
 
   // Lightbox Logic
   function openLightboxBySrc(src, showAlt = false) {
@@ -1006,7 +1027,12 @@
       }
     }, 250);
   }
-  window.addEventListener("scroll", updateProgress, { passive: true });
+  let scrollTicking = false;
+  window.addEventListener("scroll", () => {
+    if (scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(() => { scrollTicking = false; updateProgress(); });
+  }, { passive: true });
 
   // ===== Tự đọc (Text-to-Speech) =====
   const synth = window.speechSynthesis;
@@ -1252,7 +1278,6 @@
       document.body.classList.toggle("ui-hidden", dy > 0 && y > 160 && !open);
       lastY = y;
     }
-    syncBottomBar();
   }, { passive: true });
 
   // Tap the text (mobile) to show/hide the bars
@@ -1269,11 +1294,21 @@
   applySettings = function () { origApply(); if (themeMeta) themeMeta.content = THEME_COLORS[state.theme] || "#efe6d2"; };
 
   // Initialize
+  applySettings();
   const initialBook = getActiveBook();
   if (initialBook) {
-    populateNavigation(initialBook);
-    applySettings();
-    const prog = getBookProgress(initialBook.id);
-    loadChapter(prog.chapterIndex || 0, { restoreScroll: true, instant: true });
+    window.NOVEL_LIBRARY.loadBook(initialBook.id)
+      .then(() => {
+        populateNavigation(initialBook);
+        const prog = getBookProgress(initialBook.id);
+        loadChapter(prog.chapterIndex || 0, { restoreScroll: true, instant: true });
+      })
+      .catch(() => {
+        chapterBody.innerHTML = "";
+        const msg = document.createElement("p");
+        msg.className = "loading-note";
+        msg.textContent = "Không tải được truyện. Kiểm tra kết nối mạng rồi tải lại trang.";
+        chapterBody.appendChild(msg);
+      });
   }
 })();

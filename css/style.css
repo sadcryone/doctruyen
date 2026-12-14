@@ -1244,3 +1244,39 @@ body.ui-hidden .top-header { transform: translateY(-110%); }
   .drawer { width: min(22rem, 90vw); padding-bottom: env(safe-area-inset-bottom); }
   .toc-item { min-height: 3rem; }
 }
+
+/* ==========================================================================
+   UX/UI v3 — calm, paper-like reading surface
+   ========================================================================== */
+/* One continuous "paper": page and card share a surface, no boxed card */
+body { background-color: var(--bg-card); }
+.reader-card { background: transparent; border: none; box-shadow: none; border-radius: 0; }
+.top-header { box-shadow: none; }
+.loading-note { text-align: center; color: var(--text-muted); padding: 3rem 0; font-family: var(--font-ui); }
+
+/* Quieter chapter heading */
+.chapter-badge { background: transparent; color: var(--text-muted); padding: 0; letter-spacing: 0.12em; font-size: 0.7rem; }
+.chapter-title { font-weight: 600; letter-spacing: -0.01em; }
+.chapter-header { border-bottom-style: solid; border-bottom-color: var(--border-color); }
+.fig-btn { background: transparent; }
+
+/* Comfortable measure for long reading on wide screens */
+.reader-main { max-width: calc(var(--reader-width) + 3rem); }
+@media (min-width: 900px) { .reader-card { padding: 2.5rem 1.5rem; } }
+
+/* Softer controls */
+.nav-btn-primary { box-shadow: none; }
+.story-figure { background: transparent; border-color: var(--border-color); }
+.modal-box, .settings-panel, .tts-bar { box-shadow: 0 12px 36px -12px rgba(0, 0, 0, 0.28); }
+.book-card { background: var(--bg-card); }
+.book-card:hover { transform: none; }
+
+/* Accessibility */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button:focus:not(:focus-visible) { outline: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .top-header, .bottom-bar, .tts-bar, .chapter-footer-nav, .progress-track { display: none !important; }
+}

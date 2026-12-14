@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -7,9 +8,15 @@
   <title>Thư Viện Đọc Truyện Cá Nhân</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
 </head>
+
 <body data-theme="sepia">
 
   <!-- Reading Progress Bar -->
@@ -22,15 +29,18 @@
     <div class="header-inner">
       <div class="header-left">
         <button id="tocToggleBtn" type="button" class="icon-btn" title="Mục lục, Tranh & Dấu trang">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10" />
           </svg>
           <span class="btn-label">Mục lục</span>
         </button>
 
         <button id="libraryBtn" type="button" class="icon-btn" title="Kệ sách (Chuyển bộ truyện)">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
           </svg>
           <span class="btn-label">Kệ sách</span>
         </button>
@@ -43,40 +53,50 @@
 
       <div class="header-right">
         <button id="searchBtn" type="button" class="icon-btn" title="Tìm kiếm (Ctrl+K)">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
           </svg>
         </button>
 
         <button id="glossaryBtn" type="button" class="icon-btn" title="Hồ sơ Nhân vật & Xưng hô">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
           </svg>
           <span class="btn-label">Nhân vật</span>
         </button>
 
         <button id="prevTopBtn" type="button" class="icon-btn" title="Chương trước">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
           </svg>
         </button>
 
         <button id="nextTopBtn" type="button" class="icon-btn" title="Chương tiếp theo">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
           </svg>
         </button>
 
         <button id="ttsBtn" type="button" class="icon-btn" title="Nghe truyện (tự đọc)">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707A1 1 0 0112 5.586v12.828a1 1 0 01-1.707.707L5.586 15z" />
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707A1 1 0 0112 5.586v12.828a1 1 0 01-1.707.707L5.586 15z" />
           </svg>
           <span class="btn-label">Nghe</span>
         </button>
 
         <button id="settingsToggleBtn" type="button" class="icon-btn" title="Cài đặt hiển thị">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
           </svg>
           <span class="btn-label">Giao diện</span>
@@ -89,61 +109,64 @@
   <!-- Settings Panel (popover on desktop, bottom sheet on mobile) -->
   <div id="settingsBackdrop" class="sheet-backdrop hidden"></div>
   <div id="settingsPanel" class="settings-panel hidden">
-    <div class="sheet-head"><strong>Giao diện đọc</strong><button id="settingsCloseBtn" type="button" class="icon-btn" aria-label="Đóng">✕</button></div>
-      <div class="settings-grid">
-        <div>
-          <span class="setting-label">Màu nền đọc</span>
-          <div class="btn-group btn-group-4">
-            <button type="button" data-set-theme="light" class="pill-btn theme-btn theme-swatch-light">Sáng</button>
-            <button type="button" data-set-theme="sepia" class="pill-btn theme-btn theme-swatch-sepia">Giấy</button>
-            <button type="button" data-set-theme="dark" class="pill-btn theme-btn theme-swatch-dark">Tối</button>
-            <button type="button" data-set-theme="amoled" class="pill-btn theme-btn theme-swatch-amoled">Đêm</button>
-          </div>
-        </div>
-
-        <div>
-          <span class="setting-label">Cỡ chữ (<span id="fontSizeDisplay">18px</span>)</span>
-          <div class="btn-group btn-group-3">
-            <button id="decreaseFontBtn" type="button" class="pill-btn">A-</button>
-            <button id="resetFontBtn" type="button" class="pill-btn">Mặc định</button>
-            <button id="increaseFontBtn" type="button" class="pill-btn">A+</button>
-          </div>
-        </div>
-
-        <div>
-          <span class="setting-label">Độ thoáng dòng</span>
-          <div class="btn-group btn-group-3">
-            <button type="button" data-set-spacing="compact" class="pill-btn spacing-btn">Vừa</button>
-            <button type="button" data-set-spacing="relaxed" class="pill-btn spacing-btn">Thoáng</button>
-            <button type="button" data-set-spacing="spacious" class="pill-btn spacing-btn">Rộng</button>
-          </div>
-        </div>
-
-        <div>
-          <span class="setting-label">Bề rộng khung đọc</span>
-          <div class="btn-group btn-group-3">
-            <button type="button" data-set-width="narrow" class="pill-btn width-btn">Gọn</button>
-            <button type="button" data-set-width="medium" class="pill-btn width-btn">Chuẩn</button>
-            <button type="button" data-set-width="wide" class="pill-btn width-btn">Rộng</button>
-          </div>
-        </div>
-
-        <div>
-          <span class="setting-label">Kiểu chữ</span>
-          <div class="btn-group btn-group-2">
-            <button type="button" data-set-font="serif" class="pill-btn font-btn" style="font-family: 'Lora', Georgia, serif;">Có chân (Tiểu thuyết)</button>
-            <button type="button" data-set-font="sans" class="pill-btn font-btn" style="font-family: 'Inter', sans-serif;">Không chân</button>
-          </div>
-        </div>
-
-        <div>
-          <span class="setting-label">Định dạng đoạn</span>
-          <div class="btn-group btn-group-2">
-            <button id="toggleDialogueBtn" type="button" class="pill-btn">Viền thoại</button>
-            <button id="toggleIndentBtn" type="button" class="pill-btn">Thụt đầu dòng</button>
-          </div>
+    <div class="sheet-head"><strong>Giao diện đọc</strong><button id="settingsCloseBtn" type="button" class="icon-btn"
+        aria-label="Đóng">✕</button></div>
+    <div class="settings-grid">
+      <div>
+        <span class="setting-label">Màu nền đọc</span>
+        <div class="btn-group btn-group-4">
+          <button type="button" data-set-theme="light" class="pill-btn theme-btn theme-swatch-light">Sáng</button>
+          <button type="button" data-set-theme="sepia" class="pill-btn theme-btn theme-swatch-sepia">Giấy</button>
+          <button type="button" data-set-theme="dark" class="pill-btn theme-btn theme-swatch-dark">Tối</button>
+          <button type="button" data-set-theme="amoled" class="pill-btn theme-btn theme-swatch-amoled">Đêm</button>
         </div>
       </div>
+
+      <div>
+        <span class="setting-label">Cỡ chữ (<span id="fontSizeDisplay">18px</span>)</span>
+        <div class="btn-group btn-group-3">
+          <button id="decreaseFontBtn" type="button" class="pill-btn">A-</button>
+          <button id="resetFontBtn" type="button" class="pill-btn">Mặc định</button>
+          <button id="increaseFontBtn" type="button" class="pill-btn">A+</button>
+        </div>
+      </div>
+
+      <div>
+        <span class="setting-label">Độ thoáng dòng</span>
+        <div class="btn-group btn-group-3">
+          <button type="button" data-set-spacing="compact" class="pill-btn spacing-btn">Vừa</button>
+          <button type="button" data-set-spacing="relaxed" class="pill-btn spacing-btn">Thoáng</button>
+          <button type="button" data-set-spacing="spacious" class="pill-btn spacing-btn">Rộng</button>
+        </div>
+      </div>
+
+      <div>
+        <span class="setting-label">Bề rộng khung đọc</span>
+        <div class="btn-group btn-group-3">
+          <button type="button" data-set-width="narrow" class="pill-btn width-btn">Gọn</button>
+          <button type="button" data-set-width="medium" class="pill-btn width-btn">Chuẩn</button>
+          <button type="button" data-set-width="wide" class="pill-btn width-btn">Rộng</button>
+        </div>
+      </div>
+
+      <div>
+        <span class="setting-label">Kiểu chữ</span>
+        <div class="btn-group btn-group-2">
+          <button type="button" data-set-font="serif" class="pill-btn font-btn"
+            style="font-family: 'Lora', Georgia, serif;">Có chân (Tiểu thuyết)</button>
+          <button type="button" data-set-font="sans" class="pill-btn font-btn"
+            style="font-family: 'Inter', sans-serif;">Không chân</button>
+        </div>
+      </div>
+
+      <div>
+        <span class="setting-label">Định dạng đoạn</span>
+        <div class="btn-group btn-group-2">
+          <button id="toggleDialogueBtn" type="button" class="pill-btn">Viền thoại</button>
+          <button id="toggleIndentBtn" type="button" class="pill-btn">Thụt đầu dòng</button>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- Sidebar Drawer -->
@@ -201,7 +224,7 @@
         <p id="epigraphSource" class="epigraph-source"></p>
       </div>
 
-      <div id="chapterBody" class="reader-content"></div>
+      <div id="chapterBody" class="reader-content"><p class="loading-note">Đang tải truyện…</p></div>
 
       <div class="chapter-footer-nav">
         <button id="prevBottomBtn" type="button" class="nav-btn">
@@ -223,11 +246,28 @@
 
   <!-- Mobile bottom bar (proxies the header buttons) -->
   <nav id="bottomBar" class="bottom-bar" aria-label="Điều hướng nhanh">
-    <button type="button" data-proxy="tocToggleBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10"/></svg><span>Mục lục</span></button>
-    <button type="button" data-proxy="prevTopBtn" id="bbPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg><span>Trước</span></button>
-    <button type="button" data-proxy="ttsBtn" class="bb-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707A1 1 0 0112 5.586v12.828a1 1 0 01-1.707.707L5.586 15z"/></svg><span>Nghe</span></button>
-    <button type="button" data-proxy="nextTopBtn" id="bbNext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg><span>Sau</span></button>
-    <button type="button" data-proxy="settingsToggleBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg><span>Giao diện</span></button>
+    <button type="button" data-proxy="tocToggleBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10" />
+      </svg><span>Mục lục</span></button>
+    <button type="button" data-proxy="prevTopBtn" id="bbPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+      </svg><span>Trước</span></button>
+    <button type="button" data-proxy="ttsBtn" class="bb-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707A1 1 0 0112 5.586v12.828a1 1 0 01-1.707.707L5.586 15z" />
+      </svg><span>Nghe</span></button>
+    <button type="button" data-proxy="nextTopBtn" id="bbNext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+      </svg><span>Sau</span></button>
+    <button type="button" data-proxy="settingsToggleBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+      </svg><span>Giao diện</span></button>
   </nav>
 
   <!-- Library Modal -->
@@ -262,7 +302,8 @@
         <button type="button" class="icon-btn" data-close-modal="searchModal">✕</button>
       </div>
       <div class="modal-body">
-        <input id="searchInput" type="search" class="search-input" placeholder="Nhập tên nhân vật, cụm từ, đoạn thoại..." />
+        <input id="searchInput" type="search" class="search-input"
+          placeholder="Nhập tên nhân vật, cụm từ, đoạn thoại..." />
         <div id="searchResults">
           <p class="drawer-sub">Nhập ít nhất 2 ký tự để tìm kiếm trong bộ truyện hiện tại...</p>
         </div>
@@ -299,10 +340,14 @@
     <div class="tts-row tts-opts">
       <label>Tốc độ
         <select id="ttsRate">
-          <option value="0.7">0.7x</option><option value="0.85">0.85x</option>
-          <option value="1">1x</option><option value="1.15">1.15x</option>
-          <option value="1.3">1.3x</option><option value="1.5">1.5x</option>
-          <option value="1.75">1.75x</option><option value="2">2x</option>
+          <option value="0.7">0.7x</option>
+          <option value="0.85">0.85x</option>
+          <option value="1">1x</option>
+          <option value="1.15">1.15x</option>
+          <option value="1.3">1.3x</option>
+          <option value="1.5">1.5x</option>
+          <option value="1.75">1.75x</option>
+          <option value="2">2x</option>
         </select>
       </label>
       <label>Giọng <select id="ttsVoice"></select></label>
@@ -316,50 +361,13 @@
   <script src="js/library.js"></script>
   <script src="data/books.js"></script>
 
-  <!-- Book 0: 86 -EIGHTY-SIX- Vol. 6 -->
-  <script src="data/86-vol6/meta.js"></script>
-  <script src="data/86-vol6/00-intro.js"></script>
-  <script src="data/86-vol6/00-prologue.js"></script>
-  <script src="data/86-vol6/01-ch1.js"></script>
-  <script src="data/86-vol6/02-ch2.js"></script>
-  <script src="data/86-vol6/03-ch3.js"></script>
-  <script src="data/86-vol6/04-ch4.js"></script>
-  <script src="data/86-vol6/05-epilogue.js"></script>
-  <script src="data/86-vol6/06-afterword.js"></script>
-
-  <!-- Book 1: 86 -EIGHTY-SIX- Vol. 5 -->
-  <script src="data/86-vol5/meta.js"></script>
-  <script src="data/86-vol5/00-intro.js"></script>
-  <script src="data/86-vol5/00-prologue.js"></script>
-  <script src="data/86-vol5/01-ch1.js"></script>
-  <script src="data/86-vol5/02-ch2.js"></script>
-  <script src="data/86-vol5/03-ch3.js"></script>
-  <script src="data/86-vol5/04-ch4.js"></script>
-  <script src="data/86-vol5/05-epilogue.js"></script>
-  <script src="data/86-vol5/06-afterword.js"></script>
-
-  <!-- Book 2: 86 -EIGHTY-SIX- Vol. 4 -->
-  <script src="data/86-vol4/meta.js"></script>
-  <script src="data/86-vol4/00-intro.js"></script>
-  <script src="data/86-vol4/00-prologue.js"></script>
-  <script src="data/86-vol4/01-ch1.js"></script>
-  <script src="data/86-vol4/02-ch2.js"></script>
-  <script src="data/86-vol4/03-ch3.js"></script>
-  <script src="data/86-vol4/04-ch4.js"></script>
-  <script src="data/86-vol4/05-epilogue.js"></script>
-  <script src="data/86-vol4/06-afterword.js"></script>
-
-  <!-- Book 2: Rebuild World Vol. 9 Part 3 (tách từ DocTruyen.html) -->
-  <script src="data/rebuild-world-v9p3/meta.js"></script>
-  <script src="data/rebuild-world-v9p3/00-ch303.js"></script>
-  <script src="data/rebuild-world-v9p3/01-ch304.js"></script>
-  <script src="data/rebuild-world-v9p3/02-ch305.js"></script>
-  <script src="data/rebuild-world-v9p3/03-ch306.js"></script>
-  <script src="data/rebuild-world-v9p3/04-ch307.js"></script>
-  <script src="data/rebuild-world-v9p3/05-ch308.js"></script>
-  <script src="data/rebuild-world-v9p3/06-interlude.js"></script>
-
   <!-- Reader App -->
   <script src="js/reader.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    }
+  </script>
 </body>
+
 </html>

@@ -1,0 +1,11 @@
+{
+  "name": "Thư Viện Đọc Truyện",
+  "short_name": "Đọc Truyện",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#efe6d2",
+  "theme_color": "#efe6d2",
+  "lang": "vi",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
