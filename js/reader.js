@@ -1209,6 +1209,65 @@
     window.addEventListener("beforeunload", () => synth.cancel());
   }
 
+  // ===== UX v2: settings sheet, bottom bar, immersive mode =====
+  const settingsBackdrop = document.getElementById("settingsBackdrop");
+  function syncSettingsUI() {
+    const open = !settingsPanel.classList.contains("hidden");
+    settingsBackdrop.classList.toggle("hidden", !open);
+    settingsToggleBtn.classList.toggle("active", open);
+    syncBottomBar();
+  }
+  function closeSettings() {
+    settingsPanel.classList.add("hidden");
+    syncSettingsUI();
+  }
+  settingsToggleBtn.addEventListener("click", syncSettingsUI);
+  settingsBackdrop.addEventListener("click", closeSettings);
+  document.getElementById("settingsCloseBtn").addEventListener("click", closeSettings);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSettings(); });
+
+  const bottomBar = document.getElementById("bottomBar");
+  function syncBottomBar() {
+    bottomBar.querySelectorAll("button[data-proxy]").forEach((b) => {
+      const t = document.getElementById(b.dataset.proxy);
+      b.classList.toggle("is-disabled", !!t.disabled);
+      b.classList.toggle("is-active", t.classList.contains("active"));
+    });
+  }
+  bottomBar.querySelectorAll("button[data-proxy]").forEach((b) => {
+    b.addEventListener("click", () => {
+      document.getElementById(b.dataset.proxy).click();
+      setTimeout(syncBottomBar, 30);
+    });
+  });
+  document.getElementById("ttsBtn").addEventListener("click", () => setTimeout(syncBottomBar, 30));
+
+  // Hide header/bottom bar while scrolling down, show when scrolling up
+  let lastY = window.scrollY;
+  window.addEventListener("scroll", () => {
+    const y = window.scrollY;
+    const dy = y - lastY;
+    if (Math.abs(dy) > 8) {
+      const open = !settingsPanel.classList.contains("hidden");
+      document.body.classList.toggle("ui-hidden", dy > 0 && y > 160 && !open);
+      lastY = y;
+    }
+    syncBottomBar();
+  }, { passive: true });
+
+  // Tap the text (mobile) to show/hide the bars
+  chapterBody.addEventListener("click", (e) => {
+    if (!window.matchMedia("(max-width: 719px)").matches) return;
+    if (tts.open || window.getSelection().toString()) return;
+    if (e.target.closest("button, a, img, select")) return;
+    document.body.classList.toggle("ui-hidden");
+  });
+
+  const THEME_COLORS = { light: "#f4f5f7", sepia: "#efe6d2", dark: "#0f172a", amoled: "#000000" };
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  const origApply = applySettings;
+  applySettings = function () { origApply(); if (themeMeta) themeMeta.content = THEME_COLORS[state.theme] || "#efe6d2"; };
+
   // Initialize
   const initialBook = getActiveBook();
   if (initialBook) {

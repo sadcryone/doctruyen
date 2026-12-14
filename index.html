@@ -2,7 +2,8 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#efe6d2" />
   <title>Thư Viện Đọc Truyện Cá Nhân</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -83,8 +84,12 @@
       </div>
     </div>
 
-    <!-- Settings Panel -->
-    <div id="settingsPanel" class="settings-panel hidden">
+  </header>
+
+  <!-- Settings Panel (popover on desktop, bottom sheet on mobile) -->
+  <div id="settingsBackdrop" class="sheet-backdrop hidden"></div>
+  <div id="settingsPanel" class="settings-panel hidden">
+    <div class="sheet-head"><strong>Giao diện đọc</strong><button id="settingsCloseBtn" type="button" class="icon-btn" aria-label="Đóng">✕</button></div>
       <div class="settings-grid">
         <div>
           <span class="setting-label">Màu nền đọc</span>
@@ -139,8 +144,7 @@
           </div>
         </div>
       </div>
-    </div>
-  </header>
+  </div>
 
   <!-- Sidebar Drawer -->
   <div id="drawerBackdrop" class="backdrop hidden"></div>
@@ -216,6 +220,15 @@
   </main>
 
   <footer id="footerNote" class="site-footer"></footer>
+
+  <!-- Mobile bottom bar (proxies the header buttons) -->
+  <nav id="bottomBar" class="bottom-bar" aria-label="Điều hướng nhanh">
+    <button type="button" data-proxy="tocToggleBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10"/></svg><span>Mục lục</span></button>
+    <button type="button" data-proxy="prevTopBtn" id="bbPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg><span>Trước</span></button>
+    <button type="button" data-proxy="ttsBtn" class="bb-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707A1 1 0 0112 5.586v12.828a1 1 0 01-1.707.707L5.586 15z"/></svg><span>Nghe</span></button>
+    <button type="button" data-proxy="nextTopBtn" id="bbNext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg><span>Sau</span></button>
+    <button type="button" data-proxy="settingsToggleBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg><span>Giao diện</span></button>
+  </nav>
 
   <!-- Library Modal -->
   <div id="libraryModal" class="modal-overlay hidden">
