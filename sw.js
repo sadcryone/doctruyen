@@ -1,4 +1,4 @@
-const CACHE = "doctruyen-v4";
+const CACHE = "doctruyen-v5";
 const SHELL = ["./", "index.html", "css/style.css", "js/library.js", "js/reader.js", "data/books.js", "icon.svg", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {

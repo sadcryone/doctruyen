@@ -5,7 +5,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
   "content": [
     {
       "type": "narration",
-      "text": "Dẫu cuối cùng đã thất bại trong nhiệm vụ chinh phục sào huyệt Leviathan lớn nhất, siêu hàng không mẫu hạm của các Hải Quốc vốn được đóng để phục vụ những chuyến viễn chinh kéo dài hàng nghìn cây số. Bởi vậy, con tàu phải đủ sức đáp ứng nhu cầu sinh hoạt cho hàng nghìn thủy thủ suốt những hải trình kéo dài tới sáu tháng."
+      "text": "Dẫu cuối cùng đã thất bại trong nhiệm vụ chinh phục sào huyệt Leviathan lớn nhất, siêu hàng không mẫu hạm của các Quốc gia Hạm đội vốn được đóng để phục vụ những chuyến viễn chinh kéo dài hàng nghìn cây số. Bởi vậy, con tàu phải đủ sức đáp ứng nhu cầu sinh hoạt cho hàng nghìn thủy thủ suốt những hải trình kéo dài tới sáu tháng."
     },
     {
       "type": "narration",
@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Chắc cái may duy nhất ở đây là vụ này vốn là chiến dịch phối hợp với các Hải Quốc.”"
+      "text": "“Chắc cái may duy nhất ở đây là vụ này vốn là chiến dịch phối hợp với các Quốc gia Hạm đội.”"
     },
     {
       "type": "narration",
@@ -25,7 +25,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Những thành viên bị thương nặng nhất trong chiến dịch Mirage Spire đã được chuyển tới nhập viện tại đây, dù quy trình tiếp nhận vừa mới hoàn tất. Những người khác vẫn chưa được phép vào thăm nên đành đứng chờ ngoài hành lang. Ai nấy đến đây để an ủi và đón thương binh đều phải nén lại nỗi bứt rứt vì chẳng thể gặp mặt họ."
+      "text": "Những thành viên bị thương nặng nhất trong chiến dịch Tháp Ảo Ảnh đã được chuyển tới nhập viện tại đây, dù quy trình tiếp nhận vừa mới hoàn tất. Những người khác vẫn chưa được phép vào thăm nên đành đứng chờ ngoài hành lang. Ai nấy đến đây để an ủi và đón thương binh đều phải nén lại nỗi bứt rứt vì chẳng thể gặp mặt họ."
     },
     {
       "type": "narration",
@@ -49,7 +49,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vì Hạm đội Cô Nhi thường xuyên ra khơi cách xa đất liền để nghênh chiến đám Leviathan, việc đưa thủy thủ bị thương trở về bờ kịp lúc không phải lúc nào cũng khả thi. Hệ thống y tế trên tàu được thiết kế để giải quyết chính bài toán đó."
+      "text": "Vì Hạm đội Mồ Côi thường xuyên ra khơi cách xa đất liền để nghênh chiến đám Leviathan, việc đưa thủy thủ bị thương trở về bờ kịp lúc không phải lúc nào cũng khả thi. Hệ thống y tế trên tàu được thiết kế để giải quyết chính bài toán đó."
     },
     {
       "type": "narration",
@@ -137,7 +137,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“—Tôi đoán kiểu gì cũng sẽ nhắc tới chuyện này, nên đã hỏi thử vài sĩ quan kỹ thuật bên Liên Hiệp Vương Quốc và Liên Minh rồi.”"
+      "text": "“—Tôi đoán kiểu gì cũng sẽ nhắc tới chuyện này, nên đã hỏi thử vài sĩ quan kỹ thuật bên Liên hiệp Vương quốc và Đồng minh rồi.”"
     },
     {
       "type": "narration",
@@ -149,11 +149,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hai cường quốc ở phương bắc và phương nam đều sở hữu nền công nghệ vượt bậc. Liên Hiệp Vương Quốc có thể chế tạo chi giả dựa trên công nghệ Sirin, còn Liên Minh lại nắm công nghệ ghép nối tri giác dùng trên Stollenwurm."
+      "text": "Hai cường quốc ở phương bắc và phương nam đều sở hữu nền công nghệ vượt bậc. Liên hiệp Vương quốc có thể chế tạo chi giả dựa trên công nghệ Sirin, còn Liên Minh lại nắm công nghệ ghép nối tri giác dùng trên Stollenwurm."
     },
     {
       "type": "dialogue",
-      "text": "“Chi giả của Liên Hiệp Vương Quốc được thiết kế để dùng cho dòng Barushka Matushka giáp nặng của họ. Độ phản hồi của nó ngay cả Vánagandr còn chưa đáp ứng nổi, chứ đừng nói đến Reginleif. Chi giả bên Liên Minh thì linh hoạt và chuẩn xác hơn, nhưng vì hệ thống điều khiển của Stollenwurm được xây dựng xoay quanh ghép nối tri giác ngay từ đầu, công nghệ đó không tương thích với Reginleif.”"
+      "text": "“Chi giả của Liên hiệp Vương quốc được thiết kế để dùng cho dòng Barushka Matushka giáp nặng của họ. Độ phản hồi của nó ngay cả Vánagandr còn chưa đáp ứng nổi, chứ đừng nói đến Reginleif. Chi giả bên Đồng minh thì linh hoạt và chuẩn xác hơn, nhưng vì hệ thống điều khiển của Stollenwurm được xây dựng xoay quanh ghép nối tri giác ngay từ đầu, công nghệ đó không tương thích với Reginleif.”"
     },
     {
       "type": "dialogue",
@@ -165,7 +165,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Phần lớn công dân Liên Minh đều nhập ngũ và được cấy cổng ghép nối thần kinh sẵn, nên họ không ngại việc đặt cổng vận hành chi giả trực tiếp vào đầu. Nhưng với người ngoài như dân Liên Bang hay bọn mình, cảm giác chẳng khác nào nhét dị vật vào cơ thể, đa phần đều sợ không dám làm…”"
+      "text": "“Phần lớn công dân Đồng minh đều nhập ngũ và được cấy cổng ghép nối thần kinh sẵn, nên họ không ngại việc đặt cổng vận hành chi giả trực tiếp vào đầu. Nhưng với người ngoài như dân Liên Bang hay bọn mình, cảm giác chẳng khác nào nhét dị vật vào cơ thể, đa phần đều sợ không dám làm…”"
     },
     {
       "type": "dialogue",
@@ -313,15 +313,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lữ đoàn Biệt kích Tám Sáu gồm bốn sư đoàn thiết giáp, mỗi sư đoàn trưởng phụ trách chỉ huy các Processor thuộc nhóm mình. Shin là Sư đoàn trưởng Sư đoàn Thiết giáp số 1, hiện đang đóng quân tại các Hải Quốc. Sư đoàn Thiết giáp số 2, hiện đang huấn luyện tại căn cứ tổng hành dinh Liên Bang, do Siri chỉ huy."
+      "text": "Lữ đoàn Biệt kích Tám Sáu gồm bốn sư đoàn thiết giáp, mỗi sư đoàn trưởng phụ trách chỉ huy các Processor thuộc nhóm mình. Shin là Sư đoàn trưởng Sư đoàn Thiết giáp số 1, hiện đang đóng quân tại các Quốc gia Hạm đội. Sư đoàn Thiết giáp số 2, hiện đang huấn luyện tại căn cứ tổng hành dinh Liên Bang, do Siri chỉ huy."
     },
     {
       "type": "narration",
-      "text": "Sư đoàn Thiết giáp số 3 cùng sư đoàn trưởng hiện đang nghỉ phép tại ngôi trường trực thuộc căn cứ, trong khi Sư đoàn Thiết giáp số 4 và chỉ huy của họ hiện đóng quân tại Liên Minh Wald. Bất chấp khoảng cách địa lý xa xôi, cả bốn vị chỉ huy vẫn họp mặt thông qua đường truyền liên lạc."
+      "text": "Sư đoàn Thiết giáp số 3 cùng sư đoàn trưởng đang nghỉ phép tại ngôi trường trực thuộc căn cứ, trong khi Sư đoàn Thiết giáp số 4 và chỉ huy của họ đóng quân tận Đồng minh Wald. Bất chấp khoảng cách địa lý xa xôi, cả bốn vị chỉ huy vẫn họp mặt thông qua đường truyền liên lạc."
     },
     {
       "type": "narration",
-      "text": "Trong số những người bị thương ở chiến dịch Mirage Spire, chỉ những ca nặng mới được chuyển vào bệnh viện quân y. Những người bị thương nhẹ hơn được giữ lại điều trị tại khu y tế của tàu Stella Maris đang neo đậu."
+      "text": "Trong số những người bị thương ở chiến dịch Tháp Ảo Ảnh, chỉ những ca nặng mới được chuyển vào bệnh viện quân y. Những người bị thương nhẹ hơn được giữ lại điều trị tại khu y tế của tàu Stella Maris đang neo đậu."
     },
     {
       "type": "narration",
@@ -393,7 +393,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lữ đoàn Biệt kích mới phát hiện vị trí của Noctiluca vào sáng nay. Dù điện tín bên các Hải Quốc đã được chuyển ngay sang cho Liên Bang, thời gian trôi qua thậm chí còn chưa đầy một ngày."
+      "text": "Lữ đoàn Biệt kích mới phát hiện vị trí của Noctiluca vào sáng nay. Dù điện tín bên các Quốc gia Hạm đội đã được chuyển ngay sang cho Liên Bang, thời gian trôi qua thậm chí còn chưa đầy một ngày."
     },
     {
       "type": "radio",
@@ -401,11 +401,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Khoan đã, hãy đối chiếu và rà soát lại những gì chúng ta biết về tình huống khẩn cấp này… Báo cáo của các Hải Quốc ghi rằng Noctiluca bị hư hại nặng nên đã lặn xuống nước tẩu thoát, từ đó bặt vô âm tín. Siêu hàng không mẫu hạm không thể truy kích, mà hệ thống sonar cố định trong lãnh hải các Hải Quốc cũng không dò thấy dấu vết. Có lẽ nó cũng chẳng trốn ra biển khơi đâu, vì ngoài đó là địa bàn của lũ Leviathan. Suy ra nó đang di chuyển dọc theo ranh giới giữa vùng biển khơi và lãnh hải do con người kiểm soát. Đúng chứ?”"
+      "text": "“Khoan đã, hãy đối chiếu và rà soát lại những gì chúng ta biết về tình huống khẩn cấp này… Báo cáo của các Quốc gia Hạm đội ghi rằng Noctiluca bị hư hại nặng nên đã lặn xuống nước tẩu thoát, từ đó bặt vô âm tín. Siêu hàng không mẫu hạm không thể truy kích, mà hệ thống sonar cố định trong lãnh hải các Quốc gia Hạm đội cũng không dò thấy dấu vết. Có lẽ nó cũng chẳng trốn ra biển khơi đâu, vì ngoài đó là địa bàn của lũ Leviathan. Suy ra nó đang di chuyển dọc theo ranh giới giữa vùng biển khơi và lãnh hải do con người kiểm soát. Đúng chứ?”"
     },
     {
       "type": "dialogue",
-      "text": "“Phải… Các Hải Quốc đã điều chiến hạm đi tìm thay cho Stella Maris. Nhưng… âm hiệu của nó đã được ghi lại trong trận đánh. Nếu điều kiện thuận lợi, lẽ ra họ phải bắt được tín hiệu dù nó có chạy xa đến đâu. Vậy mà tới giờ vẫn chưa tìm ra.”"
+      "text": "“Phải… Các Quốc gia Hạm đội đã điều chiến hạm đi tìm thay cho Stella Maris. Nhưng… âm hiệu của nó đã được ghi lại trong trận đánh. Nếu điều kiện thuận lợi, lẽ ra họ phải bắt được tín hiệu dù nó có chạy xa đến đâu. Vậy mà tới giờ vẫn chưa tìm ra.”"
     },
     {
       "type": "narration",
@@ -465,11 +465,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Tức là nó phải tìm một con Weisel và một con Admiral ở đâu đó. Cơ mà ngoại trừ Mirage Spire, chưa có quốc gia nào báo cáo phát hiện căn cứ hải quân của Legion cả.”"
+      "text": "“Tức là nó phải tìm một con Weisel và một con Admiral ở đâu đó. Cơ mà ngoại trừ Tháp Ảo Ảnh, chưa có quốc gia nào báo cáo phát hiện căn cứ hải quân của Legion cả.”"
     },
     {
       "type": "narration",
-      "text": "Theo những gì Ishmael từng kể cho Shin, các vùng biển khác dọc theo bờ bắc lục địa không thích hợp để xây dựng căn cứ hải quân trên mặt nước. Độ sâu xuống đáy biển cùng lãnh địa của lũ Leviathan khiến việc dựng lên một căn cứ quy mô ngang ngửa Mirage Spire tại những khu vực đó trở nên bất khả thi."
+      "text": "Theo những gì Ishmael từng kể cho Shin, các vùng biển khác dọc theo bờ bắc lục địa không thích hợp để xây dựng căn cứ hải quân trên mặt nước. Độ sâu xuống đáy biển cùng lãnh địa của lũ Leviathan khiến việc dựng lên một căn cứ quy mô ngang ngửa Tháp Ảo Ảnh tại những khu vực đó trở nên bất khả thi."
     },
     {
       "type": "radio",
@@ -485,15 +485,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Chúng ta sẽ đánh úp khiến Legion không kịp trở tay lập thế trận phòng thủ, nghĩa là cuối cùng cũng được dùng tới trang bị mới từng phải lỡ hẹn ở Mirage Spire. Hệ thống Armée Furieuse.”"
+      "text": "“Chúng ta sẽ đánh úp khiến Legion không kịp trở tay lập thế trận phòng thủ, nghĩa là cuối cùng cũng được dùng tới trang bị mới từng phải lỡ hẹn ở Tháp Ảo Ảnh. Hệ thống Armée Furieuse.”"
     },
     {
       "type": "narration",
-      "text": "Armée Furieuse—vũ khí mới của Reginleif. Việc triển khai nó từ trên siêu hàng không mẫu hạm trong chiến dịch vừa rồi bị đánh giá là quá khó khăn. Rốt cuộc, xét theo bản chất của chiến dịch, khả năng tập kích bất ngờ vào chính Mirage Spire gần như bằng không, nên việc áp dụng trang bị mới đành phải gác lại."
+      "text": "Armée Furieuse—vũ khí mới của Reginleif. Việc triển khai nó từ trên siêu hàng không mẫu hạm trong chiến dịch vừa rồi bị đánh giá là quá khó khăn. Rốt cuộc, xét theo bản chất của chiến dịch, khả năng tập kích bất ngờ vào chính Tháp Ảo Ảnh gần như bằng không, nên việc áp dụng trang bị mới đành phải gác lại."
     },
     {
       "type": "narration",
-      "text": "Thêm vào đó, tính đến lúc chiến dịch tại các Hải Quốc kết thúc, mới chỉ có Sư đoàn Thiết giáp số 1 của Shin được huấn luyện thuần thục thứ vũ khí này. Họ không thể để lộ món trang bị mới trước mặt Legion chỉ vì một căn cứ đơn lẻ."
+      "text": "Thêm vào đó, tính đến lúc chiến dịch tại các Quốc gia Hạm đội kết thúc, mới chỉ có Sư đoàn Thiết giáp số 1 của Shin được huấn luyện thuần thục thứ vũ khí này. Họ không thể để lộ món trang bị mới trước mặt Legion chỉ vì một căn cứ đơn lẻ."
     },
     {
       "type": "radio",
@@ -529,7 +529,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ánh mắt Siri nhìn xa xăm khi nói. Xem ra cậu ta đã bị mắng lây cùng Canaan thay cho phần của Suiu, vì cô nàng đang đóng quân tận bên Liên Minh."
+      "text": "Ánh mắt Siri nhìn xa xăm khi nói. Xem ra cậu ta đã bị mắng lây cùng Canaan thay cho phần của Suiu, vì cô nàng đang đóng quân tận bên Đồng minh."
     },
     {
       "type": "radio",
@@ -561,7 +561,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Suốt sáu tháng qua, Lữ đoàn Biệt kích đã được điều động tới các quốc gia giáp ranh tiền tuyến của Liên Bang. Cũng giống như việc Shin và Sư đoàn Thiết giáp số 1 gặp gỡ các Sirin ở Liên Hiệp Vương Quốc và các tộc Biển Khơi tại các Hải Quốc, Siri, Canaan và Suiu cũng có vô vàn trải nghiệm trong những nhiệm vụ riêng của họ."
+      "text": "Suốt sáu tháng qua, Lữ đoàn Biệt kích đã được điều động tới các quốc gia giáp ranh tiền tuyến của Liên Bang. Cũng giống như việc Shin và Sư đoàn Thiết giáp số 1 gặp gỡ các Sirin ở Liên hiệp Vương quốc và các tộc Biển Khơi tại các Quốc gia Hạm đội, Siri, Canaan và Suiu cũng có vô vàn trải nghiệm trong những nhiệm vụ riêng của họ."
     },
     {
       "type": "narration",
@@ -621,7 +621,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“À, nó nằm ở cái nước mà cậu vốn định ghé qua sau các Hải Quốc đấy, Nouzen. Thánh Quốc Noiryanaruse.”"
+      "text": "“À, nó nằm ở cái nước mà cậu vốn định ghé qua sau các Quốc gia Hạm đội đấy, Nouzen. Thánh Quốc Noiryanaruse.”"
     },
     {
       "type": "narration",
@@ -629,7 +629,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Dường như Cộng Hòa cùng các tiểu quốc ở cực tây đều đã bị Chiến tranh Legion tàn phá nặng nề. Hai tháng trước, Liên Hiệp Vương Quốc chặn thu được một bức điện tín xác nhận sự tồn tại của vài quốc gia vẫn đang trụ vững ngoài khu vực ấy. Hóa ra suốt mười một năm kể từ khi Chiến tranh Legion nổ ra, họ đã chiến đấu trong thế bị địch bao vây tứ phía. Thánh Quốc, nằm ở mỏm cực bắc của vùng cực tây, đã và vẫn đang giao tranh với Legion tại một nơi gọi là khu vực trắng."
+      "text": "Dường như Cộng Hòa cùng các tiểu quốc ở cực tây đều đã bị Chiến tranh Legion tàn phá nặng nề. Hai tháng trước, Liên hiệp Vương quốc chặn thu được một bức điện tín xác nhận sự tồn tại của vài quốc gia vẫn đang trụ vững ngoài khu vực ấy. Hóa ra suốt mười một năm kể từ khi Chiến tranh Legion nổ ra, họ đã chiến đấu trong thế bị địch bao vây tứ phía. Thánh Quốc, nằm ở mỏm cực bắc của vùng cực tây, đã và vẫn đang giao tranh với Legion tại một nơi gọi là khu vực trắng."
     },
     {
       "type": "narration",
@@ -637,7 +637,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hệ quả là tình thế của Thánh Quốc trong cuộc chiến trở nên hết sức bấp bênh. Sư đoàn Thiết giáp số 1 vốn đã được lên lịch tới chi viện cho họ trước khi bị điều sang các Hải Quốc. Sự xuất hiện của Noctiluca tuy có làm thay đổi ít nhiều mục tiêu nhiệm vụ, nhưng điểm đến của họ rốt cuộc vẫn là nơi ấy."
+      "text": "Hệ quả là tình thế của Thánh Quốc trong cuộc chiến trở nên hết sức bấp bênh. Sư đoàn Thiết giáp số 1 vốn đã được lên lịch tới chi viện cho họ trước khi bị điều sang các Quốc gia Hạm đội. Sự xuất hiện của Noctiluca tuy có làm thay đổi ít nhiều mục tiêu nhiệm vụ, nhưng điểm đến của họ rốt cuộc vẫn là nơi ấy."
     },
     {
       "type": "narration",
@@ -661,11 +661,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cũng giống như Lena trong vai trò chỉ huy tác chiến và Raiden khi thay Shin đảm nhiệm vị trí chỉ huy chiến dịch đều đang bận tối mắt với hậu quả sau trận đánh, Vika cũng có bổn phận riêng trên cương vị hoàng tử Liên Hiệp Vương Quốc và sĩ quan biệt phái. Cậu đã báo cáo chi tiết về chiến dịch Mirage Spire, đồng thời gửi thỉnh cầu hỗ trợ truy vết Noctiluca."
+      "text": "Cũng giống như Lena trong vai trò chỉ huy tác chiến và Raiden khi thay Shin đảm nhiệm vị trí chỉ huy chiến dịch đều đang bận tối mắt với hậu quả sau trận đánh, Vika cũng có bổn phận riêng trên cương vị hoàng tử Liên hiệp Vương quốc và sĩ quan biệt phái. Cậu đã báo cáo chi tiết về chiến dịch Tháp Ảo Ảnh, đồng thời gửi thỉnh cầu hỗ trợ truy vết Noctiluca."
     },
     {
       "type": "narration",
-      "text": "Sau khi kết thúc phần tra hỏi về vấn đề đó, anh trai cậu bồi thêm lời cảnh báo kia, khiến Vika khẽ gật đầu đáp lại. Cậu đang ở trong phòng riêng tại căn cứ đóng quân ở một thị trấn cảng thuộc các Hải Quốc."
+      "text": "Sau khi kết thúc phần tra hỏi về vấn đề đó, anh trai cậu bồi thêm lời cảnh báo kia, khiến Vika khẽ gật đầu đáp lại. Cậu đang ở trong phòng riêng tại căn cứ đóng quân ở một thị trấn cảng thuộc các Quốc gia Hạm đội."
     },
     {
       "type": "narration",
@@ -689,7 +689,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Sẽ rất tuyệt nếu em tranh thủ kỳ nghỉ phép này để trao đổi thông tin với các tướng lĩnh Liên Bang. Như em vừa chỉ ra rất sắc sảo đấy, cả Mirage Spire lẫn Noctiluca đều khiến anh thấy có gì đó rất kỳ lạ. À, mà nhắc tới nghỉ phép mới nhớ…”"
+      "text": "“Sẽ rất tuyệt nếu em tranh thủ kỳ nghỉ phép này để trao đổi thông tin với các tướng lĩnh Liên Bang. Như em vừa chỉ ra rất sắc sảo đấy, cả Tháp Ảo Ảnh lẫn Noctiluca đều khiến anh thấy có gì đó rất kỳ lạ. À, mà nhắc tới nghỉ phép mới nhớ…”"
     },
     {
       "type": "narration",
@@ -701,7 +701,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "…câu nói ấy khiến Vika hoàn toàn bất ngờ. Ngay cả một người thông minh tuyệt đỉnh như cậu cũng phải giật mình trước nhận xét đó. Nhưng không hề để lộ nửa phần biến sắc—thực vậy, cậu tự tin đến mức chẳng thèm nhíu mày hay hất lấy một lọn tóc—Vika đáp:"
+      "text": "…câu nói ấy khiến Vika hoàn toàn bất ngờ. Ngay cả một người thông minh tuyệt đỉnh như cậu cũng phải sững sờ trước nhận xét đó. Thế nhưng chẳng hề biến sắc lấy nửa phần—thực vậy, cậu điềm tĩnh đến mức ngay cả một lọn tóc cũng không khẽ lay—Vika đáp:"
     },
     {
       "type": "dialogue",
@@ -765,7 +765,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một khi chiến tranh thực sự khép lại… Shin cùng những Eighty-Six khác sẽ làm gì đây? Câu hỏi ấy thoáng qua tâm trí cậu chẳng hẳn vì hứng thú, mà đơn thuần chỉ là sự tò mò. Hồi mới đặt chân tới Liên Hiệp Vương Quốc, họ không có câu trả lời cho câu hỏi đó, nhưng còn bây giờ thì sao?"
+      "text": "Một khi chiến tranh thực sự khép lại… Shin cùng những Eighty-Six khác sẽ làm gì đây? Câu hỏi ấy thoáng qua tâm trí cậu chẳng hẳn vì hứng thú, mà đơn thuần chỉ là sự tò mò. Hồi mới đặt chân tới Liên hiệp Vương quốc, họ không có câu trả lời cho câu hỏi đó, nhưng còn bây giờ thì sao?"
     },
     {
       "type": "narration",
@@ -785,7 +785,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vừa mới tái khởi động lại được, Lerche lại một lần nữa mất gần nửa thân mình. Lần này thay vì bị xé toạc theo phương ngang, gần nửa khung xương của cô bị mất theo một đường chéo. Hệ thống làm mát và cấp nguồn đều hư hỏng nặng nề. Gương mặt mô phỏng theo thiếu nữ ấy bị bong tróc mất một mảng da. Nhìn cô chẳng khác nào một cái xác chết đuối bị cá rỉa nham nhở."
+      "text": "Vừa mới được khởi động lại, Lerche đã một lần nữa mất gần nửa thân mình. Lần này thay vì bị xé toạc theo phương ngang, gần nửa khung xương của cô bị mất theo một đường chéo. Hệ thống làm mát và cấp nguồn đều hư hỏng nặng nề. Gương mặt mô phỏng theo thiếu nữ ấy bị bong tróc mất một mảng da. Nhìn cô chẳng khác nào một cái xác chết đuối bị cá rỉa nham nhở."
     },
     {
       "type": "narration",
@@ -857,7 +857,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Thay đổi thứ tự ưu tiên giải cứu nạn nhân chỉ vì tình cảm cá nhân là điều sỉ nhục đối với tư cách một người lãnh đạo. Bất kể cậu hay các Sirin có nghĩ thế nào, Frederica cùng đội cứu hộ của các Hải Quốc đều xếp Sirin ở bậc ưu tiên thấp nhất. Việc Lerche được vớt lên đơn thuần chỉ là sự trùng hợp."
+      "text": "Thay đổi thứ tự ưu tiên cứu hộ chỉ vì tư tình là điều sỉ nhục đối với tư cách một người lãnh đạo. Bất kể cậu hay các Sirin có nghĩ thế nào, Frederica cùng đội cứu hộ của các Quốc gia Hạm đội đều xếp Sirin ở bậc ưu tiên thấp nhất. Việc Lerche được vớt lên đơn thuần chỉ là sự trùng hợp."
     },
     {
       "type": "dialogue",
@@ -993,7 +993,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "thought",
-      "text": "Mình cũng là người sống sót mà… Mình đã sống sót qua Khu 86, qua đợt Tổng Tấn Công Quy Mô Lớn… Mình thậm chí còn sống sót qua cả cuộc leo trèo vào chỗ chết trên Mirage Spire. Mình đã sống sót. Mình còn sống. Vậy nên có lẽ, mình cũng xứng đáng có được đặc quyền nghĩ về tương lai…"
+      "text": "Mình cũng là người sống sót mà… Mình đã sống sót qua Khu 86, qua đợt Tổng Tấn Công Quy Mô Lớn… Mình thậm chí còn sống sót qua cả cuộc leo trèo vào chỗ chết trên Tháp Ảo Ảnh. Mình đã sống sót. Mình còn sống. Vậy nên có lẽ, mình cũng xứng đáng có được đặc quyền nghĩ về tương lai…"
     },
     {
       "type": "narration",
@@ -1161,7 +1161,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lòng tự tôn—tàn tích cuối cùng làm nên bản sắc của họ. Mọi thứ khác đều đã bị Cộng hòa tước đoạt sạch sẽ, thứ duy nhất còn sót lại chỉ là niềm kiêu hãnh được tôi luyện qua lửa đạn và giành lấy bằng xương máu."
+      "text": "Lòng tự tôn—tàn tích cuối cùng làm nên bản sắc của họ. Mọi thứ khác đều đã bị Cộng Hòa tước đoạt sạch sẽ, thứ duy nhất còn sót lại chỉ là niềm kiêu hãnh được tôi luyện qua lửa đạn và giành lấy bằng xương máu."
     },
     {
       "type": "narration",
@@ -1264,7 +1264,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Con xin lỗi.” Lena vội bước tới chỗ ông. “Em ấy thất lễ quá. Với tư cách chỉ huy, con xin thay mặt…”"
+      "text": "“Con xin lỗi.” Lena vội bước tới chỗ ông. “Cô ấy thất lễ quá. Với tư cách chỉ huy, con xin thay mặt…”"
     },
     {
       "type": "dialogue",
@@ -1276,7 +1276,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Em ấy… sợ ngài sao ạ?”"
+      "text": "“Cô ấy… sợ ngài sao ạ?”"
     },
     {
       "type": "narration",
@@ -1284,7 +1284,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Ta nghĩ đúng là cô gái ấy sợ ta đấy. Em ấy bị cưỡng ép đưa vào trại tập trung từ khi còn rất nhỏ… Chừng bảy tuổi là cùng, theo phỏng đoán của ta. Một đứa trẻ bé tí như thế bị người lớn trưởng thành lôi đi, quát tháo. Chắc hẳn đã kinh khủng lắm. Ở cái tuổi ấy mà phải đối mặt với bạo lực áp đảo không cách nào chống cự được.”"
+      "text": "“Ta nghĩ đúng là con bé sợ ta đấy. Con bé bị cưỡng ép đưa vào trại tập trung từ khi còn rất nhỏ… Chừng bảy tuổi là cùng, theo phỏng đoán của ta. Một đứa trẻ bé tí như thế bị người lớn trưởng thành lôi đi, quát tháo. Chắc hẳn đã kinh khủng lắm. Ở cái tuổi ấy mà phải đối mặt với bạo lực áp đảo không cách nào chống cự được.”"
     },
     {
       "type": "dialogue",
@@ -1296,7 +1296,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“…Ta hiểu rồi. Là tại chiều cao của ta. Hẳn là nó đã gợi cho em ấy nhớ lại cảnh hồi nhỏ bị người lớn nhìn xuống từ trên cao, thế nên mới kích hoạt nỗi sợ. Lần sau ta phải chú ý không nhìn xuống lũ trẻ như vậy nữa.”"
+      "text": "“…Ta hiểu rồi. Là tại chiều cao của ta. Hẳn là nó đã gợi cho con bé nhớ lại cảnh hồi nhỏ bị người lớn nhìn xuống từ trên cao, nên nỗi sợ mới ùa về. Lần sau ta phải chú ý không nhìn xuống lũ trẻ như vậy nữa.”"
     },
     {
       "type": "dialogue",
@@ -1308,7 +1308,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ông nhún vai cường điệu, như thể muốn cho cô thấy rõ mình chỉ đang nói đùa. Giữa cử chỉ ấy và hình ảnh tưởng tượng về một Shin hồi nhỏ co rúm người lại trước mặt ông, Lena bật cười nhẹ nhõm. Hẳn là người đàn ông này cố tình pha trò vì nhận ra nỗi hổ thẹn trong lòng cô, và cô thật lòng biết ơn sự tinh tế ấy."
+      "text": "Ông nhún vai cường điệu, như thể muốn cho cô thấy rõ mình chỉ đang nói đùa. Nhìn cử chỉ ấy rồi lại mường tượng ra cảnh Shin hồi nhỏ co rúm người lại trước mặt ông, Lena bật cười nhẹ nhõm. Hẳn là người đàn ông này cố tình pha trò vì nhận ra nỗi hổ thẹn trong lòng cô, và cô thật lòng biết ơn sự tinh tế ấy."
     },
     {
       "type": "narration",
@@ -1408,7 +1408,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Con mèo đen ngước nhìn cô, đôi mắt trong veo theo cái cách mà con người chẳng bao giờ có được. Phòng ngủ và phòng làm việc ở căn cứ này không phải chỗ thích hợp để tụ tập. Thay vào đó, họ có nhà ăn tập thể, khu sinh hoạt chung, quán cà phê, phòng chờ và phòng giải trí. Tất cả đều rộng rãi hơn hẳn căn phòng nhỏ bé của đại đội trưởng ngày xưa, đủ sức chứa rất nhiều người."
+      "text": "Con mèo đen ngước nhìn cô bằng đôi mắt trong veo mà con người chẳng bao giờ có được. Phòng ngủ và phòng làm việc ở căn cứ này không phải chỗ thích hợp để tụ tập. Thay vào đó, họ có nhà ăn tập thể, khu sinh hoạt chung, quán cà phê, phòng chờ và phòng giải trí. Tất cả đều rộng rãi hơn hẳn căn phòng nhỏ bé của đại đội trưởng ngày xưa, đủ sức chứa rất nhiều người."
     },
     {
       "type": "narration",
@@ -1456,7 +1456,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hoàn thành nhiệm vụ, đã đến lúc họ phải rời khỏi Liên minh Hạm Quốc. Nhưng ngay cả vào ngày khởi hành, bầu không khí giữa các Processor của Lữ đoàn Biệt kích vẫn ảm đạm nặng nề. Đúng là họ đã hoàn thành mục tiêu tác chiến ban đầu được giao khi mới đặt chân tới đây. Noctiluca đã chạy thoát, phải, nhưng đó là diễn biến nằm ngoài dự tính. Thành thử ra, việc đánh đuổi được nó đi vốn dĩ đã là một chiến công đáng khen ngợi rồi."
+      "text": "Hoàn thành nhiệm vụ, đã đến lúc họ phải rời khỏi các Quốc gia Hạm đội. Nhưng ngay cả vào ngày khởi hành, bầu không khí giữa các Processor của Lữ đoàn Biệt kích vẫn ảm đạm nặng nề. Đúng là họ đã hoàn thành mục tiêu tác chiến ban đầu được giao khi mới đặt chân tới đây. Noctiluca đã chạy thoát, phải, nhưng đó là diễn biến nằm ngoài dự tính. Thành thử ra, việc đánh đuổi được nó đi vốn dĩ đã là một chiến công đáng khen ngợi rồi."
     },
     {
       "type": "narration",
@@ -1468,7 +1468,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Sau một thập kỷ chiến đấu, Liên minh Hạm Quốc nhỏ bé đã cạn kiệt cả quốc lực lẫn trình độ công nghệ vốn đã eo hẹp. Họ không còn khả năng sửa chữa nó nữa."
+      "text": "Sau một thập kỷ chiến đấu, các Quốc gia Hạm đội nhỏ bé đã cạn kiệt cả quốc lực lẫn trình độ công nghệ vốn đã eo hẹp. Họ không còn khả năng sửa chữa nó nữa."
     },
     {
       "type": "narration",
@@ -1476,7 +1476,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Rồi họ sẽ tự gọi mình là gì đây? Ý tao là, họ đâu thể gọi nước mình là Liên minh Hạm Quốc được nữa.”"
+      "text": "“Rồi họ sẽ tự gọi nước mình là gì đây? Ý tao là, họ đâu thể gọi là các Quốc gia Hạm đội được nữa.”"
     },
     {
       "type": "dialogue",
@@ -1508,7 +1508,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhưng khác với Khu 86, nơi họ chỉ bị coi như linh kiện dùng một lần, Liên bang lại xem họ là những người lính đáng trân trọng. Vì thế Raiden không được phép làm báo cáo qua loa cho có. Ngay cả khi một số sĩ quan tham mưu đã gánh bớt phần nào công việc, đống hồ sơ vẫn còn chất cao như núi."
+      "text": "Nhưng khác với Khu 86, nơi họ chỉ bị coi như linh kiện dùng một lần, Liên Bang lại xem họ là những người lính đáng trân trọng. Vì thế Raiden không được phép làm báo cáo qua loa cho có. Ngay cả khi một số sĩ quan tham mưu đã gánh bớt phần nào công việc, đống hồ sơ vẫn còn chất cao như núi."
     },
     {
       "type": "narration",
@@ -1552,7 +1552,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đối với cả cậu và Anju, cũng như Kurena hiện không có mặt ở đây… và dĩ nhiên cả Shin nữa. Cái chết của một người bạn vốn chẳng phải chuyện hiếm ở Khu 86, và sự thật đó cũng chẳng thay đổi bao nhiêu kể từ khi họ sang Liên bang."
+      "text": "Đối với cả cậu và Anju, cũng như Kurena hiện không có mặt ở đây… và dĩ nhiên cả Shin nữa. Cái chết của một người bạn vốn chẳng phải chuyện hiếm ở Khu 86, và sự thật đó cũng chẳng thay đổi bao nhiêu kể từ khi họ sang Liên Bang."
     },
     {
       "type": "narration",
@@ -1688,7 +1688,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đứng trước số phòng bệnh được chỉ dẫn, cậu thấy một người đang tựa lưng vào cửa. Người đó có mái tóc vàng đã bạc màu vì gió biển mặn mòi và mặc bộ quân phục màu xanh chàm của Liên minh Hạm Quốc."
+      "text": "Đứng trước số phòng bệnh được chỉ dẫn, cậu thấy một người đang tựa lưng vào cửa. Người đó có mái tóc vàng đã bạc màu vì gió biển mặn mòi và mặc bộ quân phục màu xanh chàm của các Quốc gia Hạm đội."
     },
     {
       "type": "dialogue",
@@ -1700,7 +1700,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Liên minh Hạm Quốc sẽ chịu trách nhiệm chăm sóc các thương binh nặng cho đến khi họ hồi phục đủ sức để chuyển tuyến. Bao gồm cả thằng nhóc này… Nó chưa cử động được mấy đâu, nhưng tầm này nó cũng quen với đau đớn rồi. Ít nhất thì vẫn nghe cậu nói chuyện được đấy.”"
+      "text": "“Các Quốc gia Hạm đội sẽ chịu trách nhiệm chăm sóc các thương binh nặng cho đến khi họ hồi phục đủ sức để chuyển tuyến. Bao gồm cả thằng nhóc này… Nó chưa cử động được mấy đâu, nhưng tầm này nó cũng quen với đau đớn rồi. Ít nhất thì vẫn nghe cậu nói chuyện được đấy.”"
     },
     {
       "type": "dialogue",
@@ -1776,7 +1776,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Chế độ y tế ở Khu 86 chỉ có bấy nhiêu thôi. Sau cùng thì, Eighty-Six đâu có được coi là con người. Những vết thương nhẹ được băng bó cốt để ai còn quay lại chiến đấu được thì tiếp tục ra trận. Còn những kẻ bị thương nặng cần nằm viện điều trị thì mặc xác cho tự sinh tự diệt. Kể cả trong những trường hợp chỉ cần chữa trị tử tế là giữ được mạng sống. Cộng hòa ghét nhất là phải lãng phí tài nguyên để sửa chữa những món công cụ đã hỏng."
+      "text": "Chế độ y tế ở Khu 86 chỉ có bấy nhiêu thôi. Sau cùng thì, Eighty-Six đâu có được coi là con người. Những vết thương nhẹ được băng bó cốt để ai còn quay lại chiến đấu được thì tiếp tục ra trận. Còn những kẻ bị thương nặng cần nằm viện điều trị thì mặc xác cho tự sinh tự diệt. Kể cả trong những trường hợp chỉ cần chữa trị tử tế là giữ được mạng sống. Cộng Hòa ghét nhất là phải lãng phí tài nguyên để sửa chữa những món công cụ đã hỏng."
     },
     {
       "type": "dialogue",
@@ -2008,7 +2008,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Ít nhất thì tôi cũng muốn bảo vệ trái tim cậu ấy. Nhưng khi chuyện thực sự xảy ra, tôi lại chẳng làm được tích sự gì. Không tìm nổi lấy một lời để an ủi cậu ấy. Tôi cố nghĩ xem, Mình phải làm gì đây? Mình có thể làm gì để giúp cậu ấy đây…?”"
+      "text": "“Ít nhất thì tôi cũng muốn bảo vệ trái tim cậu ấy. Nhưng khi chuyện thực sự xảy ra, tôi lại chẳng làm được tích sự gì. Không tìm nổi lấy một lời để an ủi cậu ấy. Tôi cứ nghĩ mãi: ‘Mình phải làm gì đây? Mình có thể làm gì để giúp cậu ấy đây…?’”"
     },
     {
       "type": "narration",
@@ -2068,7 +2068,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vùng biển phương Bắc khắc nghiệt, ánh lên sắc xanh dịu nhẹ. Vùng biển phương Nam mùa hạ, mặt nước lấp lánh muôn vàn sắc màu. Pháo hoa của Lễ hội Cách mạng. Khung cảnh thu đông của Liên bang mà Lena chưa từng được trải nghiệm. Du ngoạn Vương quốc Liên hiệp và ngắm cực quang phương Bắc như họ từng hẹn ước. Ngắm nhìn cảnh sắc nên thơ của Đồng minh. Vô số thành phố và quốc gia họ chưa từng đặt chân tới, nằm ở bên kia lãnh thổ Legion."
+      "text": "Vùng biển phương Bắc khắc nghiệt, ánh lên sắc xanh dịu nhẹ. Vùng biển phương Nam mùa hạ, mặt nước lấp lánh muôn vàn sắc màu. Pháo hoa của Lễ hội Cách mạng. Khung cảnh thu đông của Liên Bang mà Lena chưa từng được trải nghiệm. Du ngoạn Liên hiệp Vương quốc và ngắm cực quang phương Bắc như họ từng hẹn ước. Ngắm nhìn cảnh sắc nên thơ của Đồng minh. Vô số thành phố và quốc gia họ chưa từng đặt chân tới, nằm ở bên kia lãnh thổ Legion."
     },
     {
       "type": "narration",

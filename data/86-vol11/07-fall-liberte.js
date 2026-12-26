@@ -97,7 +97,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cô thản nhiên bóp cò. Khẩu súng săn cưa nòng không có vòng thu hẹp phóng ra chùm đạn ghém tỏa rộng trước họng súng, biến nó thành thứ vũ khí sát thương người tầm gần chết chóc khôn cùng. Những viên đạn chì 9 mm lao đi với tốc độ cao, thừa sức hạ gục cả những con hươu to lớn hơn con người gấp nhiều lần một cách dễ dàng."
+      "text": "Cô thản nhiên bóp cò. Khẩu súng săn cưa nòng không có vòng thu hẹp phóng ra chùm đạn ghém tỏa rộng trước họng súng, biến nó thành thứ vũ khí sát thương người tầm gần chết chóc khôn cùng. Những viên đạn chì 9 mm lao đi với tốc độ cao, thừa sức hạ gục dễ dàng cả những con hươu to lớn hơn con người gấp nhiều lần."
     },
     {
       "type": "narration",

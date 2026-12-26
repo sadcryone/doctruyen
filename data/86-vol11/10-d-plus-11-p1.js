@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Từ những khe nứt trên lớp giáp vỡ nát và khoảng trống giữa hai thanh dẫn nòng pháo, các Vi máy lỏng rỉ ra dưới hình hài những cánh bướm ánh bạc. Lượng vi máy cấu thành bộ xử lý trung tâm của hắn tan rã thành một đàn bướm rực rỡ cố gắng bay thoát đến nơi an toàn. Đây chính là tính năng bất tử hóa từng được thử nghiệm trên Phönix rồi trang bị cho các Shepherd."
+      "text": "Từ những khe nứt trên lớp giáp vỡ nát và khoảng trống giữa hai thanh dẫn nòng pháo, các Vi máy lỏng rỉ ra dưới hình hài những cánh bướm ánh bạc. Lượng Vi máy cấu thành bộ xử lý trung tâm của hắn tan rã thành một đàn bướm rực rỡ cố gắng bay thoát đến nơi an toàn. Đây chính là tính năng bất tử hóa từng được thử nghiệm trên Phönix rồi trang bị cho các Shepherd."
     },
     {
       "type": "narration",
@@ -57,7 +57,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin tặc lưỡi đầy cay đắng. Xem ra khẩu Kampf Pfau đã hoàn thành nhiệm vụ. Năng lực của cậu nghe rõ tiếng gào thét của con Morpho vừa im bặt."
+      "text": "Shin tặc lưỡi đầy cay đắng. Xem ra khẩu Kampf Pfau đã hoàn thành nhiệm vụ. Năng lực của cậu cảm nhận rõ tiếng gào thét của con Morpho vừa bặt hẳn."
     },
     {
       "type": "narration",
@@ -233,7 +233,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Các chiếc Reginleif trang bị pháo hỗ trợ bị khựng lại tại chỗ, không kịp phát hiện và đánh chặn chúng từ trước. Và với luồng sóng xung kích bủa vây xung quanh, dù có phát hiện ra họ cũng chẳng thể né tránh."
+      "text": "Những chiếc Reginleif trang bị pháo hỗ trợ bị khựng lại tại chỗ, không kịp phát hiện và đánh chặn chúng từ trước. Và với luồng sóng xung kích bủa vây xung quanh, dù có phát hiện ra họ cũng chẳng thể né tránh."
     },
     {
       "type": "narration",
@@ -357,7 +357,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin liếc mắt tiễn đoàn tàu rồi nheo mắt lại, tập trung lắng nghe những tiếng gào thét và lời trăn trối đang dội vang bên tai."
+      "text": "Shin đưa mắt nhìn theo đoàn tàu rồi khẽ nheo lại, tập trung lắng nghe những tiếng gào thét và lời trăn trối đang dội vang bên tai."
     },
     {
       "type": "narration",
@@ -577,7 +577,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "“Aldrecht” đứng sừng sững đầy ngạo nghễ giữa chiến trường được thắp sáng bởi đống lửa trại đốt bằng xác người, như thể đang phô trương bản thân. Tiếng gào của ông vang lên không ngừng bên tai Shin thông qua năng lực của cậu."
+      "text": "“Aldrecht” đứng sừng sững đầy ngạo nghễ giữa chiến trường rực sáng ánh lửa từ đống lửa trại thiêu sống con người, như thể đang phô trương bản thân. Tiếng gào của ông vang lên không ngừng bên tai Shin thông qua năng lực của cậu."
     },
     {
       "type": "dialogue",
@@ -817,7 +817,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Các chiếc Reginleif dĩ nhiên không thể nhảy bổ vào giữa đám đông, và Wehrwolf cũng không thể sử dụng pháo tự động hay súng máy khi dân thường đứng kín trong đường bắn. Ngay cả khi cậu thử dùng loa ngoài yêu cầu họ tránh ra, cũng khó mà tin đám đông hoảng loạn kia sẽ chịu nghe lời."
+      "text": "Những chiếc Reginleif dĩ nhiên không thể nhảy bổ vào giữa đám đông, và Wehrwolf cũng không thể sử dụng pháo tự động hay súng máy khi dân thường đứng kín trong đường bắn. Ngay cả khi cậu thử dùng loa ngoài yêu cầu họ tránh ra, cũng khó mà tin đám đông hoảng loạn kia sẽ chịu nghe lời."
     },
     {
       "type": "narration",
@@ -837,7 +837,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Hồi đó chúng đâu có dai dẳng thế này… Chúng đâu có đi săn giết con người như một cuộc đi săn thế này.”"
+      "text": "“Hồi đó chúng đâu có dai dẳng thế này… Chúng đâu có truy sát con người như một cuộc đi săn thế này.”"
     },
     {
       "type": "scene-break",

@@ -229,7 +229,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lần này, Hilnå nói bằng ngôn ngữ chung của Cộng hòa và Liên bang. Với nụ cười thuần khiết như thiên sứ cùng giọng nói dịu dàng, mềm mại tựa bãi cát silic mướt mịn."
+      "text": "Lần này, Hilnå nói bằng ngôn ngữ chung của Cộng hòa và Liên bang, nở nụ cười thuần khiết như thiên sứ với giọng nói dịu dàng, mềm mại tựa bãi cát silic mướt mịn."
     },
     {
       "type": "dialogue",
@@ -648,7 +648,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Shin, giữa đội mình với đơn vị kia chỉ còn tổng cộng bảy ống phóng tên lửa thôi. Đội pháo binh muốn giữ đạn để ngăn đạn của Trauerschwan bị đánh chặn. Đúng như cô bé nói đấy: ta không thể cứ đánh gục nó hết lần này tới lần khác được.”"
+      "text": "“Shin, giữa đội mình với đơn vị kia chỉ còn tổng cộng bảy ống phóng tên lửa thôi. Đội pháo binh muốn giữ đạn để ngăn đạn của Trauerschwan bị đánh chặn. Đúng như cô ấy nói đấy: ta không thể cứ đánh gục nó hết lần này tới lần khác được.”"
     },
     {
       "type": "radio",
@@ -780,7 +780,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "cô gái máy cắt ngang cuộc trao đổi."
+      "text": "nàng Sirin cắt ngang cuộc trao đổi."
     },
     {
       "type": "narration",
@@ -980,7 +980,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nghe cuộc đối thoại qua vô tuyến và gần như mường tượng ra được nụ cười nhăn nhở khoe răng của gã phi công Vánagandr, Frederica thoáng cảm thấy hơi miễn cưỡng. Nhưng sau khi tận mắt chứng kiến cảnh tượng vừa rồi, cô bé cũng khẽ hé môi nói lời cảm tạ."
+      "text": "Nghe cuộc đối thoại qua vô tuyến và gần như mường tượng ra được nụ cười nhăn nhở khoe răng của gã phi công Vánagandr, Frederica thoáng thấy hơi gượng gạo. Nhưng sau khi tận mắt chứng kiến cảnh tượng vừa rồi, cô bé cũng khẽ hé môi nói lời cảm tạ."
     },
     {
       "type": "paragraph",
@@ -1004,7 +1004,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Đấy là *giáp trước* của các người mới cản được thôi! Thứ Vánagandr chậm chạp ì ạch nhà các người giỏi lắm thì xếp làm bức tường chắn là cùng. Mà khoan nói tới chuyện đó, ngươi ngay cả quyền chỉ huy đơn vị mình còn chẳng có, lấy tư cách gì mà ra lệnh cho đơn vị khác? Cúi đầu xuống và ngậm miệng lại đi, thứ đồ trang trí tầm thường kia!”"
+      "text": "“Đấy là *giáp trước* của các ngươi mới cản được thôi! Thứ Vánagandr chậm chạp ì ạch nhà các ngươi giỏi lắm thì xếp làm bức tường chắn là cùng. Mà khoan nói tới chuyện đó, ngươi ngay cả quyền chỉ huy đơn vị mình còn chẳng có, lấy tư cách gì mà ra lệnh cho đơn vị khác? Cúi đầu xuống và ngậm miệng lại đi, thứ đồ trang trí tầm thường kia!”"
     },
     {
       "type": "radio",
@@ -1024,7 +1024,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Dẫu sao các Eighty-Six vốn cũng quen với cảnh đám Handler của Cộng hòa thỉnh thoảng lải nhải vô nghĩa qua Cộng hưởng Tri giác và vô tuyến. Họ chẳng thèm bỏ ngoài tai lời một con Linh vật xa lạ; ngay từ đầu họ vốn chẳng buồn nghe ả nói gì."
+      "text": "Dẫu sao các Eighty-Six vốn cũng quen với cảnh đám Handler của Cộng hòa thỉnh thoảng lải nhải vô nghĩa qua Cộng hưởng Tri giác và vô tuyến. Không phải họ cố tình bỏ ngoài tai lời của một con Linh vật xa lạ, mà ngay từ đầu họ vốn chẳng buồn nghe ả nói gì."
     },
     {
       "type": "paragraph",
@@ -1560,7 +1560,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Nghe những lời đanh thép, hiên ngang của vị đội trưởng bên phía Eighty-Six, Hilnå không kìm nổi mà mở to mắt há hốc mồm kinh ngạc."
+      "text": "Nghe những lời đanh thép, hiên ngang của vị đội trưởng bên phía Eighty-Six, Hilnå không kìm nổi mà mở to mắt sững sờ."
     },
     {
       "type": "thought",
@@ -1948,7 +1948,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Có lẽ bởi cô vừa nghe đoạn đối thoại giữa Lena về quá khứ của Hilnå. Câu chuyện của cô gái kia nghe cứ như tiếng vọng của chính đời cô. Vẫn là sự phi lý tàn nhẫn đã hủy hoại cuộc đời các Eighty-Six. Mười năm trước, khi Chiến tranh Legion nổ ra, Michihi và các bạn đều chỉ là những đứa trẻ con. Họ đột ngột bị tống vào trại tập trung, bị xé xác lìa khỏi cha mẹ, ông bà và anh chị em. Họ bị kết án phải chiến đấu như linh kiện của những cỗ máy không người lái, bị ép đánh đổi mạng sống để đám Alba của Cộng hòa hưởng thái bình."
+      "text": "Có lẽ bởi cô vừa nghe đoạn đối thoại giữa Lena và Hilnå về quá khứ của cô ta. Câu chuyện của cô gái kia nghe cứ như tiếng vọng của chính đời cô. Vẫn là sự phi lý tàn nhẫn đã hủy hoại cuộc đời các Eighty-Six. Mười năm trước, khi Chiến tranh Legion nổ ra, Michihi và các bạn đều chỉ là những đứa trẻ con. Họ đột ngột bị tống vào trại tập trung, bị xé xác lìa khỏi cha mẹ, ông bà và anh chị em. Họ bị kết án phải chiến đấu như linh kiện của những cỗ máy không người lái, bị ép đánh đổi mạng sống để đám Alba của Cộng hòa hưởng thái bình."
     },
     {
       "type": "paragraph",
@@ -1992,7 +1992,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Một chiếc Lyano-Shu khác chĩa khẩu súng không giật khóa mục tiêu vào cô. Nếu nhảy né như thói quen, chân máy sẽ bị lún kẹt trong lớp tro. Gồng chặt hai bàn tay đang co cứng trên cần điều khiển, cô quyết định đứng trụ vững rồi xoay nòng pháo tự động về phía địch."
+      "text": "Một chiếc Lyano-Shu khác chĩa khẩu pháo không giật khóa mục tiêu vào cô. Nếu nhảy né như thói quen, chân máy sẽ bị lún kẹt trong lớp tro. Gồng chặt hai bàn tay đang co cứng trên cần điều khiển, cô quyết định đứng trụ vững rồi xoay nòng pháo tự động về phía địch."
     },
     {
       "type": "paragraph",

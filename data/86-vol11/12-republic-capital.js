@@ -9,7 +9,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Đó vốn là những thông tin mà một Handler quèn như Lena không đời nào có tư cách nắm giữ. Vậy nên sau khi hoàn tất mấy thao tác nhỏ nhặt ấy, cô phóng tầm mắt từ Bộ Tư lệnh Quân đội xuống Khu 1 yên ắng, tối đen như mực, nơi màn đêm tĩnh lặng đang bao trùm."
+      "text": "Đó vốn là những thông tin mà một Handler quèn như Lena không đời nào có tư cách nắm giữ. Vậy nên sau khi hoàn tất mấy thao tác nhỏ nhặt ấy, cô phóng tầm mắt từ Bộ Tư lệnh Quân đội xuống Khu 1 tối đen như mực, nơi màn đêm tĩnh lặng đang bao trùm."
     },
     {
       "type": "narration",
@@ -29,7 +29,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Để mặc thường dân trên chiến trường sẽ làm phức tạp hóa mọi chiến dịch tác chiến. Ngay cả đối với các Eighty-Six. Lena lật giở danh bạ những cái tên trong đầu, cố nghĩ xem mình có thể nhờ cậy ai để sơ tán công dân càng nhanh càng tốt mà không gây ra hỗn loạn không cần thiết."
+      "text": "Việc để mặc thường dân trên chiến trường sẽ gây trở ngại cho mọi chiến dịch tác chiến. Ngay cả đối với các Eighty-Six. Lena lật giở danh bạ những cái tên trong đầu, cố nghĩ xem mình có thể nhờ cậy ai để sơ tán công dân càng nhanh càng tốt mà không gây ra hỗn loạn không cần thiết."
     },
     {
       "type": "narration",
@@ -41,7 +41,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Không thể nào nhầm lẫn được. Chiếc xe hơi sang trọng dừng lại, và người bước xuống vén vội gấu váy khi hối hả băng qua khu vườn được thiết kế đối xứng hình học. Bà chạy vội lên cầu thang đá cẩm thạch trong bộ váy lỗi thời — người đó không ai khác chính là mẹ của Lena."
+      "text": "Không thể nào nhầm lẫn được. Chiếc xe hơi sang trọng dừng lại, và người bước xuống vén vội gấu váy, hối hả băng qua khu vườn thiết kế đối xứng hình học. Bà tất tả chạy lên cầu thang đá cẩm thạch trong bộ váy lỗi thời — người đó không ai khác chính là mẹ của Lena."
     },
     {
       "type": "narration",
@@ -85,7 +85,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Lena sững sờ không thốt nên lời vì kinh ngạc. Mẹ cô dùng đôi bàn tay gầy guộc, yếu ớt túm chặt lấy vai Lena và khẩn thiết van nài, gương mặt đầy vẻ tuyệt vọng lẫn nghiêm nghị. Như thể bà vừa trông thấy đứa con mình đang chênh vênh bên bờ vực thẳm và dùng cả hai tay nắm chặt lấy nó, cố sức kéo nó về nơi an toàn."
+      "text": "Lena sững sờ không thốt nên lời vì kinh ngạc. Mẹ cô dùng đôi bàn tay gầy guộc, yếu ớt túm chặt lấy vai Lena và khẩn thiết van nài, gương mặt đầy vẻ tuyệt vọng lẫn nghiêm nghị. Như thể bà vừa trông thấy con mình đang chênh vênh bên bờ vực thẳm và dùng cả hai tay nắm chặt lấy con, cố sức kéo con về nơi an toàn."
     },
     {
       "type": "dialogue",
@@ -117,7 +117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cô xoay gót, dồn toàn bộ ý chí của mình để gạt phắt đôi bàn tay mẹ đang vươn về phía cô."
+      "text": "Cô xoay gót, dồn toàn bộ ý chí của mình để gạt phắt đôi bàn tay mẹ đang vươn về phía mình."
     },
     {
       "type": "narration",

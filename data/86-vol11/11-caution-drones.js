@@ -22,7 +22,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Fenrir 28, rút lui đi,” Shin nói. “Các chiếc Vánagandr khác cũng vậy. Điểm mù của các anh quá nhiều, nếu cứ ở lại chiến trường nơi không phân biệt được thường dân với mìn tự hành thì—”"
+      "text": "“Fenrir 28, rút lui đi,” Shin nói. “Những chiếc Vánagandr khác cũng vậy. Điểm mù của các anh quá nhiều, nếu cứ ở lại chiến trường nơi không phân biệt được thường dân với mìn tự hành thì—”"
     },
     {
       "type": "dialogue",
@@ -38,7 +38,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chiến thuật của Legion vốn luôn lạnh lùng triệt hạ từng đơn vị địch lạnh lùng như một cỗ máy, bắt đầu từ những mục tiêu có mức độ uy hiếp cao nhất. Nhưng những gì chúng đang làm lúc này lại là sự đảo lộn hoàn toàn phi lý đối với chính chiến thuật của mình."
+      "text": "Chiến thuật của Legion vốn luôn triệt hạ từng đơn vị địch lạnh lùng như một cỗ máy, bắt đầu từ những mục tiêu có mức độ uy hiếp cao nhất. Nhưng những gì chúng đang làm lúc này lại là sự đảo lộn hoàn toàn phi lý đối với chính chiến thuật của mình."
     },
     {
       "type": "narration",
@@ -162,7 +162,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin từng kể cho cậu nghe rằng ông có vợ và con gái. Sau chiến dịch ở Liên hiệp Vương quốc, Rito đã kể lại chi tiết những giây phút cuối cùng của Aldrecht vì Shin nói cậu ấy cũng muốn biết. Và sau đó, Shin đã chia sẻ những gì cậu biết."
+      "text": "Shin từng kể cho cậu nghe rằng ông có vợ và con gái. Sau chiến dịch ở Liên hiệp Vương quốc, Rito đã kể lại chi tiết những giây phút cuối cùng của Aldrecht vì Shin bảo cũng muốn biết. Và sau đó, Shin đã chia sẻ những gì cậu biết."
     },
     {
       "type": "narration",
@@ -364,7 +364,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Tohru vội ghìm chân của Jabberwock lại. Hóa ra kẻ vừa xông vào xen ngang là một người đàn ông Alba gầy gò mặc vest công sở, đeo kính. Hai tay ông ta nắm chặt một thanh kim loại nhặt được ở đâu đó, vừa trừng mắt nhìn con mìn tự hành đang lồm cồm bò dậy trên mặt đất vừa hét lên."
+      "text": "Tohru vội ghìm chân của Jabberwock lại. Hóa ra kẻ vừa xông vào xen ngang là một người đàn ông Alba gầy gò mặc vest công sở, đeo kính. Hai tay anh ta nắm chặt một thanh kim loại nhặt được ở đâu đó, vừa trừng mắt nhìn con mìn tự hành đang lồm cồm bò dậy trên mặt đất vừa hét lên."
     },
     {
       "type": "dialogue",
@@ -376,7 +376,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi nợ cậu chuyện đó! Nên để lũ nhãi ranh này tôi lo cho!”"
+      "text": "“Tôi nợ cậu chuyện đó! Nên để lũ khốn này tôi lo cho!”"
     },
     {
       "type": "dialogue",
@@ -620,7 +620,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "radio",
-      "text": "“Toàn bộ công binh chiến đấu, quân cảnh và nhân sự bộ chỉ huy bên trong tám mươi lăm Khu vực — nhiệm vụ của các anh đã hoàn tất. Lên tàu 192… và nếu thấy thường dân Cộng hòa nào gần đó, có phải lôi họ lên tàu cũng mặc kệ. Ngay khi toàn bộ quân nhân đã lên tàu, lập tức xuất phát.”"
+      "text": "“Toàn bộ công binh chiến đấu, quân cảnh và nhân sự bộ chỉ huy bên trong tám mươi lăm Khu vực — nhiệm vụ của các anh đã hoàn tất. Lên tàu 192… và nếu thấy thường dân Cộng hòa nào gần đó, dù có phải lôi xềnh xệch họ lên tàu cũng mặc kệ, cứ đưa hết lên. Ngay khi toàn bộ quân nhân đã lên tàu, lập tức xuất phát.”"
     },
     {
       "type": "narration",

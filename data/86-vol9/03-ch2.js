@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ký hiệu Cá nhân Laughing Fox chẳng còn thấy đâu nữa."
+      "text": "Chẳng còn thấy bóng dáng Ký hiệu Cá nhân Laughing Fox đâu nữa."
     },
     {
       "type": "thought",
@@ -29,7 +29,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một đặc trưng của các cơ sở quân sự thuộc Thánh Quốc là chúng được thiết kế để cách ly hoàn toàn với thế giới bên ngoài. Hệ thống tường bao kết hợp cùng những tấm cửa chớp trong suốt chuyên dụng tạo nên lớp niêm phong kín khí bao bọc lấy nhà chứa dã chiến nơi Shin đang đứng. Không khí bên trong đều phải đi qua hệ thống cửa thông gió lọc bụi."
+      "text": "Đặc trưng của các cơ sở quân sự thuộc Thánh Quốc là thiết kế cách ly hoàn toàn với thế giới bên ngoài. Hệ thống tường bao kết hợp cùng những tấm cửa chớp trong suốt chuyên dụng tạo nên lớp niêm phong kín khí bao bọc lấy nhà chứa dã chiến nơi Shin đang đứng. Không khí bên trong đều phải đi qua hệ thống cửa thông gió lọc bụi."
     },
     {
       "type": "narration",
@@ -65,7 +65,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nửa phía trước bán cầu của bộ tư lệnh chiếu bản đồ tác chiến lên màn hình ba chiều. Khi tư lệnh Quân đoàn 3 cất tiếng, một điểm ở góc phần tư phía bắc trên bản đồ—nơi thuộc lãnh địa của Legion—bắt đầu nhấp nháy."
+      "text": "Nửa bán cầu phía trước của bộ tư lệnh chiếu bản đồ tác chiến lên màn hình ba chiều. Khi tư lệnh Quân đoàn 3 cất tiếng, một điểm ở góc phần tư phía bắc trên bản đồ—nơi thuộc lãnh địa của Legion—bắt đầu nhấp nháy."
     },
     {
       "type": "dialogue",
@@ -97,7 +97,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Tùy từng quốc gia mà định nghĩa về *quân đoàn* có thể khác nhau, nhưng thông thường, đó là một đại đơn vị gồm nhiều sư đoàn hợp lại với quân số xấp xỉ mười vạn binh sĩ. Grethe nắm quyền chỉ huy một lữ đoàn và một trung đoàn—những đơn vị nhỏ hơn cấp sư đoàn—ấy thế mà việc bà được trao trọng trách ấy khi mới ngoài hai mươi tuổi đã là một ngoại lệ chỉ có thể xảy ra trong thời chiến. Một cô bé tuổi trăng tròn mà ngồi ghế tư lệnh quân đoàn thì đã vượt xa khỏi khái niệm ngoại lệ rồi. Chuyện này thật sự quá đỗi kỳ lạ."
+      "text": "Tùy từng quốc gia mà định nghĩa về *quân đoàn* có thể khác nhau, nhưng thông thường, đó là một đại đơn vị gồm nhiều sư đoàn hợp lại với quân số xấp xỉ mười vạn binh sĩ. Grethe nắm quyền chỉ huy một lữ đoàn và một trung đoàn—những đơn vị nhỏ hơn cấp sư đoàn—ấy thế mà việc bà được trao trọng trách ấy khi mới ngoài hai mươi tuổi đã là một ngoại lệ chỉ có thể xảy ra trong thời chiến. Một thiếu nữ mới tuổi trăng tròn mà đã ngồi ghế tư lệnh quân đoàn thì vượt xa khỏi khái niệm ngoại lệ rồi. Chuyện này thật sự quá đỗi kỳ lạ."
     },
     {
       "type": "narration",
@@ -113,7 +113,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lena không giấu nổi vẻ lúng túng, khiến Hilnå bật ra một tràng cười lanh lảnh dễ mến. Mái tóc vàng suôn mượt của cô nhạt màu như tia nắng xuân. Đôi mắt cô mang sắc vàng kim dịu ngọt của buổi chạng vạng. Đôi bờ vai mảnh dẻ tựa cánh thiên nga cùng cánh tay thon nhỏ khuất sau lớp y phục trắng muốt. Cô bé cầm một cây trượng chỉ huy cao hơn cả người mình; đó là một ống thủy tinh gắn những chiếc chuông nhỏ, mỗi lần khẽ lay động lại ngân lên thanh âm trong trẻo."
+      "text": "Lena không giấu nổi vẻ lúng túng, khiến Hilnå bật ra một tràng cười lanh lảnh dễ mến. Mái tóc vàng suôn mượt của cô nhạt màu như tia nắng xuân. Đôi mắt cô mang sắc vàng kim dịu ngọt của buổi chạng vạng. Đôi bờ vai mảnh dẻ tựa cánh thiên nga cùng cánh tay thon nhỏ khuất sau lớp y phục trắng muốt. Cô cầm một cây trượng chỉ huy cao hơn cả người mình; đó là một ống thủy tinh gắn những chiếc chuông nhỏ, mỗi lần khẽ lay động lại ngân lên thanh âm trong trẻo."
     },
     {
       "type": "narration",
@@ -149,11 +149,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt vàng kim của cô đảo quanh đầy căng thẳng, chẳng khác nào chú mèo con vừa bị mắng. Phải, bất chấp những lời vừa thốt ra, Hilnå hoàn toàn không có ác ý gì. Chỉ là lối suy nghĩ của cô bé hơi khác—hay đúng hơn là khác từ gốc rễ—so với Lena mà thôi."
+      "text": "Đôi mắt vàng kim của cô đảo quanh đầy căng thẳng, chẳng khác nào chú mèo con vừa bị mắng. Phải, bất chấp những lời vừa thốt ra, Hilnå hoàn toàn không có ác ý gì. Chỉ là lối suy nghĩ của cô hơi khác—hay đúng hơn là khác từ gốc rễ—so với Lena mà thôi."
     },
     {
       "type": "narration",
-      "text": "Ngoài ra, ngôn ngữ của Thánh Quốc cũng khác với ngôn ngữ chung mà Cộng hòa và Liên bang sử dụng. Tuy nhiên, Hilnå vẫn luôn giao tiếp bằng tiếng chung kể từ lúc Lena và Lữ đoàn Biệt kích đặt chân tới Thánh Quốc để tiện cho họ. Cô bé nói trôi chảy tự nhiên đến mức đôi khi Lena quên bẵng rằng đó không phải tiếng mẹ đẻ của cô."
+      "text": "Ngoài ra, ngôn ngữ của Thánh Quốc cũng khác với ngôn ngữ chung mà Cộng hòa và Liên bang sử dụng. Tuy nhiên, Hilnå vẫn luôn giao tiếp bằng tiếng chung kể từ lúc Lena và Lữ đoàn Biệt kích đặt chân tới Thánh Quốc để tiện cho họ. Cô nói trôi chảy tự nhiên đến mức đôi khi Lena quên bẵng rằng đó không phải tiếng mẹ đẻ của Hilnå."
     },
     {
       "type": "dialogue",
@@ -169,7 +169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Viên sĩ quan tham mưu lại ho khan một tiếng nữa. Lần này, Hilnå nhún vai một cái rõ điệu. Ánh mắt viên sĩ quan vẫn nhìn thẳng về phía trước, nhưng trong cái nhìn ấy ánh lên vẻ trìu mến dịu dàng như dành cho cô em gái nhỏ, xen lẫn lòng tôn kính sâu sắc dành cho nàng công chúa khả ái. Cảnh tượng ấy khiến Lena thấy ấm lòng. Xem ra vị tư lệnh quân đoàn bé nhỏ này rất được thuộc cấp yêu mến."
+      "text": "Viên sĩ quan tham mưu lại ho khan một tiếng nữa. Lần này, Hilnå nhún vai một cái rõ điệu. Ánh mắt viên sĩ quan vẫn nhìn thẳng về phía trước, nhưng trong cái nhìn ấy ánh lên vẻ trìu mến dịu dàng như dành cho cô em gái nhỏ, xen lẫn lòng tôn kính sâu sắc dành cho nàng công chúa khả ái. Cảnh tượng ấy khiến Lena thấy ấm lòng. Xem ra vị tư lệnh quân đoàn nhỏ nhắn này rất được thuộc cấp yêu mến."
     },
     {
       "type": "dialogue",
@@ -185,7 +185,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Tiên Tri là tên chúng tôi gọi những người được ban cho dị năng của tộc Heliodor, thưa Đại tá. Có thể miêu tả năng lực đó là khả năng cảm nhận trước các mối nguy hiểm đang tiến lại gần bản thân, thân quyến và đồng đội của mình. Không giống thuật thấu thị của tộc Pyrope hay khả năng tiên đoán tương lai của tộc Sapphira, họ không thể quan sát trực diện mối đe dọa một cách hữu hình, nhưng bù lại, bán kính phát hiện hiệu quả rộng lớn hơn rất nhiều. Các sĩ quan Tiên Tri thế hệ chúng tôi có thể cảm nhận được toàn bộ khu vực quanh các quốc gia thân hữu ở vùng cực tây.”"
+      "text": "“Tiên Tri là tên chúng tôi gọi những người được ban cho dị năng của tộc Heliodor, thưa Đại tá. Có thể miêu tả năng lực đó là khả năng cảm nhận trước các mối nguy hiểm đang tiến lại gần bản thân, thân quyến và đồng đội của mình. Không giống thuật thấu thị của tộc Pyrope hay khả năng tiên đoán tương lai của tộc Sapphira, họ không thể quan sát trực diện hình hài mối đe dọa, nhưng bù lại, bán kính phát hiện hiệu quả rộng lớn hơn rất nhiều. Các sĩ quan Tiên Tri thế hệ chúng tôi có thể cảm nhận được toàn bộ khu vực quanh các quốc gia thân hữu ở vùng cực tây.”"
     },
     {
       "type": "dialogue",
@@ -297,7 +297,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Có điều, cảm giác như họ đang tôn thờ vị tư lệnh quân đoàn của mình vậy. Họ mang theo chân dung của cô bên mình, hở chút là cầu nguyện trước bức ảnh hay ngâm nga tên cô. Những lá cờ in hình cô bé tung bay khắp nơi, còn tiếng kinh cầu của đám lính vô diện thì văng vẳng ở mọi ngóc ngách. Sự cuồng tín tôn giáo bao trùm toàn bộ cảnh tượng ấy khiến người ta thấy gai người, nhưng trên hết…"
+      "text": "Có điều, cảm giác như họ đang tôn thờ vị tư lệnh quân đoàn của mình vậy. Họ mang theo chân dung của cô bên mình, hở chút là cầu nguyện trước bức ảnh hay ngâm nga tên cô. Những lá cờ in hình cô tung bay khắp nơi, còn tiếng kinh cầu của đám lính vô diện thì văng vẳng ở mọi ngóc ngách. Sự cuồng tín tôn giáo bao trùm toàn bộ cảnh tượng ấy khiến người ta thấy gai người, nhưng trên hết…"
     },
     {
       "type": "dialogue",
@@ -333,7 +333,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Tro núi lửa hình thành từ mắc-ma nóng chảy phun trào từ lòng đất lên bề mặt dưới dạng các hạt rắn. Về bản chất, chúng là những mảnh thủy tinh tự nhiên li ti. Cạnh của chúng sắc như dao cạo, dễ dàng rạch nát da thịt và nhãn cầu. Hít phải chúng trong thời gian dài sẽ gây tổn thương nghiêm trọng cho phổi. Nói đơn giản thì đây không phải chiến trường mà con người có thể sống sót nếu để hở bất kỳ phần cơ thể nào ra ngoài một cách vô ích."
+      "text": "Tro núi lửa hình thành từ mắc-ma nóng chảy phun trào từ lòng đất lên bề mặt dưới dạng các hạt rắn. Về bản chất, chúng là những mảnh thủy tinh tự nhiên li ti. Cạnh của chúng sắc như dao cạo, dễ dàng rạch nát da thịt và nhãn cầu. Hít phải chúng trong thời gian dài sẽ gây tổn thương nghiêm trọng cho phổi. Nói đơn giản thì đây không phải chiến trường mà con người có thể sống sót nếu để hở bất kỳ phần cơ thể nào ra ngoài."
     },
     {
       "type": "narration",
@@ -369,7 +369,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Viên sĩ quan tham mưu dự buổi họp tác chiến đã dịch nghĩa câu đó cho cậu nghe. Anh ta hiểu tiếng Liên bang, và khi ngâm lên những lời ấy, anh ta đặt một tay lên túi ngực bộ quân phục màu xám ngọc trai. Hẳn bên trong có một chiếc mặt dây chuyền hay thứ gì tương tự đựng ảnh chân dung cô bé, bởi dáng vẻ của anh ta khi thực hiện cử chỉ đó thành kính hệt như một tín đồ ngoan đạo."
+      "text": "Viên sĩ quan tham mưu dự buổi họp tác chiến đã dịch nghĩa câu đó cho cậu nghe. Anh ta hiểu tiếng Liên bang, và khi ngâm lên những lời ấy, anh ta đặt một tay lên túi ngực bộ quân phục màu xám ngọc trai. Hẳn bên trong có một chiếc mặt dây chuyền hay thứ gì tương tự đựng ảnh chân dung cô, bởi dáng vẻ của anh ta khi thực hiện cử chỉ đó thành kính hệt như một tín đồ ngoan đạo."
     },
     {
       "type": "narration",
@@ -589,7 +589,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đó là chất giọng lanh lảnh… của một bé gái. Frederica vô thức đưa mắt nhìn về phía chủ nhân giọng nói—kẻ có chỏm tóc vừa lọt vào tầm mắt cô bé. Nhìn xuống thấp hơn một chút, cô chạm phải một đôi mắt vàng kim đang trừng trừng nhìn lại mình."
+      "text": "Đó là chất giọng lanh lảnh… của một bé gái. Frederica vô thức đưa mắt nhìn về phía chủ nhân giọng nói—kẻ có chỏm tóc vừa lọt vào tầm mắt cô bé. Nhìn xuống thấp hơn một chút, cô bé chạm phải một đôi mắt vàng kim đang trừng trừng nhìn lại mình."
     },
     {
       "type": "narration",
@@ -617,7 +617,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Frederica liền phá lên cười ha hả chẳng chút giữ kẽ (hẳn là để trả đũa câu móc mỉa ban nãy của đối phương), khiến cô bé kia trừng mắt nhìn cô, đuôi mắt xếch ngược lên đầy phẫn uất."
+      "text": "Frederica liền phá lên cười ha hả chẳng chút giữ kẽ (hẳn là để trả đũa câu móc mỉa ban nãy của đối phương), khiến cô bé kia trừng mắt nhìn lại, đuôi mắt xếch ngược lên đầy phẫn uất."
     },
     {
       "type": "image",
@@ -687,7 +687,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Quả nhiên, giới quý tộc lúc nào cũng có xu hướng thích phô trương màu mè. Lớp sơn lòe loẹt chói mắt thế này chẳng thể dùng để ngụy trang trên chiến trường tro tàn của Thánh Quốc, mà ở địa hình đô thị hay rừng rậm mặt trận phía tây Liên bang lại càng vô dụng."
+      "text": "Quả nhiên, giới quý tộc lúc nào cũng thích phô trương màu mè. Lớp sơn lòe loẹt chói mắt thế này chẳng thể dùng để ngụy trang trên chiến trường tro tàn của Thánh Quốc, mà ở địa hình đô thị hay rừng rậm mặt trận phía tây Liên bang lại càng vô dụng."
     },
     {
       "type": "narration",
@@ -703,7 +703,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi hiểu anh có lòng tốt muốn hỏi thăm, nhưng tôi không cần một lính mới lần đầu ra trận lên mặt đối xử với mình như trẻ con đâu… Phiền anh đừng có ra vẻ bề trên với tôi như thế, làm ơn và cảm ơn.”"
+      "text": "“Tôi hiểu anh có lòng tốt muốn hỏi thăm, nhưng tôi không cần một lính mới lần đầu ra trận lên mặt đối xử với mình như trẻ con đâu… Phiền anh đừng có lên mặt dạy đời tôi như thế, cảm ơn.”"
     },
     {
       "type": "scene-break",
@@ -719,7 +719,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "*Vậy là cô bé đã trò chuyện với các Eighty-Six rồi sao?* Lena tự hỏi. Lữ đoàn Viễn chinh vốn được bố trí khu doanh trại tách biệt khỏi quân đội Thánh Quốc cơ mà."
+      "text": "*Vậy là Hilnå đã trò chuyện với các Eighty-Six rồi sao?* Lena tự hỏi. Lữ đoàn Viễn chinh vốn được bố trí khu doanh trại tách biệt khỏi quân đội Thánh Quốc cơ mà."
     },
     {
       "type": "dialogue",
@@ -727,7 +727,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ra là cô bé đã tiếp xúc với họ rồi."
+      "text": "Ra là Hilnå đã tiếp xúc với họ rồi."
     },
     {
       "type": "narration",
@@ -971,7 +971,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô bé được gọi là “Công chúa” phồng má giận dỗi, nhưng anh ta chẳng hề nhượng bộ. Cuối cùng, cô bé đành nhún gấu váy hành lễ một cách miễn cưỡng."
+      "text": "Cô bé được gọi là “Công chúa” phồng má giận dỗi, nhưng anh ta chẳng hề nhượng bộ. Cuối cùng, cô bé đành miễn cưỡng nhún gấu váy hành lễ."
     },
     {
       "type": "dialogue",
@@ -983,7 +983,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Frederica định há miệng đáp trả lời khiêu khích lộ liễu ấy, nhưng Shin đã kịp bịt miệng cô bé lại bằng cách kéo sụp chiếc mũ quân đội xuống quá mũi cô."
+      "text": "Frederica định há miệng đáp trả lời khiêu khích lộ liễu ấy, nhưng Shin đã kịp bịt miệng cô bé lại bằng cách kéo sụp chiếc mũ quân đội xuống quá mũi cô bé."
     },
     {
       "type": "thought",
@@ -1203,7 +1203,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một nhóm người mặc đồ điều khiển màu đỏ chu sa tiến lại gần, tiếng ủng quân đội nện vang trên sàn. Nữ sĩ quan tóc vàng dẫn đầu, mang quân hàm đại úy, giơ tay chào điều lệnh trong khi liếc nhìn Shin và Frederica một cách khá lộ liễu."
+      "text": "Một nhóm người mặc đồ điều khiển màu đỏ chu sa tiến lại gần, tiếng ủng quân đội nện vang trên sàn. Nữ sĩ quan tóc vàng dẫn đầu, mang quân hàm đại úy, giơ tay chào điều lệnh trong lúc liếc nhìn Shin và Frederica đầy lộ liễu."
     },
     {
       "type": "dialogue",
@@ -1435,7 +1435,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lúc bấy giờ, Shiden đã thấy trông cậu thật thảm hại."
+      "text": "Lúc bấy giờ, Shiden thấy bộ dạng cậu thật thảm hại."
     },
     {
       "type": "dialogue",
@@ -1887,7 +1887,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "*Là cô ấy, vị tướng nhỏ nhắn của Thánh Quốc.* Cô chỉ lớn hơn Frederica chừng hai, ba tuổi và nhỏ hơn Kurena vài tuổi. Cô thỉnh thoảng vẫn xuất hiện ở doanh trại của Lữ đoàn Biệt kích, nên Kurena khá quen mặt. Họ thậm chí còn từng nói chuyện với nhau đôi câu. Mới vài ngày trước thôi… Phải, ngay khoảng thời gian Shin bảo cô làm pháo thủ cho Trauerschwan."
+      "text": "*Là vị tướng nhỏ nhắn của Thánh Quốc.* Cô chỉ lớn hơn Frederica chừng hai, ba tuổi và nhỏ hơn Kurena vài tuổi. Cô thỉnh thoảng vẫn xuất hiện ở doanh trại của Lữ đoàn Biệt kích, nên Kurena khá quen mặt. Họ thậm chí còn từng nói chuyện với nhau đôi câu. Mới vài ngày trước thôi… Phải, ngay khoảng thời gian Shin bảo cô làm pháo thủ cho Trauerschwan."
     },
     {
       "type": "scene-break",
@@ -1939,7 +1939,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô từng chối bay chối biến tình cảm của mình vô số lần, nhưng chưa bao giờ nói thẳng ngay trước mặt Shin như thế. Thế nhưng trong khi Kurena luống cuống thấy rõ, Shin lại nhìn cô gái nhỏ kia, sững sờ theo một cách hoàn toàn khác."
+      "text": "Cô từng chối bay chối biến tình cảm của mình vô số lần, nhưng chưa bao giờ nói thẳng ngay trước mặt Shin như thế. Thế nhưng trong khi Kurena luống cuống thấy rõ, Shin lại nhìn thiếu nữ nhỏ nhắn kia, sững sờ vì một lẽ hoàn toàn khác."
     },
     {
       "type": "dialogue",
@@ -1983,7 +1983,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vẫn là giọng nói ấy, nhưng bằng cách nào đó, nó vang lên thật trầm hùng và rõ ràng, bất chấp tiếng nhiễu rè rè thô ráp của máy liên lạc vô tuyến."
+      "text": "Vẫn là giọng nói ấy, nhưng chẳng hiểu sao lại vang lên thật trầm hùng và rõ ràng, át đi tiếng nhiễu rè rè thô ráp của máy liên lạc vô tuyến."
     },
     {
       "type": "dialogue",

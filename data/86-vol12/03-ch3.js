@@ -5,7 +5,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
   "content": [
     {
       "type": "narration",
-      "text": "Hàng chục con sông từng chảy qua phía nam sông Roginia nay đã hợp lưu, tạo thành tuyến thoát lũ Tataswa mới. Chỗ rộng nhất của nó lên tới ba trăm kilômét, với lưu lượng nước cuồn cuộn đổ qua."
+      "text": "Hàng chục con sông từng chảy qua phía nam sông Roginia nay đã hợp lưu, tạo thành kênh thoát lũ Tataswa mới. Chỗ rộng nhất của nó lên tới ba trăm kilômét, với lưu lượng nước cuồn cuộn đổ qua."
     },
     {
       "type": "narration",
@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nó có chiếc cổ dài và cái đầu hình tam giác tựa đầu rồng, trên đỉnh đầu trang điểm bằng chiếc sừng tựa vương miện. Bá chủ của vùng biển phương bắc—một con leviathan."
+      "text": "Nó có chiếc cổ dài và cái đầu hình tam giác tựa đầu rồng, trên đỉnh đầu trang điểm bằng chiếc sừng tựa vương miện. Bá chủ của vùng biển phương bắc—một con Leviathan."
     },
     {
       "type": "narration",
@@ -25,15 +25,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đại đội thiết giáp đang truy kích Trung đoàn Hail Mary chết trân nhìn sự xuất hiện bất ngờ của bậc quân vương này với ánh mắt bàng hoàng. Nó cao tới bảy mươi mét—dù vẫn còn nhỏ so với đồng loại leviathan, nhưng đặt cạnh con người nhỏ bé, nó chẳng khác nào một gã khổng lồ. Chỉ riêng sự hiện diện của nó đã gieo rắc kinh hoàng và tuyệt vọng vào tâm khảm tất cả những ai chứng kiến."
+      "text": "Đại đội thiết giáp đang truy kích Trung đoàn Kính Mừng Maria chết trân nhìn sự xuất hiện bất ngờ của bậc quân vương này với ánh mắt bàng hoàng. Nó cao tới bảy mươi mét—dù vẫn còn nhỏ so với đồng loại Leviathan, nhưng đặt cạnh con người nhỏ bé, nó chẳng khác nào một gã khổng lồ. Chỉ riêng sự hiện diện của nó đã gieo rắc kinh hoàng và tuyệt vọng vào tâm khảm tất cả những ai chứng kiến."
     },
     {
       "type": "narration",
-      "text": "Tàn quân của Trung đoàn Hail Mary, vốn đã bị dồn vào bước đường cùng, đông cứng lại khi nỗi tuyệt vọng lấn át cả sợ hãi. Vài binh sĩ thuộc đại đội thiết giáp—những người nãy giờ vẫn dùng ý chí sắt đá được tôi luyện để kìm nén cơn phẫn nộ chính đáng và sát khí trong lúc chờ lệnh khai hỏa—cũng không thể giấu nổi sự hoảng loạn trước cảnh tượng này."
+      "text": "Tàn quân của Trung đoàn Kính Mừng Maria, vốn đã bị dồn vào bước đường cùng, đông cứng lại khi nỗi tuyệt vọng lấn át cả sợ hãi. Vài binh sĩ thuộc đại đội thiết giáp—những người nãy giờ vẫn dùng ý chí sắt đá được tôi luyện để kìm nén cơn phẫn nộ chính đáng và sát khí trong lúc chờ lệnh khai hỏa—cũng không thể giấu nổi sự hoảng loạn trước cảnh tượng này."
     },
     {
       "type": "narration",
-      "text": "Từng người một bóp cò, tiếng súng máy hạng nặng nổ giòn tan vang vọng khắp khu vực. Những viên đạn đủ sức xé đôi một con người găm thẳng vào lớp vảy trong suốt của con leviathan, thế nhưng lại bị lớp vảy giáp bên dưới hất văng dễ như trở bàn tay. Bá chủ đại dương này vốn có thể giao chiến sòng phẳng với siêu hàng không mẫu hạm và tuần dương hạm cao tốc trang bị pháo phóng bom chìm bốn mươi xăng-ti-mét. Vài viên đạn 12,7 mm chẳng khác nào muỗi đốt inox đối với nó."
+      "text": "Từng người một bóp cò, tiếng súng máy hạng nặng nổ giòn tan vang vọng khắp khu vực. Những viên đạn đủ sức xé đôi một con người găm thẳng vào lớp vảy trong suốt của con Leviathan, thế nhưng lại bị lớp vảy giáp bên dưới hất văng dễ như trở bàn tay. Bá chủ đại dương này vốn có thể giao chiến sòng phẳng với siêu hàng không mẫu hạm và tuần dương hạm cao tốc trang bị pháo phóng bom chìm bốn mươi xăng-ti-mét. Vài viên đạn 12,7 mm chẳng thấm vào đâu đối với nó."
     },
     {
       "type": "narration",
@@ -41,7 +41,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Con leviathan hướng cả ba con mắt về phía đại đội thiết giáp rồi há rộng chiếc miệng khổng lồ. Ngay khoảnh khắc tiếp theo, một luồng hỏa diễm xanh biếc quét ngang, thiêu rụi toàn bộ đội hình Vánagandr. Tia nhiệt xuyên thủng dễ dàng tháp pháo, thân xe, lớp gốm kết dính lẫn kim loại nặng cấu thành giáp phức hợp của chúng. Nó kích nổ toàn bộ đạn pháo bên trong tháp pháo, khiến từng chiếc Vánagandr lần lượt bùng cháy dữ dội."
+      "text": "Con Leviathan hướng cả ba con mắt về phía đại đội thiết giáp rồi há rộng chiếc miệng khổng lồ. Ngay khoảnh khắc tiếp theo, một luồng hỏa diễm xanh biếc quét ngang, thiêu rụi toàn bộ đội hình Vánagandr. Tia nhiệt xuyên thủng dễ dàng tháp pháo, thân xe, lớp gốm kết dính lẫn kim loại nặng cấu thành giáp phức hợp của chúng. Nó kích nổ toàn bộ đạn pháo bên trong tháp pháo, khiến từng chiếc Vánagandr lần lượt bùng cháy dữ dội."
     },
     {
       "type": "narration",
@@ -49,11 +49,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Con leviathan vô cảm nhìn xuống những khối sắt thép đang bốc cháy rừng rực một lúc. Khi thấy không còn kẻ nào cử động nữa, nó lại lặn xuống làn nước dệt gấm của tuyến thoát lũ Tataswa mới."
+      "text": "Con Leviathan vô cảm nhìn xuống những khối sắt thép đang bốc cháy rừng rực một lúc. Khi thấy không còn kẻ nào cử động nữa, nó lại lặn xuống làn nước dệt gấm của kênh thoát lũ Tataswa mới."
     },
     {
       "type": "narration",
-      "text": "Những kẻ còn sót lại chỉ là tàn quân hóa đá của Trung đoàn Hail Mary. Phải mất một lúc lâu sau, họ mới dám thở hắt ra hơi thở bị dồn nén bấy lâu."
+      "text": "Những kẻ còn sót lại chỉ là tàn quân hóa đá của Trung đoàn Kính Mừng Maria. Phải mất một lúc lâu sau, họ mới dám thở hắt ra hơi thở bị dồn nén bấy lâu."
     },
     {
       "type": "dialogue",
@@ -85,7 +85,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mele nhìn chằm chằm vào mặt nước nơi con leviathan vừa biến mất, kinh ngạc đến tột độ. Uy nghi của bạo chúa loài rồng nơi biển sâu đã khắc sâu vào tim cậu một ấn tượng chấn động chẳng khác nào thần khải. Sinh vật khổng lồ, kinh hoàng, tựa như đến từ thế giới khác ấy. Con quái vật đó đã xuất hiện… để cứu công chúa."
+      "text": "Mele nhìn chằm chằm vào mặt nước nơi con Leviathan vừa biến mất, kinh ngạc đến tột độ. Uy nghi của bạo chúa loài rồng nơi biển sâu đã khắc sâu vào tim cậu một ấn tượng chấn động chẳng khác nào thần khải. Sinh vật khổng lồ, kinh hoàng, tựa như đến từ thế giới khác ấy. Con quái vật đó đã xuất hiện… để cứu công chúa."
     },
     {
       "type": "narration",
@@ -97,19 +97,19 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“—Dựa trên đoạn phim ghi lại, con leviathan xuất hiện là một con Fisara, một phân loài cỡ nhỏ của giống Musukura.”"
+      "text": "“—Dựa trên đoạn phim ghi lại, con Leviathan xuất hiện là một con Fisara, một phân loài cỡ nhỏ của giống Musukura.”"
     },
     {
       "type": "narration",
-      "text": "Là chỉ huy của các tộc Biển Lớn, Ishmael đương nhiên được triệu tập để giải thích tình hình. Các sĩ quan đứng quây quanh trong phòng họp lớn tại bộ tư lệnh hợp nhất của chiến tuyến bắc thứ hai, còn Ishmael thì bình thản đứng đối diện họ. Mang danh “con trai” của tư lệnh hạm đội, cả đời anh đã quen vật lộn với biển dữ và leviathan. Với anh, giới quý tộc Đế quốc chẳng có gì đáng sợ dù chỉ một ly."
+      "text": "Là chỉ huy của các tộc Biển Lớn, Ishmael đương nhiên được triệu tập để giải thích tình hình. Các sĩ quan đứng quây quanh trong phòng họp lớn tại bộ tư lệnh hợp nhất của chiến tuyến bắc thứ hai, còn Ishmael thì bình thản đứng đối diện họ. Mang danh “con trai” của tư lệnh hạm đội, cả đời anh đã quen vật lộn với biển dữ và Leviathan. Với anh, giới quý tộc Đế quốc chẳng có gì đáng sợ dù chỉ một ly."
     },
     {
       "type": "dialogue",
-      "text": "“Hàng năm, các tảng băng trôi từ biển bắc thường dạt vào bờ biển các Hải Quốc. Thỉnh thoảng, mấy con leviathan non—chủ yếu là loài Monokera cỡ nhỏ hoặc loài Leuca cỡ trung—lại bò lên băng trôi rồi bị cuốn đi theo. Khi chuyện đó xảy ra, cả bầy leviathan vốn bình thường chẳng bao giờ bén mảng tới vùng biển của chúng tôi sẽ bơi sang tìm con. Có lẽ con này đã tiến vào Liên bang qua cảng Zinori rồi bơi ngược dòng sông Hiyano.”"
+      "text": "“Hàng năm, các tảng băng trôi từ biển bắc thường dạt vào bờ biển các Hải Quốc. Thỉnh thoảng, mấy con Leviathan non—chủ yếu là loài Monokera cỡ nhỏ hoặc loài Leuca cỡ trung—lại bò lên băng trôi rồi bị cuốn đi theo. Khi chuyện đó xảy ra, cả bầy Leviathan vốn bình thường chẳng bao giờ bén mảng tới vùng biển của chúng tôi sẽ bơi sang tìm con. Có lẽ con này đã tiến vào Liên bang qua cảng Zinori rồi bơi ngược dòng sông Hiyano.”"
     },
     {
       "type": "narration",
-      "text": "Sông Hiyano chảy từ tây sang đông dọc theo phần phía bắc của lưu vực Womisam, rồi uốn lượn lên phía bắc và thông ra cảng quân sự duy nhất ở phương bắc của Đế quốc là Zinori. Cảng này giáp ranh với lãnh hải các Hải Quốc, nên việc một con leviathan tiến vào Zinori rồi bơi ngược dòng sông Hiyano hoàn toàn không phải chuyện bất khả thi."
+      "text": "Sông Hiyano chảy từ tây sang đông dọc theo phần phía bắc của lưu vực Womisam, rồi uốn lượn lên phía bắc và thông ra cảng quân sự duy nhất ở phương bắc của Đế quốc là Zinori. Cảng này giáp ranh với lãnh hải các Hải Quốc, nên việc một con Leviathan tiến vào Zinori rồi bơi ngược dòng sông Hiyano hoàn toàn không phải chuyện bất khả thi."
     },
     {
       "type": "dialogue",
@@ -153,15 +153,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Đúng không? Vả lại, dù có là con non thì nó vẫn là leviathan. Ngay cả con non của giống nhỏ như Monokera cũng to lớn và khỏe hơn con người nhiều. Chúng có bộ phận sắc như cưa đủ sức cắt đứt cả tấm kim loại. Còn con non của giống Musukura thì hoàn toàn vượt quá tầm kiểm soát của chúng ta. Chỉ cần ai đó bén mảng lại gần, nó sẽ thiêu ra tro ngay… Với lại ngay từ đầu…”"
+      "text": "“Đúng không? Vả lại, dù có là con non thì nó vẫn là Leviathan. Ngay cả con non của giống nhỏ như Monokera cũng to lớn và khỏe hơn con người nhiều. Chúng có bộ phận sắc như cưa đủ sức cắt đứt cả tấm kim loại. Còn con non của giống Musukura thì hoàn toàn vượt quá tầm kiểm soát của chúng ta. Chỉ cần ai đó bén mảng lại gần, nó sẽ thiêu ra tro ngay… Với lại ngay từ đầu…”"
     },
     {
       "type": "narration",
-      "text": "Ishmael nhếch môi cười gượng. Các tộc Biển Lớn thất bại trong việc săn lùng leviathan, nhưng dãy núi Nanh Rồng của Liên hiệp Vương quốc và thánh sơn Tổ Địa Long của khối Đồng minh quả thực được đặt tên theo một loài sinh vật khác."
+      "text": "Ishmael nhếch môi cười gượng. Các tộc Biển Lớn thất bại trong việc săn lùng Leviathan, nhưng dãy núi Nanh Rồng của Liên hiệp Vương quốc và thánh sơn Tổ Địa Long của khối Đồng minh quả thực được đặt tên theo một loài sinh vật khác."
     },
     {
       "type": "dialogue",
-      "text": "“…Loài địa long trên đất liền cũng bị săn đuổi đến tuyệt chủng rồi, phải không? Và cũng giống như việc chúng ta không thể dùng radar hay máy bay chiến đấu được nữa, cả địa long lẫn leviathan đều chẳng còn đáng gờm khi rời khỏi lãnh địa tự nhiên của mình.”"
+      "text": "“…Loài địa long trên đất liền cũng bị săn đuổi đến tuyệt chủng rồi, phải không? Và cũng giống như việc chúng ta không thể dùng radar hay máy bay chiến đấu được nữa, cả địa long lẫn Leviathan đều chẳng còn đáng gờm khi rời khỏi lãnh địa tự nhiên của mình.”"
     },
     {
       "type": "narration",
@@ -169,15 +169,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tin tức tương tự cũng truyền tới Lữ đoàn Biệt kích Tám Sáu, lúc này đang chuẩn bị cho chiến dịch tiến công gần tuyến thoát lũ Tataswa mới. Trong một cuộc họp định kỳ giữa các chỉ huy của Liên bang, Đồng minh và Liên hiệp Vương quốc nhằm đảm bảo không phát sinh mâu thuẫn giữa binh sĩ các nước, đại diện của Vika là Zashya đã phát biểu như sau:"
+      "text": "Tin tức tương tự cũng truyền tới Lữ đoàn Biệt kích Tám Sáu, lúc này đang chuẩn bị cho chiến dịch tiến công gần kênh thoát lũ Tataswa mới. Trong một cuộc họp định kỳ giữa các chỉ huy của Liên bang, Đồng minh và Liên hiệp Vương quốc nhằm đảm bảo không phát sinh mâu thuẫn giữa binh sĩ các nước, đại diện của Vika là Zashya đã phát biểu như sau:"
     },
     {
       "type": "dialogue",
-      "text": "“Nếu tình hình là vậy, có lẽ ta chẳng cần chủ động săn lùng nó làm gì, vì rất có thể con leviathan và Legion sẽ tự quay sang tấn công lẫn nhau. Legion vốn không phân biệt người với động vật, và nếu Legion tấn công con Fisara, nó ắt sẽ đánh trả.”"
+      "text": "“Nếu tình hình là vậy, có lẽ ta chẳng cần chủ động săn lùng nó làm gì, vì rất có thể con Leviathan và Legion sẽ tự quay sang tấn công lẫn nhau. Legion vốn không phân biệt người với động vật, và nếu Legion tấn công con Fisara, nó ắt sẽ đánh trả.”"
     },
     {
       "type": "narration",
-      "text": "Cũng như tia nhiệt của con Fisara có thể nung chảy Vánagandr, nó hoàn toàn đủ sức thiêu rụi Löwe dễ dàng. Ngược lại, ngay cả lớp vảy giáp dày của leviathan cũng không thể chịu nổi phát bắn trực diện từ pháo xe tăng đủ sức xuyên thủng giáp sắt dày sáu mươi xăng-ti-mét."
+      "text": "Cũng như tia nhiệt của con Fisara có thể nung chảy Vánagandr, nó hoàn toàn đủ sức thiêu rụi Löwe dễ dàng. Ngược lại, ngay cả lớp vảy giáp dày của Leviathan cũng không thể chịu nổi phát bắn trực diện từ pháo xe tăng đủ sức xuyên thủng giáp sắt dày sáu mươi xăng-ti-mét."
     },
     {
       "type": "dialogue",
@@ -189,7 +189,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Liệu Legion có thực sự coi con Fisara là mối đe dọa không? Đúng là chúng tấn công bừa bãi mọi sinh vật máu nóng vượt quá một kích thước nhất định bất kể người hay thú, nhưng một con leviathan cao tới năm mươi mét. E là nó quá to lớn so với tiêu chuẩn đó.”"
+      "text": "“Liệu Legion có thực sự coi con Fisara là mối đe dọa không? Đúng là chúng tấn công bừa bãi mọi sinh vật máu nóng vượt quá một kích thước nhất định bất kể người hay thú, nhưng một con Leviathan cao tới năm mươi mét, e là nó quá to lớn so với tiêu chuẩn đó.”"
     },
     {
       "type": "narration",
@@ -221,7 +221,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Không. Lần đó ở Tháp Ảo Ảnh là do con leviathan chủ động tấn công trước. Còn cả Morpho lẫn Noctiluca đều chưa từng giao tranh với nó. Nghĩa là…”"
+      "text": "“Không. Lần đó ở Tháp Ảo Ảnh là do con Leviathan chủ động tấn công trước. Còn cả Morpho lẫn Noctiluca đều chưa từng giao tranh với nó. Nghĩa là…”"
     },
     {
       "type": "narration",
@@ -229,7 +229,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Con leviathan chỉ phản công khi bị khiêu khích trên cạn, còn Legion thì có vẻ không tấn công động vật kích thước lớn. Ta không thể trông chờ chúng tự đánh lẫn nhau để giúp trận chiến của Lữ đoàn Biệt kích dễ thở hơn được đâu.”"
+      "text": "“Con Leviathan chỉ phản công khi bị khiêu khích trên cạn, còn Legion thì có vẻ không tấn công động vật kích thước lớn. Ta không thể trông chờ chúng tự đánh lẫn nhau để giúp trận chiến của Lữ đoàn Biệt kích dễ thở hơn được đâu.”"
     },
     {
       "type": "scene-break",
@@ -277,7 +277,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trung đoàn Hail Mary tuy đã tiêu diệt được đơn vị thiết giáp truy đuổi, nhưng họ không thể quay lại những nhà kho từng ẩn náu trước đây vì vị trí đã bị lộ. Thế nên, những người sống sót đành lén lút luồn lách qua rừng rậm, né tránh các toán lính tìm kiếm, và đặt chân tới tàn tích của một ngôi làng vẫn còn sót lại vài công trình bằng đá nguyên vẹn."
+      "text": "Trung đoàn Kính Mừng Maria tuy đã tiêu diệt được đơn vị thiết giáp truy đuổi, nhưng họ không thể quay lại những nhà kho từng ẩn náu trước đây vì vị trí đã bị lộ. Thế nên, những người sống sót đành lén lút luồn lách qua rừng rậm, né tránh các toán lính tìm kiếm, và đặt chân tới tàn tích của một ngôi làng vẫn còn sót lại vài công trình bằng đá nguyên vẹn."
     },
     {
       "type": "narration",
@@ -289,7 +289,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Thế nhưng con leviathan đã đánh bại kẻ thù và cứu họ. Nó đã thừa nhận chính nghĩa của họ."
+      "text": "Thế nhưng con Leviathan đã đánh bại kẻ thù và cứu họ. Nó đã thừa nhận chính nghĩa của họ."
     },
     {
       "type": "narration",
@@ -297,7 +297,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mele quay trở lại sau khi giấu chiếc xe tải chở vũ khí hạt nhân trong một nhà kho ở rìa thị trấn. Khi cậu tiến lại gần, chẳng thể giấu nổi vẻ hưng phấn của riêng mình, Noele cảm thấy toàn thân cứng đờ. Họ đã trải qua hơn một ngày chiến đấu chống lại cuộc truy đuổi của Liên bang, người ngợm bê bết bùn đất và mồ hôi, mà lại chẳng có lấy một giọt nước nóng để tắm rửa. Giờ đây cô mới ý thức được điều đó một cách đau khổ. Nhưng hơn thế nữa, lúc tưởng chừng như đã tiêu đời và Mele bước lên che chở cho mình, cô suýt chút nữa đã buột miệng nói ra tình cảm dành cho cậu. Cậu không nhận ra đấy chứ?"
+      "text": "Mele quay trở lại sau khi giấu chiếc xe tải chở vũ khí hạt nhân trong một nhà kho ở rìa thị trấn. Khi cậu tiến lại gần, chẳng thể giấu nổi vẻ hưng phấn của riêng mình, Noele cảm thấy toàn thân cứng đờ. Họ đã trải qua hơn một ngày chiến đấu chống lại cuộc truy đuổi của Liên bang, người ngợm bê bết bùn đất và mồ hôi, mà lại chẳng có lấy một giọt nước nóng để tắm rửa. Giờ đây cô mới chua xót nhận ra điều đó. Nhưng hơn thế nữa, lúc tưởng chừng như đã tiêu đời và Mele bước lên che chở cho mình, cô suýt chút nữa đã buột miệng nói ra tình cảm dành cho cậu. Cậu không nhận ra đấy chứ?"
     },
     {
       "type": "narration",
@@ -353,7 +353,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Phải rồi, con leviathan đang đứng về phía chúng ta mà!”"
+      "text": "“Phải rồi, con Leviathan đang đứng về phía chúng ta mà!”"
     },
     {
       "type": "narration",
@@ -373,7 +373,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "thought",
-      "text": "Mình muốn dùng vũ khí hạt nhân cơ… Ngọn lửa của quê hương từng mang lại hạnh phúc cho mình và tất cả những người mình yêu quý… Con leviathan đã chứng minh mình đúng, vậy thì vũ khí hạt nhân hẳn cũng phải hoạt động chứ…!"
+      "text": "Mình muốn dùng vũ khí hạt nhân cơ… Ngọn lửa của quê hương từng mang lại hạnh phúc cho mình và tất cả những người mình yêu quý… Con Leviathan đã chứng minh mình đúng, vậy thì vũ khí hạt nhân hẳn cũng phải hoạt động chứ…!"
     },
     {
       "type": "narration",
@@ -381,7 +381,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Cậu nói đúng. Thần linh đã chọn Công chúa. Chúng ta có thể nhờ con leviathan đánh bại Legion giúp mình!”"
+      "text": "“Cậu nói đúng. Thần linh đã chọn Công chúa. Chúng ta có thể nhờ con Leviathan đánh bại Legion giúp mình!”"
     },
     {
       "type": "dialogue",
@@ -417,7 +417,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Đừng lo, con leviathan không làm cậu thấy vậy đâu. Phải không, Công chúa?!”"
+      "text": "“Đừng lo, con Leviathan không làm cậu thấy vậy đâu. Phải không, Công chúa?!”"
     },
     {
       "type": "narration",
@@ -429,7 +429,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Phải, biết đâu thế lại hay nhất. Con leviathan giống như một vị Thần sà xuống cứu rỗi họ, nên có lẽ dựa vào nó sẽ là ý kiến sáng suốt."
+      "text": "Phải, biết đâu thế lại hay nhất. Con Leviathan giống như một vị Thần sà xuống cứu rỗi họ, nên có lẽ dựa vào nó sẽ là ý kiến sáng suốt."
     },
     {
       "type": "narration",
@@ -437,7 +437,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Đúng thế, công chúa đã được Thần linh lựa chọn! Con leviathan kia chính là thanh kiếm của công chúa!”"
+      "text": "“Đúng thế, công chúa đã được Thần linh lựa chọn! Con Leviathan kia chính là thanh kiếm của công chúa!”"
     },
     {
       "type": "thought",
@@ -445,7 +445,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Noele cố tự nhủ như vậy, nhưng cô vẫn chẳng thể rũ bỏ hoàn toàn nỗi bất an. Cô cảm thấy rốt cuộc mình vẫn nên chọn vũ khí hạt nhân thì hơn, bởi chí ít cô còn quen thuộc với chúng. Hay đúng hơn là… cô chẳng biết gì về con leviathan cả, ngoại trừ việc nó đã cứu họ."
+      "text": "Noele cố tự nhủ như vậy, nhưng cô vẫn chẳng thể rũ bỏ hoàn toàn nỗi bất an. Cô cảm thấy rốt cuộc mình vẫn nên chọn vũ khí hạt nhân thì hơn, bởi chí ít cô còn quen thuộc với chúng. Hay đúng hơn là… cô chẳng biết gì về con Leviathan cả, ngoại trừ việc nó đã cứu họ."
     },
     {
       "type": "narration",
@@ -457,7 +457,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mọi thứ—từ lũ phản loạn ngu ngốc làm hoãn nhiệm vụ của họ, chứng kiến cảnh Liên bang lâm vào thế khó, mất một phần khu vực tác chiến vì bụi phóng xạ của quả bom bẩn, cho tới sự xuất hiện của một con leviathan, rồi việc Trung đoàn Hail Mary trốn thoát."
+      "text": "Hết lũ phản loạn ngu ngốc làm trì hoãn nhiệm vụ, chứng kiến Liên bang lâm vào thế khó, mất một phần khu vực tác chiến vì bụi phóng xạ của quả bom bẩn, lại thêm sự xuất hiện của một con Leviathan, rồi việc Trung đoàn Kính Mừng Maria trốn thoát."
     },
     {
       "type": "narration",
@@ -517,7 +517,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Shin vốn luôn cố giữ thể diện, dù là để duy trì sĩ khí toàn đơn vị, tránh cho Lena phải lo lắng, hay đơn giản là không muốn làm tổn hại thanh danh của cô. Nhưng mọi chuyện tréo ngoe đến mức này thì cậu cũng chỉ giữ được vẻ điềm tĩnh đến thế là cùng. Raiden cũng đã ngán tận cổ tình cảnh hiện tại rồi."
+      "text": "Shin vốn luôn cố giữ thể diện, dù là để duy trì sĩ khí toàn đơn vị, tránh cho Lena phải lo lắng, hay đơn giản là không muốn làm tổn hại đến thể diện của cô. Nhưng mọi chuyện tréo ngoe đến mức này thì cậu cũng chỉ giữ được vẻ điềm tĩnh đến thế là cùng. Raiden cũng đã ngán tận cổ tình cảnh hiện tại rồi."
     },
     {
       "type": "narration",
@@ -557,7 +557,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Từ trước tới nay cậu ta vẫn luôn giữ hình tượng ngầu lòi trước mặt cô ấy mà. Nghĩ tới chút sĩ diện đàn ông của cậu ta giùm cái đi?”"
+      "text": "“Từ trước tới nay cậu ta vẫn luôn giữ hình tượng ngầu lòi trước mặt cô ấy mà. Nghĩ tới chút sĩ diện đàn ông cho cậu ta với chứ?”"
     },
     {
       "type": "dialogue",
@@ -745,7 +745,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Không phải Anju không muốn kể cho cô bé nghe, nhưng cô cảm thấy không nên giải thích với Frederica về những ký ức mà cô bé vốn không cùng chia sẻ với họ."
+      "text": "Không phải Anju không muốn kể cho cô bé nghe, nhưng cô cảm thấy không nên giải thích với Frederica về những ký ức mà cô bé vốn không cùng trải qua với họ."
     },
     {
       "type": "dialogue",
@@ -997,7 +997,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“…Con bé kia.”"
+      "text": "“Cô gái kia.”"
     },
     {
       "type": "narration",
@@ -1009,7 +1009,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Yuuto bước lại gần và nhìn theo cùng hướng. Khoảng sân trước được bao quanh bởi những hàng cây cắt tỉa gọn gàng, và đứng dưới những tán cành trơ trụi là một cô gái có mái tóc dài màu be óng ả, dáng vẻ như đang mải suy tư."
+      "text": "Yuuto bước lại gần và nhìn theo cùng hướng. Khoảng sân trước được bao quanh bởi những hàng cây cắt tỉa gọn gàng, và đứng dưới những tán cành trơ trụi là một cô gái có mái tóc dài màu hạt lanh óng ả, dáng vẻ như đang mải suy tư."
     },
     {
       "type": "dialogue",
@@ -1331,7 +1331,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Shiden nhận được một bộ phim hoạt hình giải thích về năng lượng hạt nhân, có lẽ là do Trung tá Mialona gửi tới. Cô bật nó lên ngay lập tức trong phòng sinh hoạt chung của doanh trại. Những Xử lý giả tò mò khác lập tức tụ tập lại xem. Vì gần như cả tiểu đoàn đều muốn xem, rốt cuộc họ phải chiếu đi chiếu lại bộ phim ấy mấy lần cho vài nhóm khác nhau."
+      "text": "Shiden nhận được một bộ phim hoạt hình giải thích về năng lượng hạt nhân, có lẽ là do Trung tá Mialona gửi tới. Cô bật nó lên ngay lập tức trong phòng sinh hoạt chung của doanh trại. Những Tác chiến viên tò mò khác lập tức tụ tập lại xem. Vì gần như cả tiểu đoàn đều muốn xem, rốt cuộc họ phải chiếu đi chiếu lại bộ phim ấy mấy lần cho vài nhóm khác nhau."
     },
     {
       "type": "narration",
@@ -1375,7 +1375,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Thế sao bên Trung đoàn Hail Mary lại không biết chuyện đó chứ? Với lại Trung tá Mialona bảo hôm trước họ cho nổ thử một quả rồi mà có thành công đâu, đúng không? Vậy sao họ không nhận ra mình làm sai rồi ra đầu hàng cho xong?”"
+      "text": "“Thế sao bên Trung đoàn Kính Mừng Maria lại không biết chuyện đó chứ? Với lại Trung tá Mialona bảo hôm trước họ cho nổ thử một quả rồi mà có thành công đâu, đúng không? Vậy sao họ không nhận ra mình làm sai rồi ra đầu hàng cho xong?”"
     },
     {
       "type": "narration",
@@ -1479,7 +1479,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Đúng là thật đáng xấu hổ… Tuy nhiên.”"
+      "text": "“Quả thực đáng xấu hổ… Tuy nhiên—”"
     },
     {
       "type": "narration",
@@ -1543,7 +1543,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Hừm, vậy ý anh là Trung đoàn Hail Mary cũng giống thế à? Chỉ huy của họ—Thiếu úy Rohi phải không nhỉ? Họ chỉ mù quáng nghe theo cô ta chứ chẳng thèm tự suy nghĩ gì hết? Và đó là lý do họ không chịu học hỏi hay rút kinh nghiệm từ sai lầm, thậm chí chẳng nhận ra mình đã làm sai? Ý anh là cả đám họ đều như thế sao?”"
+      "text": "“Hừm, vậy ý anh là Trung đoàn Kính Mừng Maria cũng giống thế à? Chỉ huy của họ—Thiếu úy Rohi phải không nhỉ? Họ chỉ mù quáng nghe theo cô ta chứ chẳng thèm tự suy nghĩ gì hết? Và đó là lý do họ không chịu học hỏi hay rút kinh nghiệm từ sai lầm, thậm chí chẳng nhận ra mình đã làm sai? Ý anh là cả đám họ đều như thế sao?”"
     },
     {
       "type": "dialogue",
@@ -1563,7 +1563,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Có lẽ—con bé Noele Rohi kia cũng thuộc loại chẳng biết nghĩ ngợi hay học hỏi gì nốt.”"
+      "text": "“Có lẽ—ả Noele Rohi kia cũng thuộc loại chẳng biết nghĩ ngợi hay học hỏi gì nốt.”"
     },
     {
       "type": "dialogue",
@@ -1587,7 +1587,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đến lúc này, quân số của Trung đoàn Hail Mary đã sụt giảm xuống dưới hai trăm người, thậm chí không đủ biên chế một đại đội bộ binh hoàn chỉnh. Vì vậy, ngoài việc canh gác ra thì mọi sinh hoạt—kể cả ăn uống lẫn họp hành—họ đều thực hiện chung trong cùng một căn phòng."
+      "text": "Đến lúc này, quân số của Trung đoàn Kính Mừng Maria đã sụt giảm xuống dưới hai trăm người, thậm chí không đủ biên chế một đại đội bộ binh hoàn chỉnh. Vì vậy, ngoài việc canh gác ra thì mọi sinh hoạt—kể cả ăn uống lẫn họp hành—họ đều thực hiện chung trong cùng một căn phòng."
     },
     {
       "type": "narration",
@@ -1595,11 +1595,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Công chúa, tôi vừa nhớ ra rồi! Hồi nhỏ bà nội tôi từng kể một chuyện mà bà của bà ấy kể lại! Khi một con leviathan con bơi ngược dòng sông Roginia, con mẹ sẽ rời biển để đuổi theo nó đấy!”"
+      "text": "“Công chúa, tôi vừa nhớ ra rồi! Hồi nhỏ bà nội tôi từng kể một chuyện mà bà của bà ấy kể lại! Khi một con Leviathan con bơi ngược dòng sông Roginia, con mẹ sẽ rời biển để đuổi theo nó đấy!”"
     },
     {
       "type": "narration",
-      "text": "Trong lúc Noele đang ngơ ngác trước câu chuyện chẳng đầu chẳng đuôi về leviathan con, Ninha Lekaf cau mày khó chịu vì tên nông nô dám làm phiền bữa ăn của một hiệp sĩ. Otto quá phấn khích nên chẳng thèm để ý chuyện đó."
+      "text": "Trong lúc Noele đang ngơ ngác trước câu chuyện chẳng đầu chẳng đuôi về Leviathan con, Ninha Lekaf cau mày khó chịu vì tên nông nô dám làm phiền bữa ăn của một hiệp sĩ. Otto quá phấn khích nên chẳng thèm để ý chuyện đó."
     },
     {
       "type": "dialogue",
@@ -1619,7 +1619,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đây có lẽ là nỗ lực giải thích của Otto, nhưng vì cậu ta đã biết tỏng mình đang nghĩ gì trong đầu nên lược bỏ quá nhiều câu chữ khiến Noele không thể hiểu ngay được. Tức là con leviathan đang tìm con non của nó, và họ cần giúp nó—hay đúng hơn là tìm con non cho nó. Và để cảm ơn sự giúp đỡ của họ, con leviathan mẹ sẽ quay lại giúp họ. Nói cách khác…"
+      "text": "Đây có lẽ là nỗ lực giải thích của Otto, nhưng vì cậu ta đã tự mặc định trong đầu rồi nên lược bỏ quá nhiều ý, khiến Noele nhất thời không tài nào hiểu nổi. Tức là con Leviathan đang tìm con non của nó, và họ cần giúp nó—hay đúng hơn là tìm con non cho nó. Và để cảm ơn sự giúp đỡ của họ, con Leviathan mẹ sẽ quay lại giúp họ. Nói cách khác…"
     },
     {
       "type": "narration",
@@ -1627,7 +1627,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Ý tôi là, nếu mình tìm thấy con non, con leviathan sẽ tiêu diệt Legion giúp mình!”"
+      "text": "“Ý tôi là, nếu mình tìm thấy con non, con Leviathan sẽ tiêu diệt Legion giúp mình!”"
     },
     {
       "type": "dialogue",
@@ -1651,7 +1651,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Vậy mình chỉ cần tìm con leviathan non là xong! Công chúa! Mình đi tìm nó ngay đi!”"
+      "text": "“Vậy mình chỉ cần tìm con Leviathan non là xong! Công chúa! Mình đi tìm nó ngay đi!”"
     },
     {
       "type": "dialogue",
@@ -1667,7 +1667,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nếu con leviathan non ở dưới nước hoặc gần bờ, họ sẽ phải lục soát cả sông Hiyano—con sông chảy ra biển—lẫn tuyến thoát lũ Kadunan và tuyến thoát lũ Tataswa mới vốn đổ vào sông Hiyano. Ngay cả khi khoanh vùng được phạm vi tìm kiếm vào chừng đó nơi, chỉ riêng hai tuyến thoát lũ đã trải dài sáu mươi kilômét từ bắc xuống nam, bao gồm cả phần lãnh thổ đã bị Legion chiếm đóng. Và toàn bộ lưu vực sông Hiyano đều nằm sau phòng tuyến địch."
+      "text": "Nếu con Leviathan non ở dưới nước hoặc gần bờ, họ sẽ phải lục soát cả sông Hiyano—con sông chảy ra biển—lẫn kênh thoát lũ Kadunan và kênh thoát lũ Tataswa mới vốn đổ vào sông Hiyano. Ngay cả khi khoanh vùng được phạm vi tìm kiếm vào chừng đó nơi, chỉ riêng hai tuyến thoát lũ đã trải dài sáu mươi kilômét từ bắc xuống nam, bao gồm cả phần lãnh thổ đã bị Legion chiếm đóng. Và toàn bộ lưu vực sông Hiyano đều nằm sau phòng tuyến địch."
     },
     {
       "type": "narration",
@@ -1711,11 +1711,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trước lời tuyên bố của nàng công chúa yêu dấu, cả hội trường lập tức chìm trong bầu không khí tưng bừng phấn khích. Họ ăn mừng như thể đã tìm thấy con leviathan non rồi, khui cả những khẩu phần lương khô mới và mấy chai rượu."
+      "text": "Trước lời tuyên bố của nàng công chúa yêu dấu, cả hội trường lập tức chìm trong bầu không khí tưng bừng phấn khích. Họ ăn mừng như thể đã tìm thấy con Leviathan non rồi, khui cả những khẩu phần lương khô mới và mấy chai rượu."
     },
     {
       "type": "dialogue",
-      "text": "“Phải đấy. Con leviathan đứng về phía mình vì mình đúng. Quân đội Liên bang đã phải chịu sự trừng phạt của Thần linh. Bọn chúng sai rồi, nên mình phải quét sạch bọn chúng!”"
+      "text": "“Phải đấy. Con Leviathan đứng về phía mình vì mình đúng. Quân đội Liên bang đã phải chịu sự trừng phạt của Thần linh. Bọn chúng sai rồi, nên mình phải quét sạch bọn chúng!”"
     },
     {
       "type": "dialogue",
@@ -1803,7 +1803,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Yono giật nảy mình, thu người lại nhỏ nhất có thể. Milha nhìn cô bé từ trên xuống dưới đầy khinh miệt."
+      "text": "Yono giật nảy mình, thu người lại nhỏ nhất có thể. Milha nhìn cô từ trên xuống dưới đầy khinh miệt."
     },
     {
       "type": "dialogue",
@@ -1827,7 +1827,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Milha khẩy mũi một tiếng, nhưng cơn giận có vẻ đã nguôi ngoai. Thấy Yono lắc đầu nguầy nguậy làm hai bím tóc vung vẩy qua lại, Milha cũng thôi không bắt nạt cô bé nữa."
+      "text": "Milha khẩy mũi một tiếng, nhưng cơn giận có vẻ đã nguôi ngoai. Thấy Yono lắc đầu nguầy nguậy làm hai bím tóc vung vẩy qua lại, Milha cũng thôi không bắt nạt cô nữa."
     },
     {
       "type": "narration",
@@ -1903,7 +1903,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Thậm chí còn chẳng biết quanh đây có con non nào không nữa? Tìm được rồi thì bảo vệ nó thế nào? Mà chắc gì con Leviathan đã chịu về phe chúng ta lần nữa? Rồi bảo nó đánh Legion bằng cách nào? Tôi không trả lời nổi lấy một câu trong đống câu hỏi đó, và tôi không thể hành động chỉ dựa vào suy đoán suông được.”"
+      "text": "“Thậm chí còn chẳng biết quanh đây có con non nào không nữa. Tìm được rồi thì bảo vệ nó thế nào? Mà chắc gì con Leviathan đã chịu về phe chúng ta lần nữa? Rồi bảo nó đánh Legion bằng cách nào? Tôi không trả lời nổi lấy một câu trong đống câu hỏi đó, và tôi không thể hành động chỉ dựa vào suy đoán suông được.”"
     },
     {
       "type": "dialogue",
@@ -2047,7 +2047,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“—Ngay từ đầu, trở ngại lớn nhất chính là làm sao dụ được Nouzen mặc bộ Cicada vào cơ.”"
+      "text": "“—‘Ngay từ đầu, trở ngại lớn nhất chính là làm sao dụ được Nouzen mặc bộ Cicada vào cơ.’”"
     },
     {
       "type": "thought",
@@ -2055,7 +2055,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Nhưng áp lực mà Nouzen phải chịu không nằm ở bản thân năng lực, mà là do cậu ta liên tục bị phơi nhiễm trước tiếng nói của Legion. Nếu cô có một chiếc radio hỏng không tắt được và nó cứ phát hết công suất, thì việc khuếch đại khả năng thu sóng chẳng giải quyết được vấn đề gì cả.”"
+      "text": "“‘Nhưng áp lực mà Nouzen phải chịu không nằm ở bản thân năng lực, mà là do cậu ta liên tục bị phơi nhiễm trước tiếng nói của Legion. Nếu cô có một chiếc radio hỏng không tắt được và nó cứ phát hết công suất, thì việc khuếch đại khả năng thu sóng chẳng giải quyết được vấn đề gì cả.’”"
     },
     {
       "type": "dialogue",
@@ -2183,7 +2183,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vừa nói ra dự đoán hoang đường đến mức chẳng thể gọi là lạc quan tếu ấy, Noele vừa nghiêng người về phía trước. Cô đang tự dối lòng một cách tàn nhẫn, khi mà sinh mạng của hai trăm thuộc cấp đang đè nặng trên đôi vai mình."
+      "text": "Vừa nói ra dự đoán hoang đường đến mức chẳng thể gọi là lạc quan tếu ấy, Noele vừa nghiêng người về phía trước. Cô đang tàn nhẫn tự huyễn hoặc bản thân, khi mà sinh mạng của hai trăm thuộc cấp đang đè nặng trên đôi vai mình."
     },
     {
       "type": "narration",
@@ -2423,7 +2423,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một người đàn ông trưởng thành mà không kìm chế nổi bản thân, để cảm xúc lấn át thế này."
+      "text": "Một người đàn ông trưởng thành mà không kiềm chế nổi bản thân, để cảm xúc lấn át thế này."
     },
     {
       "type": "dialogue",
@@ -2689,7 +2689,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nàng tiên cá ăn thịt người, cư dân của biển khơi bao la, cất lên tiếng rít chói tai đinh tai nhức óc nhằm đe dọa đám động vật có vú đang lại gần."
+      "text": "Nàng tiên cá ăn thịt người, cư dân của biển khơi bao la, cất lên tiếng rít chói lói đinh tai nhức óc nhằm đe dọa đám động vật có vú đang lại gần."
     },
     {
       "type": "narration",
@@ -2727,7 +2727,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Giống như cách các căn cứ được ghép từ những mô-đun hầm trú ẩn tiêu chuẩn, quân đội Liên bang sử dụng các rơ-moóc chuyên dụng nối liền với nhau để làm sở chỉ huy tiền phương nhằm dễ dàng lắp dựng, tháo dỡ và cơ động nhanh chóng. Ngoài ra, để điều hành tác chiến trơn tru, ngoài Lena ra, ba chỉ huy chiến thuật còn lại đều được trang bị xe chỉ huy bọc thép, còn Vika và Zashya thì có chiếc Barushka Matushka cấu hình chỉ huy."
+      "text": "Giống như cách các căn cứ được ghép từ những mô-đun hầm trú ẩn tiêu chuẩn, quân đội Liên bang sử dụng các rơ-moóc chuyên dụng nối liền với nhau để làm sở chỉ huy tiền phương nhằm dễ dàng lắp dựng, tháo dỡ và cơ động nhanh chóng. Bên cạnh đó, để điều hành tác chiến trơn tru, ngoại trừ Lena, ba chỉ huy chiến thuật còn lại đều được trang bị xe chỉ huy bọc thép, còn Vika và Zashya thì có chiếc Barushka Matushka cấu hình chỉ huy."
     },
     {
       "type": "narration",
@@ -2819,7 +2819,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Không. Từ góc dòng nước đổ trắng xóa qua cửa xả đập, cậu thoáng thấy một nhóm bóng hình kim loại hòa lẫn vào rặng cây. Chúng đang di chuyển dọc theo con đường mòn dùng để xây đập ngày trước, nay đã mờ dấu vết. Cảm thấy có gì đó bất ổn, cậu nhìn kỹ lại rặng cây, và rồi toàn thân cậu sởn gai ốc."
+      "text": "Không. Từ mép dòng nước đổ trắng xóa qua cửa xả đập, cậu thoáng thấy một nhóm bóng hình kim loại hòa lẫn vào rặng cây. Chúng đang di chuyển dọc theo con đường mòn dùng để xây đập ngày trước, nay đã mờ dấu vết. Cảm thấy có gì đó bất ổn, cậu nhìn kỹ lại rặng cây, và rồi toàn thân cậu sởn gai ốc."
     },
     {
       "type": "thought",
@@ -2923,7 +2923,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một bóng đen khổng lồ phủ xuống đầu họ. Cảnh tượng trông gần như siêu thực, lừng lững vươn lên trên con đập vòm gần như thẳng đứng dưới ánh sáng mờ ảo hắt qua. Nó trồi lên từ bên trong hồ chứa phía bên kia đập, thân hình đồ sộ vượt qua cả đỉnh cao nhất của công trình. Treo lủng lẳng ở đầu chiếc cổ dài là một chiếc móc, một cặp càng trông giống kìm búa, và một đôi cánh."
+      "text": "Một bóng đen khổng lồ phủ xuống đầu họ. Cảnh tượng trông gần như siêu thực, lừng lững vươn lên trên con đập vòm dựng đứng dưới ánh sáng mờ ảo hắt qua. Nó trồi lên từ bên trong hồ chứa phía bên kia đập, thân hình đồ sộ vượt qua cả đỉnh cao nhất của công trình. Treo lủng lẳng ở đầu chiếc cổ dài là một chiếc móc, một cặp càng trông giống kìm búa, và một đôi cánh."
     },
     {
       "type": "narration",

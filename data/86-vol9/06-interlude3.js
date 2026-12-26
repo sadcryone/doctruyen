@@ -129,7 +129,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Ừ thì…,” Annette lẩm bẩm đầy mơ hồ."
+      "text": "“Ừ thì…” Annette lẩm bẩm đầy mơ hồ."
     },
     {
       "type": "narration",
@@ -157,7 +157,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Mà thôi, quay lại câu hỏi của cậu nhé. Ừm… Tôi cũng chẳng nghĩ sâu xa đến thế đâu. Hồi đại tấn công, tôi còn lo giữ mạng chưa xong. Đến khi sang Liên bang, trong đầu tôi chỉ quanh quẩn mỗi chuyện làm sao để xin lỗi Shin. Hiện tại thì tôi chỉ muốn sống sót qua khỏi chuyện này thôi. Còn khối thứ sau này tôi muốn làm lắm.”"
+      "text": "“Mà thôi, quay lại câu hỏi của cậu nhé. Ừm… Tôi cũng chẳng nghĩ sâu xa đến thế đâu. Hồi đại tấn công, tôi còn lo giữ mạng chưa xong. Đến khi sang Liên bang, trong đầu tôi chỉ quanh quẩn mỗi chuyện làm sao để xin lỗi Shin. Hiện tại thì tôi chỉ muốn sống sót qua cuộc chiến này thôi. Còn khối thứ sau này tôi muốn làm lắm.”"
     },
     {
       "type": "dialogue",

@@ -141,7 +141,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Thánh Quốc tự coi mình là vùng đất thánh. Một vùng đất không thể vấy máu lên bàn tay của Thần. Đó là lý do cả Liên hiệp Vương quốc lẫn Đế quốc cũ đều từng gọi Thánh Quốc là một đất nước *điên rồ*.”"
+      "text": "“Thánh Quốc tự coi mình là vùng đất thánh. Một vùng đất mà bàn tay của Thần không thể vấy máu. Đó là lý do cả Liên hiệp Vương quốc lẫn Đế quốc cũ đều từng gọi Thánh Quốc là một đất nước *điên rồ*.”"
     },
     {
       "type": "dialogue",
@@ -445,7 +445,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Việc nói năng theo kiểu để mặc cho Reginleif và Vánagandr của Liên bang ghi âm lại toàn bộ đã phản tác dụng với Hilnå. Cô ta gần như tự thú nhận mình cố tình dàn dựng vẻ ngoài như thể Thánh Quốc định thôn tính binh sĩ Liên bang. Nếu thực sự chỉ muốn tối đa hóa thiệt hại, cô ta đã chẳng tha mạng cho Lena cùng nhóm sĩ quan điều khiển ở trung tâm chỉ huy."
+      "text": "Việc ăn nói hớ hênh để mặc cho Reginleif và Vánagandr của Liên bang ghi âm lại toàn bộ đã phản tác dụng với Hilnå. Cô ta gần như tự thú nhận mình cố tình dàn dựng vẻ ngoài như thể Thánh Quốc định thôn tính binh sĩ Liên bang. Nếu thực sự chỉ muốn tối đa hóa thiệt hại, cô ta đã chẳng tha mạng cho Lena cùng nhóm sĩ quan điều khiển ở trung tâm chỉ huy."
     },
     {
       "type": "dialogue",
@@ -749,7 +749,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Những yếu tố đó khiến bầy Vánagandr nhắm thẳng vào chúng mà tập trung hỏa lực. Quả nhiên, vừa dứt lời, cỗ Mock Turtle của Gilwiese đã đối diện một chiếc Fah-Maras vừa bị cậu bắn hạ. Nó nằm bẹp dí trên mặt đất, khói đen cuồn cuộn bốc lên từ phần khoang lái bị thổi bay bên sườn."
+      "text": "Những yếu tố đó khiến bầy Vánagandr nhắm thẳng vào chúng mà tập trung hỏa lực. Quả nhiên, vừa dứt lời, cỗ Mock Turtle của Gilwiese đã đối diện một chiếc Fah-Maras vừa bị anh bắn hạ. Nó nằm bẹp dí trên mặt đất, khói đen cuồn cuộn bốc lên từ phần khoang lái bị thổi bay bên sườn."
     },
     {
       "type": "narration",
@@ -1105,7 +1105,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Nên tôi xin lỗi… Xin lỗi vì đã từng cố trói chân các người lại để không ai bước đi được. Còn Svenja nữa?”"
+      "text": "“Nên tôi xin lỗi… Xin lỗi vì đã từng cố trói chân mọi người lại để không ai bước đi được. Còn Svenja nữa?”"
     },
     {
       "type": "narration",
@@ -1717,7 +1717,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Ta nhân danh chân danh của nữ thần đất mẹ ‘     ’! Hỡi toàn thể những ngọn giáo vô thần của Quân đoàn số 3, hãy ngừng ngay nghi lễ chiến đấu!”"
+      "text": "“Ta nhân danh thánh danh của nữ thần đất mẹ ‘     ’! Hỡi toàn thể những ngọn giáo vô thần của Quân đoàn số 3, hãy ngừng ngay nghi lễ chiến đấu!”"
     },
     {
       "type": "paragraph",
@@ -1725,7 +1725,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Ngay sau đó, hai vị chỉ huy bên phía Liên bang lên tiếng, truyền đi thông điệp vốn chẳng thể nào tới được Lữ đoàn Biệt kích nếu Quân đoàn số 3 quyết định chống lệnh Đệ nhất Thánh Tướng."
+      "text": "Ngay sau đó, hai vị chỉ huy bên phía Liên bang lên tiếng, truyền đi thông điệp vốn chẳng thể nào tới được Lữ đoàn Biệt kích nếu Quân đoàn số 3 quyết định chống lệnh Thánh Tướng thứ nhất."
     },
     {
       "type": "radio",
@@ -1749,7 +1749,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Đúng lúc ấy, một đường truyền từ Lena kết nối tới ả."
+      "text": "Đúng lúc ấy, một đường truyền từ Lena kết nối tới cô ta."
     },
     {
       "type": "radio",
@@ -1797,7 +1797,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Đường truyền ngắt. Và như thể đó là tín hiệu, một tốp lính mặc quân phục xám ngọc trai—những người lính không thuộc quyền chỉ huy của ả—xông thẳng vào trung tâm chỉ huy. Băng tay họ mang biểu tượng chim săn mồi. Quân Teshat thuộc Quân đoàn số 2. Tất cả đều lăm lăm súng trường tiến công, đồng loạt chĩa thẳng về phía ả."
+      "text": "Đường truyền ngắt. Và như thể đó là tín hiệu, một tốp lính mặc quân phục xám ngọc trai—những người lính không thuộc quyền chỉ huy của cô ta—xông thẳng vào trung tâm chỉ huy. Băng tay họ mang biểu tượng chim săn mồi. Quân Teshat thuộc Quân đoàn số 2. Tất cả đều lăm lăm súng trường tiến công, đồng loạt chĩa thẳng về phía cô bé."
     },
     {
       "type": "paragraph",
@@ -1821,7 +1821,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Cậu đúng là dai như đỉa thật đấy, Shiden? Người bình thường mà làm trò vừa rồi thì chết chắc rồi.”"
+      "text": "“Cậu đúng là dai như đỉa thật đấy, Shiden. Người bình thường mà làm trò vừa rồi thì chết chắc rồi.”"
     },
     {
       "type": "dialogue",
@@ -1885,7 +1885,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Phải nói sao nhỉ? Theo một nghĩa nào đó thì cũng dễ chịu phết đấy chứ, tôi đoán vậy,”"
+      "text": "“Phải nói sao nhỉ? Theo một nghĩa nào đó thì… ở đó cũng dễ chịu phết đấy chứ.”"
     },
     {
       "type": "paragraph",
@@ -2141,7 +2141,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Quân Teshat có lẽ không phải chịu trách nhiệm vì họ chỉ làm theo mệnh lệnh. Nhưng Hilnå thì đã phản bội tổ quốc. Lena từng hỏi số phận ả sẽ ra sao sau chuyện này… nhưng Đệ nhất Thánh Tướng Totoka chỉ bảo ả sẽ không bị xử tử. Giáo luật nghiêm cấm sát sinh như một tội ác tuyệt đối, và chính Thánh Quốc đã ép tộc Teshat tòng quân. Dẫu ả là tội đồ, hành quyết vẫn bị coi là giết người và là trọng tội. Vì lẽ đó, Thánh Quốc không áp dụng án tử hình."
+      "text": "Quân Teshat có lẽ không phải chịu trách nhiệm vì họ chỉ làm theo mệnh lệnh. Nhưng Hilnå thì đã phản bội tổ quốc. Lena từng hỏi số phận cô bé sẽ ra sao sau chuyện này… nhưng Thánh Tướng thứ nhất Totoka chỉ bảo cô bé sẽ không bị xử tử. Giáo luật nghiêm cấm sát sinh như một tội ác tuyệt đối, và chính Thánh Quốc đã ép tộc Teshat tòng quân. Dẫu cô ta là tội đồ, hành quyết vẫn bị coi là giết người và là trọng tội. Vì lẽ đó, Thánh Quốc không áp dụng án tử hình."
     },
     {
       "type": "thought",
@@ -2149,7 +2149,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Khi các thánh nhân phụ trách triều chính tới thăm doanh trại mà Lữ đoàn Biệt kích sử dụng trong chuyến viễn chinh, cô đã gặp Đệ nhất Thánh Tướng ngay tại sảnh doanh trại. Đó là câu trả lời cậu ta đưa ra khi cô hỏi."
+      "text": "Khi các thánh nhân phụ trách triều chính tới thăm doanh trại mà Lữ đoàn Biệt kích sử dụng trong chuyến viễn chinh, cô đã gặp Thánh Tướng thứ nhất ngay tại sảnh doanh trại. Đó là câu trả lời cậu ta đưa ra khi cô hỏi."
     },
     {
       "type": "paragraph",
@@ -2169,7 +2169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Lena hoàn toàn thấu hiểu nỗi lòng của vị tướng trẻ ấy. Cậu ta dự định đấu tranh chống lại những tập tục đã thống trị mảnh đất này suốt bao thế kỷ. Có lẽ như một cách chuộc lại lỗi lầm cho Hilnå. Ả từng bị cướp mất gia đình rồi bị chiến tranh ép khoác lên vai vai trò thánh nữ."
+      "text": "Lena hoàn toàn thấu hiểu nỗi lòng của vị tướng trẻ ấy. Cậu ta dự định đấu tranh chống lại những tập tục đã thống trị mảnh đất này suốt bao thế kỷ. Có lẽ như một cách chuộc lại lỗi lầm cho Hilnå. Cô bé từng bị cướp mất gia đình rồi bị chiến tranh ép khoác lên vai vai trò thánh nữ."
     },
     {
       "type": "paragraph",
@@ -2181,7 +2181,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Ú òa.”"
+      "text": "“Hù!”"
     },
     {
       "type": "dialogue",
@@ -2249,7 +2249,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“T-tớ… trả lời rồi…,” Lena đáp, mặt đỏ như gấc còn giọng thì nhỏ xíu suýt không nghe thấy."
+      "text": "“T-tớ… trả lời rồi…” Lena đáp, mặt đỏ như gấc còn giọng thì nhỏ xíu suýt không nghe thấy."
     },
     {
       "type": "paragraph",
@@ -2273,7 +2273,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Nếu vậy thì… Lena này, trước khi rời Các Quốc gia Hạm đội, Trung úy Esther có tặng tụi mình một món quà chia tay đấy. Đó là loại nước hoa đặc sản vùng đó, làm từ thứ gọi là long diên hương. Hình như họ thu thập từ thủy quái Leviathan hay sao ấy? Tớ có lấy một ít, mùi thơm dịu thích lắm. Chị ấy dặn tụi mình nhớ đưa cho cậu nếu cậu chịu trả lời rõ ràng với Shin đấy.”"
+      "text": "“Nếu vậy thì… Lena này, trước khi rời Các Quốc gia Hạm đội, Trung úy Esther có tặng tụi mình một món quà chia tay đấy. Nước hoa đặc sản vùng đó, làm từ thứ gọi là long diên hương. Hình như họ thu thập từ thủy quái Leviathan hay sao ấy? Tớ có lấy một ít, mùi thơm dịu thích lắm. Chị ấy dặn hễ cậu chịu trả lời rõ ràng với Shin thì nhớ đưa cho cậu đấy.”"
     },
     {
       "type": "dialogue",
@@ -2305,7 +2305,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Nếu muốn lãng mạn hơn thì thử nước hoa hoa dành dành hay hoa nhài xem sao?” Michihi góp vui. “Gia tộc bên nhà em từng có tục xịt hương hoa khắp phòng trong đêm tân hôn đấy. Toàn dùng mấy loài hoa có mùi ngọt ngào quyến rũ, nghe bảo có tác dụng kích tình luôn đó ạ!”"
+      "text": "“Nếu muốn lãng mạn hơn thì thử nước hoa mùi dành dành hay hoa nhài xem sao?” Michihi góp vui. “Gia tộc bên nhà em từng có tục xịt hương hoa khắp phòng trong đêm tân hôn đấy. Toàn dùng mấy loài hoa có mùi ngọt ngào quyến rũ, nghe bảo có tác dụng kích tình luôn đó ạ!”"
     },
     {
       "type": "paragraph",

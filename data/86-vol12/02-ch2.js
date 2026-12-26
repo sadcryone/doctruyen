@@ -41,7 +41,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nữ tham mưu trưởng khẽ nghiêng đầu đầy thanh lịch như một con thiên nga. Mái tóc dài của cô, dù đã được búi gọn, vẫn cọ xát sột soạt như lụa vào phần lưng quân phục."
+      "text": "Nữ tham mưu trưởng khẽ nghiêng đầu đầy thanh lịch như một con thiên nga. Mái tóc dài của cô, dù đã được búi gọn, vẫn khẽ lướt sột soạt như lụa trên lưng áo quân phục."
     },
     {
       "type": "dialogue",
@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tuy nhiên, không thể đổ hết lỗi cho bản thân đám lính đào ngũ đó. Dưới thời Đế quốc, giáo dục là đặc quyền độc chiếm của giới quý tộc, thuộc hạ của họ và các viện nghiên cứu dưới trướng. Dân làng trong lãnh địa hoàn toàn không có quyền được học hành. Bao thế hệ nông nô sống trọn một đời mà đến tên mình còn chẳng biết viết, cả đời chưa từng nhìn thấy mặt chữ. Điều đó đã ăn sâu vào hệ giá trị của tầng lớp hạ lưu—thứ giá trị mà chỉ vỏn vẹn mười năm kể từ khi Cộng hòa Liên bang thành lập vẫn chưa đủ sức xóa bỏ."
+      "text": "Tuy nhiên, không thể đổ hết lỗi cho bản thân đám lính đào ngũ đó. Dưới thời Đế quốc, giáo dục là đặc quyền độc chiếm của giới quý tộc, thuộc hạ của họ và các viện nghiên cứu dưới trướng. Dân làng trong lãnh địa hoàn toàn không có quyền được học hành. Bao thế hệ nông nô sống trọn một đời mà đến tên mình còn chẳng biết viết, cả đời chưa từng nhìn thấy mặt chữ. Điều đó đã ăn sâu vào hệ giá trị của tầng lớp hạ lưu—thứ giá trị mà khoảng thời gian vỏn vẹn mười năm kể từ khi Cộng hòa Liên bang thành lập vẫn chưa đủ sức xóa bỏ."
     },
     {
       "type": "narration",
@@ -193,7 +193,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Noele kiêu hãnh ngẩng cao đầu. Chẳng hề hay biết, cô ưỡn ngực trừng mắt nhìn về phía đám đông khán giả vô hình."
+      "text": "Noele kiêu hãnh ngẩng cao đầu. Trong vô thức, cô ưỡn ngực, trừng mắt nhìn về phía đám đông khán giả vô hình."
     },
     {
       "type": "thought",
@@ -453,7 +453,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Lerche dõi theo ánh mắt của Vika như được chỉ, nhưng những con đê giản dị ấy trong mắt cô chỉ trông như mấy lối đi bộ đắp cao nhỏ xíu. Rất nhiều đường chạy ngang qua lòng chảo, bị cắt khúc bởi chiến hào và tàn tích của những trận pháo kích."
+      "text": "Lerche đưa mắt nhìn theo hướng Vika chỉ, nhưng những con đê giản dị ấy trong mắt cô chỉ trông như mấy lối đi bộ đắp cao nhỏ xíu. Rất nhiều đường chạy ngang qua lòng chảo, bị cắt khúc bởi chiến hào và tàn tích của những trận pháo kích."
     },
     {
       "type": "dialogue",
@@ -541,7 +541,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Chúng làm khung xương giáp trụ rất được việc đấy. Bền bỉ hơn và hỏa lực mạnh hơn hẳn một bộ Úlfhéðinn, lại còn có sức kéo vượt xa mọi giới hạn. Ngay từ đầu đem chúng ra làm Feldreß đúng là một sai lầm, nếu cậu hỏi tôi.”"
+      "text": "“Chúng làm khung xương giáp trụ rất được việc đấy. Bền bỉ hơn và hỏa lực mạnh hơn hẳn một bộ Úlfhéðinn, lại còn có sức kéo vượt xa mọi giới hạn. Theo tôi thấy thì ngay từ đầu đem chúng ra làm Feldreß đúng là một sai lầm.”"
     },
     {
       "type": "narration",
@@ -833,7 +833,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "thought",
-      "text": "Nhóc không có quyền gánh lấy tội lỗi thay cho các anh chị em của ta đâu, cậu bé ạ."
+      "text": "Cậu không có quyền gánh lấy tội lỗi thay cho các anh chị em của ta đâu, nhóc ạ."
     },
     {
       "type": "narration",
@@ -857,7 +857,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Thế, Đội trưởng, cậu đã dùng chỗ long diên hương đó chưa? Tôi nhớ Esther đã đưa nó cho cô bé tóc bạc xinh xắn trong đội cậu khi nghe tin cậu và Đại tá Milizé thành đôi đấy.”"
+      "text": "“Thế, Đội trưởng, cậu đã dùng chỗ long diên hương đó chưa? Tôi nhớ Esther đã đưa nó cho cô gái tóc bạc xinh xắn trong đội cậu khi nghe tin cậu và Đại tá Milizé thành đôi đấy.”"
     },
     {
       "type": "narration",
@@ -933,7 +933,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đêm xuống, Olivia trông thấy Kurena một mình rời khỏi khu nhà trú ẩn của căn cứ sau bữa tối, liền vội vã đuổi theo. Dưới bóng tối của dãy đồi Neikuwa che chắn cho căn cứ, cô bé đang ôm một bó lá úa, có lẽ vì hoa cỏ đều đã tàn lụi hết vào mùa thu."
+      "text": "Đêm xuống, Olivia trông thấy Kurena một mình rời khỏi khu nhà trú ẩn của căn cứ sau bữa tối, liền vội vã đuổi theo. Dưới bóng tối của dãy đồi Neikuwa che chắn cho căn cứ, cô gái trẻ đang ôm một bó lá úa, có lẽ vì hoa cỏ đều đã tàn lụi hết vào mùa thu."
     },
     {
       "type": "dialogue",
@@ -1017,7 +1017,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Anh ta ở lại một chiến trường thất thủ cùng thê tử để hoàng thất không phải gánh trách nhiệm cho thất bại đó. Suy cho cùng, Hoàng huynh Boris cũng là một người con của hoàng tộc Kỳ Lân.”"
+      "text": "“Anh ta ở lại một chiến trường thất thủ cùng thê tử để hoàng thất không phải gánh trách nhiệm cho thất bại đó. Dù sao thì Hoàng huynh Boris cũng là một người con của hoàng tộc Kỳ Lân.”"
     },
     {
       "type": "narration",
@@ -1097,7 +1097,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Thằng bốn mắt gầy nhẳng đó mà làm lính bộ binh thiết giáp á? Sao chúng không thấy việc đẩy mấy thằng ẻo lả như nó ra tiền tuyến chính là lý do khiến bọn họ thua trận chứ?”"
+      "text": "“Thằng bốn mắt gầy nhẳng đó mà làm lính bộ binh thiết giáp á? Sao chúng không thấy việc đẩy mấy thằng ẻo lả như nó ra tiền tuyến chính là lý do khiến quân đội thua trận chứ?”"
     },
     {
       "type": "dialogue",
@@ -1236,44 +1236,8 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
       "text": "Shin nhìn thấy thi thể đứa trẻ vẫn đang ôm chặt một con thú nhồi bông nhỏ và liền ngoảnh mặt đi. Đứa bé đã nhất quyết không chịu buông món đồ chơi yêu thích của mình ngay cả khi cả gia đình ba người đang chạy trốn tìm đường sống. Một đứa trẻ ngây thơ như thế, ở độ tuổi non nớt đến thế, lại bị giết chết mà chẳng có ai giúp đỡ hay bảo vệ. Sự thật phũ phàng ấy khiến lòng Shin trĩu nặng nỗi khổ sở."
     },
     {
-      "type": "dialogue",
-      "text": "“Tuy nhiên…”"
-    },
-    {
       "type": "narration",
-      "text": "Viên đại úy bộ binh thiết giáp thì thầm sau lớp kính che mặt. Anh ta từng nghe phong thanh về dàn tinh nhuệ của Lữ đoàn Biệt kích, về chiến công lẫn xuất thân của họ. Là một người đàn ông bình thường lớn lên tại thị trấn tỉnh lẻ ở vùng lãnh thổ chỉ có duy nhất nhà máy điện hạt nhân làm tài sản, anh ta luôn ngước nhìn họ như những vị anh hùng bước ra từ cổ tích."
-    },
-    {
-      "type": "narration",
-      "text": "Thế nhưng, những người lính trẻ con của Lữ đoàn Biệt kích…"
-    },
-    {
-      "type": "dialogue",
-      "text": "“Họ đúng là đáng kinh ngạc thật, nhưng mà…”"
-    },
-    {
-      "type": "narration",
-      "text": "Phòng ngự cơ động được kích hoạt mỗi khi một đơn vị địch chọc thủng tuyến đầu của bộ binh. Một đơn vị thiết giáp án ngữ phía sau sẽ lập tức cơ động lên, tận dụng hỏa lực áp đảo cùng độ cơ động vượt trội để quét sạch kẻ thù trong chớp mắt. Nếu để mặc Legion rút lui, nguy cơ chúng vòng ra đánh úp sau lưng tuyến bộ binh đầu tiên là rất lớn."
-    },
-    {
-      "type": "narration",
-      "text": "Đưa mắt nhìn tàn tích của lũ Legion vừa bị xóa sổ hoàn toàn theo đúng nghĩa đen, Shin thả lỏng người trong khoang lái Undertaker. Tuyến đầu được bố trí bằng bộ binh, chướng ngại vật chống tăng và pháo chống tăng. Ngay lúc này, những tiếng nổ rải rác từ mìn chống tăng vang lên như hồi chuông báo động, chỉ điểm vị trí những kẻ địch xấu số lọt vào tầm ngắm của bộ binh thiết giáp và pháo chống tăng."
-    },
-    {
-      "type": "narration",
-      "text": "Đám công binh chiến đấu—những người đã lùi lại suốt trận đánh để không cản đường lũ Reginleif—lại tiến lên tiếp tục công việc tháo dỡ doanh trại và kho bãi. Ở rìa màn hình quang học, Shin thấy họ dừng máy móc hạng nặng lại, cẩn trọng đề phòng bẫy địch rồi mới tiến vào đống đổ nát và lôi thứ gì đó ra. Là thi thể một người đàn ông và một người phụ nữ… Không, người đàn ông còn đang ôm chặt thi thể một đứa trẻ."
-    },
-    {
-      "type": "narration",
-      "text": "Người Vargus từng sống tại đây đã sơ tán từ nhiều năm trước, nên đây hẳn là thi thể dân tị nạn từ Các Quốc Gia Hạm Đội. Có lẽ họ đã lạc khỏi đoàn di tản chính, chạy trốn suốt quãng đường dài tới tận chốn này trước khi kiệt sức gục ngã."
-    },
-    {
-      "type": "narration",
-      "text": "Shin trông thấy thi thể đứa bé vẫn ôm khư khư một món thú nhồi bông nhỏ, bèn ngoảnh mặt đi. Dù cả gia đình ba người phải chạy bán sống bán chết, đứa trẻ vẫn nhất quyết không chịu buông món đồ chơi yêu thích. Một sinh linh vô tội, còn non nớt đến thế, lại phải bỏ mạng mà không có lấy một ai cứu giúp hay che chở. Sự thật phũ phàng ấy khiến lòng Shin nặng trĩu."
-    },
-    {
-      "type": "narration",
-      "text": "Lữ đoàn Biệt kích được điều động tới giải cứu chiến tuyến phía bắc thứ hai cùng quân đoàn tại đây, và thật may mắn khi họ cũng đặt dưới quyền chỉ huy của Sư đoàn Thiết giáp số 37 giống như cậu. Những cỗ máy chiến đấu màu trắng xếp thành hàng ngay ngắn trong nhà chứa, ánh lên vẻ sáng bóng xuyên qua lớp bụi chiến trường."
+      "text": "Lữ đoàn Biệt kích được điều động tới giải cứu Mặt trận phía Bắc số 2 cùng quân đoàn tại đây, và thật may mắn khi họ cũng đặt dưới quyền chỉ huy của Sư đoàn Thiết giáp số 37 giống như cậu. Những cỗ máy chiến đấu màu trắng xếp thành hàng ngay ngắn trong nhà chứa, ánh lên vẻ sáng bóng xuyên qua lớp bụi chiến trường."
     },
     {
       "type": "dialogue",
@@ -1775,7 +1739,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Khi tiếp nhận báo cáo này từ một đơn vị trong vùng tranh chấp, cỗ máy chỉ huy của lực lượng Legion đang đối đầu chiến tuyến phía bắc thứ hai—một chiếc Dinosauria—bỗng im lặng giây lát."
+      "text": "Khi tiếp nhận báo cáo này từ một đơn vị trong vùng tranh chấp, cỗ máy chỉ huy của lực lượng Legion đang đối đầu Mặt trận phía Bắc số 2—một chiếc Dinosauria—bỗng im lặng giây lát."
     },
     {
       "type": "telepathy",
@@ -1879,7 +1843,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nhiên liệu hạt nhân đã qua sử dụng bị phơi trần được gắn cùng thuốc nổ mạnh, phát tán tung tóe ra mọi hướng. Thứ “vũ khí hạt nhân” kia đã phủ kín điểm kích nổ bằng một lượng lớn vật chất phóng xạ không hề có lớp che chắn, biến nơi đó thành vùng nhiễm xạ cực nặng."
+      "text": "Nhiên liệu hạt nhân đã qua sử dụng không hề được che chắn lại được gắn cùng thuốc nổ mạnh, phát tán tung tóe ra mọi hướng. Thứ “vũ khí hạt nhân” kia đã phủ kín điểm kích nổ bằng một lượng lớn vật chất phóng xạ, biến nơi đó thành vùng nhiễm xạ cực nặng."
     },
     {
       "type": "narration",
@@ -1955,7 +1919,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi là một tử thần yếu ớt chẳng thể tự mình chiến đấu nổi đâu.”"
+      "text": "“Tôi chỉ là một tử thần yếu ớt chẳng thể tự mình chiến đấu nổi đâu.”"
     },
     {
       "type": "narration",
@@ -2163,15 +2127,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Thật đáng mến. Con bé đó thông minh lắm. Tôi tin những Tám Sáu khác cũng vậy cả thôi. Mình nên lên kế hoạch tổ chức một chuyến tham quan lò phản ứng nhiệt hạch mới, biết đâu sau chiến tranh lại nhận được một trong số họ vào thực tập ở viện nghiên cứu của nhà mình…”"
+      "text": "“Thật đáng mến. Cô gái đó thông minh lắm. Tôi tin những Tám Sáu khác cũng vậy cả thôi. Mình nên lên kế hoạch tổ chức một chuyến tham quan lò phản ứng nhiệt hạch mới, biết đâu sau chiến tranh lại nhận được một trong số họ vào thực tập ở viện nghiên cứu của nhà mình…”"
     },
     {
       "type": "narration",
-      "text": "Thuộc cấp của bà ta nở một nụ cười gượng gạo. Anh ta lớn tuổi hơn bà, là một phi công lái Vánagandr. Xuất thân từ dòng dõi hiệp sĩ địa phương tại lãnh địa Shemno của Gia tộc Mialona, chính nhờ trí tuệ và tài năng xuất chúng mà anh ta lọt vào mắt xanh của anh trai bà. Cả hai trở thành bạn đồng môn rồi tri kỷ, để rồi sau này anh ta trở thành phó tướng cho anh trai bà."
+      "text": "Thuộc cấp của cô nở một nụ cười gượng gạo. Anh ta lớn tuổi hơn cô, là một phi công lái Vánagandr. Xuất thân từ dòng dõi hiệp sĩ địa phương tại lãnh địa Shemno của Gia tộc Mialona, chính nhờ trí tuệ và tài năng xuất chúng mà anh ta lọt vào mắt xanh của anh trai cô. Cả hai trở thành bạn đồng môn rồi tri kỷ, để rồi sau này anh ta trở thành phó tướng cho anh trai cô."
     },
     {
       "type": "narration",
-      "text": "Khi bà ta ra tiền tuyến phục vụ, anh trai bà đã phái anh ta đi theo bảo vệ em gái mình, nên giờ anh ta luôn túc trực bên cạnh bà. Anh ta bằng tuổi người anh trai yêu quý của bà, và thuở nhỏ, bà cũng từng dành cho anh ta sự ngưỡng mộ tương tự."
+      "text": "Khi cô ra tiền tuyến phục vụ, anh trai cô đã phái anh ta đi theo bảo vệ em gái mình, nên giờ anh ta luôn túc trực bên cạnh cô. Anh ta bằng tuổi người anh trai yêu quý của cô, và thuở nhỏ, cô cũng từng dành cho anh ta sự ngưỡng mộ tương tự."
     },
     {
       "type": "dialogue",
@@ -2199,7 +2163,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt màu cà phê khói của bà ta nheo lại đầy ghê tởm."
+      "text": "Đôi mắt màu cà phê khói của nữ trung tá nheo lại đầy ghê tởm."
     },
     {
       "type": "dialogue",
@@ -2371,7 +2335,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Mele, em… em thực sự…”"
+      "text": "“Mele, cậu… cậu thực sự…”"
     },
     {
       "type": "narration",
@@ -2383,7 +2347,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Những người lính tình nguyện từ Các Quốc Gia Hạm Đội—vốn bị rút khỏi nhiệm vụ tuần tra vì nguy cơ phóng xạ và bị điều đi phụ giúp công binh chiến đấu—đã tận mắt chứng kiến luồng sáng đó."
+      "text": "Những người lính tình nguyện từ Các Quốc gia Hạm đội—vốn bị rút khỏi nhiệm vụ tuần tra vì nguy cơ phóng xạ và bị điều đi phụ giúp công binh chiến đấu—đã tận mắt chứng kiến luồng sáng đó."
     },
     {
       "type": "narration",
@@ -2407,7 +2371,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vừa nghe báo cáo, sắc mặt vị tham mưu trưởng chiến tuyến phía bắc thứ hai lập tức tái mét."
+      "text": "Vừa nghe báo cáo, sắc mặt vị tham mưu trưởng Mặt trận phía Bắc số 2 lập tức tái mét."
     },
     {
       "type": "dialogue",

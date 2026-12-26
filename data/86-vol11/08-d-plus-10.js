@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Hỗ trợ di tản cho chính những kẻ đã bức hại mình—nước Cộng hòa. Dù nhận lệnh chiến đấu để bảo vệ công dân Cộng hòa, những người lính trẻ con này chẳng hề để lộ chút khó chịu hay bận tâm nào trên gương mặt. Trái lại, họ vẫn trò chuyện rôm rả, lấy chính điều đó làm cớ để đùa cợt và cười lớn khi nhắc về nhiệm vụ cứu trợ trước mắt."
+      "text": "Hỗ trợ di tản cho chính những kẻ đã bức hại mình—nước Cộng hòa. Dù nhận lệnh chiến đấu để bảo vệ công dân Cộng hòa, những người lính trẻ măng này chẳng hề để lộ chút khó chịu hay bận tâm nào trên gương mặt. Trái lại, họ vẫn trò chuyện rôm rả, lấy chính điều đó làm cớ để đùa cợt và cười lớn khi nhắc về nhiệm vụ cứu trợ trước mắt."
     },
     {
       "type": "dialogue",
@@ -65,7 +65,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Những người lính trẻ con vẫn tiếp tục tán gẫu mà chẳng có lấy một tia bất mãn, lo lắng, hay thậm chí là bất an trước việc cục diện chiến tranh vừa đảo chiều bất lợi cho họ. Họ cứ thế trò chuyện, pha trò, và cười xòa cho qua tất cả."
+      "text": "Những người lính trẻ ấy vẫn tiếp tục tán gẫu mà chẳng có lấy một tia bất mãn, lo lắng, hay thậm chí là bất an trước việc cục diện chiến tranh vừa đảo chiều bất lợi cho họ. Họ cứ thế trò chuyện, pha trò, và cười xòa cho qua tất cả."
     },
     {
       "type": "scene-break",
@@ -121,7 +121,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin chủ động đè nén thứ cảm xúc lại đang trào dâng trong lòng, nhưng Gilweise tinh ý nhận ra ngay và khẽ nhíu mày."
+      "text": "Shin chủ động đè nén thứ cảm xúc đang trào dâng trở lại trong lòng, nhưng Gilweise tinh ý nhận ra ngay và khẽ nhíu mày."
     },
     {
       "type": "dialogue",
@@ -161,7 +161,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nhờ sự hỗ trợ của Áo Choàng Frigga, các chiếc Reginleif đáp xuống phía sau đội hình Legion đang đối đầu với quân mặt trận phía tây. Một phân đội thuộc Sư đoàn Thiết giáp số 4 của Lữ đoàn Biệt kích chạm đất đầu tiên."
+      "text": "Nhờ sự hỗ trợ của Áo Choàng Frigga, những chiếc Reginleif đáp xuống phía sau đội hình Legion đang đối đầu với quân mặt trận phía tây. Một phân đội thuộc Sư đoàn Thiết giáp số 4 của Lữ đoàn Biệt kích chạm đất đầu tiên."
     },
     {
       "type": "radio",
@@ -505,7 +505,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chàng trai trẻ vừa khóc vừa la hét mất kiểm soát, nhưng người gác cổng—một viên chức hành chính cũng còn rất trẻ—trông cũng bối rối và sững sờ đến mức chỉ chực bật khóc."
+      "text": "Chàng trai trẻ vừa khóc vừa la hét mất kiểm soát, nhưng người gác cổng—một viên chức hành chính còn rất trẻ—trông bối rối và sững sờ đến mức chỉ chực bật khóc."
     },
     {
       "type": "narration",
@@ -613,7 +613,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "…Nhưng nghĩ kỹ lại, nhớ ra chuyện đó rồi lại hẹn để sau mới làm nghe cứ như điềm gở, nên Shin tính bụng ít nhất họ cũng nên tạt cho cậu ta một xô nước lạnh ngay khi hoàn thành nhiệm vụ này."
+      "text": "…Nhưng nghĩ kỹ lại, nhớ ra chuyện đó rồi lại hẹn để sau mới làm nghe cứ như điềm gở, nên Shin nghĩ bụng ít nhất họ cũng nên tạt cho cậu ta một xô nước lạnh ngay khi hoàn thành nhiệm vụ này."
     },
     {
       "type": "dialogue",
@@ -725,7 +725,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nhưng cậu không muốn tự tay đẩy họ vào số phận đó. Suy cho cùng…"
+      "text": "Nhưng cậu không muốn tự tay đẩy họ vào số phận đó. Dẫu sao thì…"
     },
     {
       "type": "dialogue",
@@ -781,7 +781,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cũng giống như Tohru đang quan sát cuộc cãi vã ngoài nhà ga, Kurena cũng đang dõi theo nó ở gần đó, từ bên trong Gunslinger. Cô bước ra khỏi chiếc Reginleif của mình, dõi mắt nhìn đám thường dân Cộng hòa đang cãi cọ—không phải vì hả hê hay tò mò, mà để tự đối diện và thu xếp cảm xúc của chính mình."
+      "text": "Cũng giống như Tohru đang quan sát cuộc cãi vã ngoài nhà ga, Kurena đang dõi theo cảnh tượng ấy ở gần đó, từ bên trong Gunslinger. Cô bước ra khỏi chiếc Reginleif của mình, hướng mắt về phía đám thường dân Cộng hòa đang cãi cọ—không phải vì hả hê hay tò mò, mà để tự đối diện và thu xếp cảm xúc của chính mình."
     },
     {
       "type": "narration",
@@ -793,7 +793,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Đây chính là thứ mà suốt bao lâu nay cô vẫn luôn khiếp sợ sao? Những con người này giờ đây trông thật yếu ớt và tầm thường. Giống như những con chó hoảng loạn, chỉ biết tru lên một cách thảm hại."
+      "text": "Đây chính là thứ mà suốt bao lâu nay cô vẫn luôn khiếp sợ sao? Những con người này giờ đây trông thật yếu ớt và tầm thường. Giống như những con chó hoảng loạn, chỉ biết tru lên thảm hại."
     },
     {
       "type": "narration",
@@ -985,7 +985,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Anh ấy cố tình trở thành Handler của cậu sao?”"
+      "text": "“Anh ấy cố tình xin làm Handler của cậu sao?”"
     },
     {
       "type": "dialogue",
@@ -1077,7 +1077,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cậu bé chớp mắt nhìn anh. Không hiểu sao, cánh tay còn lại không nắm lấy cậu của chàng trai trẻ lại không có cổ tay. Ống tay áo bên trái của anh được gấp gọn lại."
+      "text": "Cậu bé chớp mắt nhìn anh. Không hiểu sao, cánh tay còn lại của chàng trai trẻ lại cụt mất bàn tay. Ống tay áo bên trái của anh được gấp gọn lại."
     },
     {
       "type": "dialogue",
@@ -1507,7 +1507,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi tưởng giờ thức dậy chính thức mới chỉ còn mười lăm phút nữa chứ.”"
+      "text": "“Tôi tưởng còn mười lăm phút nữa mới đến giờ thức dậy chính thức chứ.”"
     },
     {
       "type": "narration",
@@ -1559,7 +1559,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Lena khẽ nở một nụ cười nhẹ, phảng phất nét đau lòng."
+      "text": "Lena khẽ nở một nụ cười phảng phất nét đau lòng."
     },
     {
       "type": "dialogue",
@@ -1699,7 +1699,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Baldanders và toàn bộ các cỗ máy thuộc phi đội Razor Edge đều đang mai phục bên trong tàn tích của một trại tập trung Eighty-Six. Cũng giống như trại tập trung phía nam nơi Siri từng bị giam giữ, nơi đây gồm một dãy các công trình sơ sài màu đen được bao bọc bởi hàng rào dây thép gai kiên cố một cách thừa thãi. Đã rất lâu rồi không còn ai sống ở đây, nhưng mặt đất vẫn trơ trụi chẳng mọc nổi một ngọn cỏ dại hay bông hoa nào, y hệt như ngày xưa. Không một con thỏ hay con nai nào dám bén mảng vào đây vì sợ bị săn đuổi và ăn thịt."
+      "text": "Baldanders và toàn bộ các cỗ máy thuộc phi đội Razor Edge đều đang mai phục bên trong tàn tích của một trại tập trung Eighty-Six. Cũng giống như trại tập trung phía nam nơi Siri từng bị giam giữ, nơi đây gồm một dãy các công trình sơ sài màu đen được bao bọc bởi hàng rào dây thép gai kiên cố đến mức thừa thãi. Đã rất lâu rồi không còn ai sống ở đây, nhưng mặt đất vẫn trơ trụi chẳng mọc nổi một ngọn cỏ dại hay bông hoa nào, y hệt như ngày xưa. Không một con thỏ hay con nai nào dám bén mảng vào đây vì sợ bị săn đuổi và ăn thịt."
     },
     {
       "type": "narration",
@@ -1927,7 +1927,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "…hệ thống radar diện rộng của nó đã tính toán được quỹ đạo của viên đạn địch, và Nidhogg không hề nằm trên đường bay trực tiếp của nó. Viên đạn sẽ bay trượt mà thậm chí chẳng sượt qua nổi lớp giáp hắn. Không cần phải né tránh—không cần ngừng khai hỏa."
+      "text": "…hệ thống radar diện rộng của nó đã tính toán được quỹ đạo của viên đạn địch, và Nidhogg không hề nằm trên đường bay trực tiếp của nó. Viên đạn sẽ bay trượt mà thậm chí chẳng chạm nổi vào lớp giáp hắn. Không cần phải né tránh—không cần ngừng khai hỏa."
     },
     {
       "type": "telepathy",
@@ -1983,7 +1983,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Đường ray rung chuyển dữ dội kèm theo tiếng gầm rền vang như sấm. Làn khí nóng mờ ảo bốc lên phía trên cỗ máy—nhưng không phải từ cặp thanh ray vừa bắn phát đầu tiên. Mẫu pháo điện từ cải tiến đang sừng sững trên đường ray trong tất cả vẻ uy nghi kim loại nặng nề này được trang bị tới mười hai bộ nòng pháo kéo dài, xếp thành hàng chĩa lên bầu trời như những chiếc vây lưng."
+      "text": "Đường ray rung chuyển dữ dội kèm theo tiếng gầm rền vang như sấm. Làn khí nóng mờ ảo bốc lên phía trên cỗ máy—nhưng không phải từ cặp thanh ray vừa bắn phát đầu tiên. Mẫu pháo điện từ cải tiến đang sừng sững trên đường ray với toàn bộ vẻ uy nghi nặng nề bằng kim loại ấy được trang bị tới mười hai bộ nòng pháo kéo dài, xếp thành hàng chĩa lên bầu trời như những chiếc vây lưng."
     },
     {
       "type": "narration",

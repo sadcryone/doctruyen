@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Gilwiese (được mô tả là một quý tộc trẻ trung thành với nữ đại công tước) và Svenja (bị báo chí lờ tịt cái tuổi lên mười để ca ngợi thành “tuyệt thế giai nhân”) thu hút sự chú ý rầm rộ của giới truyền thông. Chương trình thời sự nhìn qua cứ ngỡ tờ báo lá cải. Lena chỉ biết nở nụ cười dở khóc dở cười trước cả tình huống ấy."
+      "text": "Gilwiese (được mô tả là một quý tộc trẻ trung thành với nữ đại công tước) và Svenja (bị báo chí lờ tịt cái tuổi lên mười để ca ngợi thành “tuyệt thế giai nhân”) thu hút sự chú ý rầm rộ của giới truyền thông. Chương trình thời sự nhìn qua cứ ngỡ tờ báo lá cải. Lena chỉ biết nở nụ cười dở khóc dở cười trước tình huống ấy."
     },
     {
       "type": "paragraph",
@@ -29,7 +29,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Và họ tình nguyện đóng vai gã hề để đánh lạc hướng đám đông,” Vika tiếp lời bằng giọng tỉnh bơ. “Một vị đại công tước đời nào lại đi tán dương chiến tích của lính nhà mình chỉ để giành hết ánh hào quang về tay đâu.”"
+      "text": "“Và họ tình nguyện đóng vai gã hề để đánh lạc hướng đám đông,” Vika tiếp lời bằng giọng tỉnh bơ. “Một vị đại công tước đời nào lại chịu bỏ qua cơ hội tâng bốc chiến tích của lính nhà mình để hốt trọn ánh hào quang về tay chứ.”"
     },
     {
       "type": "paragraph",
@@ -37,7 +37,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Chuyện này thì dĩ nhiên không thể để báo chí đánh hơi thấy rồi. Trước khi đưa vào sử dụng thực tế, các người phải giữ bí mật tuyệt đối với cả dân thường nước mình, kẻo Legion bằng cách nào đó lại đánh động được.”"
+      "text": "“Chuyện này thì dĩ nhiên không thể để báo chí đánh hơi thấy rồi. Trước khi đưa vào sử dụng thực tế, các người phải giữ bí mật tuyệt đối với cả dân thường nước mình, kẻo Legion lại đánh hơi thấy được.”"
     },
     {
       "type": "dialogue",

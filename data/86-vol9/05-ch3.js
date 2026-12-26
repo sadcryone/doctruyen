@@ -189,7 +189,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trong trận đánh với Noctiluca, Shana đã trèo lên Tháp Ảo Ảnh để bắn tỉa nó. Kết quả là cô không kịp rút lui và tử trận. Cứ như thể cô đã chết thay cho Kurena—người dù là một xạ thủ bắn tỉa thiện xạ được chỉ định, lại bị nỗi hoài nghi và sợ hãi làm cho tê liệt."
+      "text": "Trong trận đánh với Noctiluca, Shana đã trèo lên Tháp Ảo Ảnh để bắn tỉa nó. Kết quả là cô không kịp rút lui và tử trận. Cứ như thể cô đã chết thay cho Kurena—người dù giữ vai trò xạ thủ bắn tỉa chủ lực, lại bị nỗi hoài nghi và sợ hãi làm cho tê liệt."
     },
     {
       "type": "narration",
@@ -353,7 +353,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một thoáng sau, tiếng gió rít chói tai liên hồi tràn ngập cảm biến âm thanh của họ. Những viên đạn 800 mm, mỗi viên nặng hàng chục tấn, được bắn ra ở cự ly gần như dí sát nòng, giữ nguyên trọn vẹn sơ tốc ban đầu. Cú va chạm giải phóng nguồn động năng khổng lồ xé toạc mặt đất, vậy mà tiểu đoàn tiên phong thậm chí chẳng nghe nổi tiếng nổ rền của nó. Vài tòa nhà vẫn đứng trơ trọi một cách kỳ dị, như thể bị cắt lìa gọn ghẽ. Nhưng rồi chúng trượt dần theo mặt cắt, như chợt sực nhớ ra mình vẫn chịu tác động của trọng lực, trước khi sụp ầm xuống nền đất tan nát của khu tàn tích."
+      "text": "Một thoáng sau, tiếng gió rít chói tai liên hồi tràn ngập cảm biến âm thanh của họ. Những viên đạn 800 mm, mỗi viên nặng hàng chục tấn, được bắn ra ở cự ly gần như dí sát nòng, giữ nguyên trọn vẹn sơ tốc ban đầu. Cú va chạm giải phóng nguồn động năng khổng lồ xé toạc mặt đất, vậy mà tiểu đoàn tiên phong thậm chí chẳng nghe nổi tiếng nổ rền của nó. Vài tòa nhà vẫn đứng trơ trọi đến kỳ dị, như thể bị cắt lìa gọn ghẽ. Nhưng rồi chúng trượt dần theo mặt cắt, như chợt sực nhớ ra mình vẫn chịu tác động của trọng lực, trước khi sụp ầm xuống nền đất tan nát của khu tàn tích."
     },
     {
       "type": "narration",
@@ -377,7 +377,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vì đang giao chiến trong khu đô thị tầm nhìn hạn chế, âm thanh tự hủy của mìn được dùng làm tín hiệu báo ngay vị trí quân địch cho Halcyon. Ngay khoảnh khắc tiếp theo, các khẩu pháo điện từ lại gầm vang. Gió rít lên thê thiết khi năm nắm đấm sắt nữa nện xuống mặt đất, biến hàng loạt công trình thành những khoảng đất cháy xém hình tròn."
+      "text": "Vì đang giao chiến trong khu đô thị tầm nhìn hạn chế, âm thanh tự hủy của mìn được dùng làm tín hiệu báo ngay vị trí mục tiêu cho Halcyon. Ngay khoảnh khắc tiếp theo, các khẩu pháo điện từ lại gầm vang. Gió rít lên thê thiết khi năm nắm đấm sắt nữa nện xuống mặt đất, biến hàng loạt công trình thành những khoảng đất cháy xém hình tròn."
     },
     {
       "type": "narration",
@@ -465,7 +465,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Có vẻ cú giật lúc bắn vừa nãy đã khiến cô bé đập đầu vào thành ghế. Cô bé Linh vật cố xoa cho đỡ đau cái đầu nhỏ, đôi mắt rưng rưng nước nhưng vẫn dũng cảm gật đầu. Rồi cô bé vội vàng vuốt lại chiếc váy đã xộc xệch. Là “con gái” của Nữ đại công tước Brantolote, cô bé đứng đây như biểu tượng của các đơn vị Đế quốc cũ, nên ngay cả trên chiến trường cũng không được phép lộ vẻ nhếch nhác."
+      "text": "Có vẻ cú giật lúc bắn vừa nãy đã khiến cô bé đập đầu vào thành ghế. Cô bé Linh vật xoa xoa cái đầu nhỏ đang đau nhói, đôi mắt rưng rưng nước nhưng vẫn dũng cảm gật đầu. Rồi cô bé vội vàng vuốt lại chiếc váy đã xộc xệch. Là “con gái” của Nữ đại công tước Brantolote, cô bé đứng đây như biểu tượng của các đơn vị Đế quốc cũ, nên ngay cả trên chiến trường cũng không được phép lộ vẻ nhếch nhác."
     },
     {
       "type": "narration",
@@ -545,7 +545,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Ai nấy đều biết tự nói lên tiếng lòng của mình cả rồi nhỉ…? Cơ mà cả đạn xích lẫn mìn tự hành đều là những thứ nằm ngoài dự tính. Tính sao đây? Nếu cậu lo lắng thì cứ cử vài người của đội Spearhead sang phụ dọn dẹp phụ họ.”"
+      "text": "“Ai nấy đều biết tự nói lên tiếng lòng của mình cả rồi nhỉ…? Cơ mà cả đạn xích lẫn mìn tự hành đều là những thứ nằm ngoài dự tính. Tính sao đây? Nếu cậu lo lắng thì cứ cử vài người của đội Spearhead sang phụ họ dọn dẹp một tay.”"
     },
     {
       "type": "dialogue",
@@ -625,7 +625,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Giá mà có Shin ở đây, hẳn cậu ấy đã nói cho Rito biết phát bắn bồi đó có cần thiết hay không."
+      "text": "Giá mà có Shin ở đây, hẳn cậu đã nói cho Rito biết phát bắn bồi đó có cần thiết hay không."
     },
     {
       "type": "narration",
@@ -733,7 +733,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Điều đó đúng với Rito, với Dustin, với Lena, và đúng với cả Shin, Raiden cùng Anju—những người không có mặt trên chiến trường này. Nhìn ngọn lửa nhiệt huyết của đồng đội, những người chiến đấu như thể muốn tự tay chấm dứt cuộc chiến này, khiến Michihi có cảm giác… mình chẳng thể theo kịp họ. Như thể họ sắp chạy vụt lên phía trước và bỏ lại cô ở đằng sau… Nhưng Michihi nuốt ngược những lời ấy vào trong trước khi chúng kịp thốt ra khỏi môi."
+      "text": "Điều đó đúng với Rito, với Dustin, với Lena, và đúng với cả Shin, Raiden cùng Anju—những người không có mặt trên chiến trường này. Nhìn ngọn lửa nhiệt huyết của đồng đội—những người chiến đấu như thể muốn tự tay đặt dấu chấm hết cho cuộc chiến—khiến Michihi có cảm giác… mình chẳng thể theo kịp họ. Như thể họ sắp chạy vụt lên phía trước và bỏ lại cô ở đằng sau… Nhưng Michihi nuốt ngược những lời ấy vào trong trước khi chúng kịp thốt ra khỏi môi."
     },
     {
       "type": "narration",
@@ -1193,7 +1193,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lena cũng có mặt trong cuộc trò chuyện, nhưng cô vẫn giữ im lặng. Điều đó, tự thân nó, cũng là một sự bày tỏ lòng tin. Dành cho cả Shin, lẫn Kurena người không có mặt ở đó. Cả Lena và Shin đều tin rằng Kurena sẽ chuộc lại lỗi lầm—dù cô bé đã mắc phải một sai lầm chí mạng, thảm hại trong chiến dịch trước và làm sứt mẻ niềm tin họ dành cho cô."
+      "text": "Lena cũng có mặt trong cuộc trò chuyện, nhưng cô vẫn giữ im lặng. Điều đó, tự thân nó, cũng là một sự bày tỏ lòng tin. Dành cho cả Shin, lẫn Kurena người không có mặt ở đó. Cả Lena và Shin đều tin rằng Kurena sẽ chuộc lại lỗi lầm—dù cô bé đã mắc phải một sai lầm nghiêm trọng trong chiến dịch trước và làm sứt mẻ niềm tin họ dành cho cô."
     },
     {
       "type": "narration",
@@ -1397,7 +1397,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Người từng nói với cô câu đó là Trung úy Esther của Liên hợp Hải quốc. Cô ấy là người đã sống bằng cách bám víu lấy lòng kiêu hãnh—giống hệt như họ—và cuối cùng bị tước đoạt cả thứ đó. Và cô ấy đã đúng; mối quan hệ giữa Kurena và Shin chưa từng thay đổi. Shin không hề quay lưng lại với cô. Trước chiến dịch, cậu cũng đã nói vậy, bằng ánh mắt đầy lo âu. Cậu bảo cậu sẽ không bỏ rơi cô. Rằng cô không việc gì phải gánh vác gánh nặng ấy nếu nó biến thành lời nguyền."
+      "text": "Người từng nói với cô câu đó là Trung úy Esther của Liên hợp Hải quốc. Cô là người đã sống bằng cách bám víu lấy lòng kiêu hãnh—giống hệt như họ—để rồi cuối cùng bị tước đoạt mất cả thứ đó. Và cô đã đúng; mối quan hệ giữa Kurena và Shin chưa từng thay đổi. Shin không hề quay lưng lại với cô. Trước chiến dịch, cậu cũng đã nói vậy, bằng ánh mắt đầy lo âu. Cậu bảo cậu sẽ không bỏ rơi cô. Rằng cô không việc gì phải gánh vác gánh nặng ấy nếu nó biến thành lời nguyền."
     },
     {
       "type": "narration",
@@ -1553,7 +1553,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cùng với lời chế nhạo đó, họ khai hỏa. Dàn pháo tự động phòng không mà Halcyon trang bị để đánh chặn tầm gần bị thổi bay sạch sẽ, bất lực chịu trận vì chỉ có thể chĩa xuống mặt đất một cách vô dụng."
+      "text": "Cùng với lời chế nhạo đó, họ khai hỏa. Dàn pháo tự động phòng không mà Halcyon trang bị để đánh chặn tầm gần bị thổi bay sạch sẽ, bất lực chịu trận vì nòng pháo chỉ có thể chĩa xuống mặt đất vô ích."
     },
     {
       "type": "narration",
@@ -1637,7 +1637,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lớp giáp móp méo thành hình tam giác méo mó rồi sụp hẳn vào trong. Ngay khi hai cỗ máy của họ bật nhảy ra nhường chỗ, Wehrwolf của Raiden và Bandersnatch của Claude lập tức nã pháo tự động vào cái lỗ. Những viên đạn vạch đường vốn dùng để xác nhận quỹ đạo đạn để lại vệt sáng rực khi xé gió lao đi, thoáng rọi sáng khoảng không tối tăm bên trong cấu trúc nội tại của Halcyon."
+      "text": "Lớp giáp biến dạng thành hình tam giác méo mó rồi sụp hẳn vào trong. Ngay khi hai cỗ máy của họ bật nhảy ra nhường chỗ, Wehrwolf của Raiden và Bandersnatch của Claude lập tức nã pháo tự động vào cái lỗ. Những viên đạn vạch đường vốn dùng để xác nhận quỹ đạo đạn để lại vệt sáng rực khi xé gió lao đi, thoáng rọi sáng khoảng không tối tăm bên trong cấu trúc nội tại của Halcyon."
     },
     {
       "type": "narration",
@@ -1737,7 +1737,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Biến mẹ khỏi đường tao đi, Bernholdt! Cả cậu nữa, Đại úy!”"
+      "text": "“Biến mẹ khỏi đường tao đi, Bernholdt! Cả anh nữa, Đại úy!”"
     },
     {
       "type": "radio",
@@ -1833,7 +1833,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nếu cô bắn hạ Shana ngay lúc này, khi toàn bộ sự tồn tại của cô ấy chỉ còn thu gọn lại trong hai chữ đó, cô ấy sẽ thực sự biến mất. Shana sẽ thực sự mất đi mãi mãi. Và Shiden chẳng còn lại gì nữa. Không gia đình, không quê hương. Không nền văn hóa để kế thừa, không cội nguồn dân tộc để quay về. Không tương lai để mơ ước hay một hình dung rõ ràng nào về việc hiện tại nên sống ra sao."
+      "text": "Nếu cô bắn hạ Shana ngay lúc này, khi toàn bộ sự tồn tại của cô bạn chỉ còn thu gọn lại trong hai chữ đó, Shana sẽ thực sự biến mất mãi mãi. Và Shiden chẳng còn lại gì nữa. Không gia đình, không quê hương. Không nền văn hóa để kế thừa, không cội nguồn dân tộc để quay về. Không tương lai để mơ ước hay một hình dung rõ ràng nào về việc hiện tại nên sống ra sao."
     },
     {
       "type": "narration",
@@ -1889,7 +1889,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trong một thoáng thật dài, Olivia giữ im lặng. Người quan trọng của mình. Trong trường hợp của cậu, đó là vị hôn thê. Cô ấy là nạn nhân của Cuộc chiến Legion, và rất có thể đã bị đồng hóa. Biết đâu cô ấy vẫn đang lang thang đâu đó ngoài chiến trường với tư cách một Shepherd."
+      "text": "Trong một thoáng thật dài, Olivia giữ im lặng. Người quan trọng của mình. Trong trường hợp của cậu, đó là vị hôn thê. Cô là nạn nhân của Cuộc chiến Legion, và rất có thể đã bị đồng hóa. Biết đâu cô vẫn đang lang thang đâu đó ngoài chiến trường với tư cách một Shepherd."
     },
     {
       "type": "dialogue",
@@ -1897,7 +1897,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Sẽ ngọt ngào biết bao nếu cậu có thể chết đi trong khi giúp cô ấy yên nghỉ. Nếu mọi chuyện có thể khép lại như vậy. Đó hẳn sẽ là một cái kết đẹp đẽ, nên thơ và đầy mê hoặc… Êm ái và mời gọi chẳng khác nào sự sa ngã."
+      "text": "Sẽ ngọt ngào biết bao nếu cậu có thể chết đi trong khi giúp Anna yên nghỉ. Nếu mọi chuyện có thể khép lại như vậy. Đó hẳn sẽ là một cái kết đẹp đẽ, nên thơ và đầy mê hoặc… Êm ái và mời gọi chẳng khác nào sự sa ngã."
     },
     {
       "type": "radio",
@@ -1929,7 +1929,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trong tang lễ của vị hôn thê—của Anna Maria—Olivia đã không khóc. Cậu muốn khóc lắm, nhưng không thể. Cậu không sao rơi nổi dù chỉ một giọt nước mắt. Bởi vì cô ấy đâu có nằm ở đó. Lũ ác quỷ sắt vụn gớm ghiếc kia đã cướp cô ấy đi mất rồi. Cô ấy chưa thực sự được yên nghỉ, nên có khóc cho cô ấy lúc này cũng chẳng phải lẽ."
+      "text": "Trong tang lễ của vị hôn thê—của Anna Maria—Olivia đã không khóc. Cậu muốn khóc lắm, nhưng không thể. Cậu không sao rơi nổi dù chỉ một giọt nước mắt. Bởi vì Anna đâu có nằm ở đó. Lũ ác quỷ sắt vụn gớm ghiếc kia đã cướp mất cô rồi. Cô chưa thực sự được yên nghỉ, nên có khóc lúc này cũng chẳng phải lẽ."
     },
     {
       "type": "dialogue",
@@ -1941,7 +1941,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhưng cậu vẫn sẽ mang hoa đến viếng cô hằng năm. Cậu sẽ không quên Anna Maria chừng nào mình còn sống. Vậy nên lúc này—ít nhất là vì cô ấy, cậu sẽ tiếp tục sống."
+      "text": "Nhưng cậu vẫn sẽ mang hoa đến viếng cô hằng năm. Cậu sẽ không quên Anna Maria chừng nào mình còn sống. Vậy nên lúc này—ít nhất là vì cô, cậu sẽ tiếp tục sống."
     },
     {
       "type": "narration",

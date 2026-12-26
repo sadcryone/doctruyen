@@ -9,7 +9,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Người vừa rót trà vừa lên tiếng là một người họ hàng xa của Shin. Một thanh niên thuộc gia tộc Hầu tước Maika, lớn hơn cậu mười tuổi. Anh ta đồng thời cũng là sĩ quan chuyên trách Dị năng giả của quân đội Liên bang."
+      "text": "Người vừa rót trà vừa lên tiếng là một người họ hàng xa của Shin. Một thanh niên thuộc gia tộc Hầu tước Maika, lớn hơn cậu mười tuổi. Anh đồng thời cũng là sĩ quan chuyên trách Dị năng giả của quân đội Liên bang."
     },
     {
       "type": "narration",
@@ -25,7 +25,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Anh ta cao lớn, mái tóc cắt ngắn như thường thấy ở các quân nhân. Vóc dáng vạm vỡ với bờ vai rộng và khuôn ngực săn chắc, thế nhưng trái ngược hoàn toàn với thân hình ấy, anh lại sở hữu gương mặt trẻ con cùng đôi mắt đỏ thẫm lúc nào cũng hơi cụp xuống."
+      "text": "Anh cao lớn, mái tóc cắt ngắn như thường thấy ở các quân nhân. Vóc dáng vạm vỡ với bờ vai rộng và khuôn ngực săn chắc, thế nhưng trái ngược hoàn toàn với thân hình ấy, anh lại sở hữu gương mặt trẻ con cùng đôi mắt đỏ thẫm lúc nào cũng hơi cụp xuống."
     },
     {
       "type": "narration",
@@ -89,7 +89,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Và nếu chuyện tình cảm hay đau tim có làm cậu phiền lòng quá mức, cứ thoải mái tâm sự với tôi—người anh trai đáng tin cậy của cậu đây… Và một khi cậu làm được điều đó, tôi sẽ có thể dạy cậu cách kiểm soát dị năng.”"
+      "text": "“Và nếu chuyện tình cảm hay đau tim có làm cậu phiền lòng quá mức, cứ thoải mái tâm sự với tôi—ông anh đáng tin cậy của cậu đây… Và một khi cậu làm được điều đó, tôi sẽ có thể dạy cậu cách kiểm soát dị năng.”"
     },
     {
       "type": "scene-break",
@@ -185,7 +185,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Mái tóc anh ta có cùng sắc đỏ với anh trai cậu, và vì có quan hệ huyết thống nên đường nét khuôn mặt Joschka cũng có đôi phần tương đồng. Mỗi khi tiếp xúc với những thành viên trẻ tuổi hơn của nhà Maika, Shin luôn vô thức tìm kiếm bóng dáng của Rei trên gương mặt họ. Cậu cảm thấy mình không nên tìm kiếm sự an ủi từ sự hiện diện của họ chỉ vì họ giống anh trai mình. Cậu lo ngại rằng thừa nhận một sự thật như thế sẽ là vô lễ với họ."
+      "text": "Mái tóc anh có cùng sắc đỏ với anh trai cậu, và vì có quan hệ huyết thống nên đường nét khuôn mặt Joschka cũng có đôi phần tương đồng. Mỗi khi tiếp xúc với những thành viên trẻ tuổi hơn của nhà Maika, Shin luôn vô thức tìm kiếm bóng dáng của Rei trên gương mặt họ. Cậu cảm thấy mình không nên tìm kiếm sự an ủi từ sự hiện diện của họ chỉ vì họ giống anh trai mình. Cậu lo ngại rằng thừa nhận một sự thật như thế sẽ là vô lễ với họ."
     },
     {
       "type": "narration",
@@ -233,7 +233,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Chuyện gọi là ‘anh trai’ là ý tưởng của anh mà.”"
+      "text": "“Chuyện gọi ‘anh trai’ là do anh bày ra trước mà.”"
     },
     {
       "type": "dialogue",
@@ -241,7 +241,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Anh ta trông vô cùng ngạc nhiên nhưng vẫn hào hứng nghiêng người tới trước. Shin không nhịn được mà thẳng tay dội gáo nước lạnh."
+      "text": "Anh trông vô cùng ngạc nhiên nhưng vẫn hào hứng nghiêng người tới trước. Shin không nhịn được mà thẳng tay dội gáo nước lạnh."
     },
     {
       "type": "dialogue",
@@ -253,11 +253,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Thế nhưng ngay lúc đó, anh ta đột ngột hướng mắt ra ngoài cửa sổ. Giống như một con mèo bắt gặp cánh bướm, hay một con chó bị thu hút bởi tiếng chim, chuyển động chớp nhoáng ấy khiến bản năng thợ săn của Joschka phản ứng nhanh hơn cả suy nghĩ."
+      "text": "Thế nhưng ngay lúc đó, anh đột ngột hướng mắt ra ngoài cửa sổ. Giống như một con mèo bắt gặp cánh bướm, hay một con chó bị thu hút bởi tiếng chim, chuyển động chớp nhoáng ấy khiến bản năng thợ săn của Joschka phản ứng nhanh hơn cả suy nghĩ."
     },
     {
       "type": "narration",
-      "text": "Ban đầu, Shin thực sự cho rằng anh ta vừa trông thấy một con bướm hay thứ gì tương tự, nhưng ánh mắt của Joschka lại đang dán chặt vào một thứ ở xa hơn rất nhiều. Ngoài ra trời cũng đã về đêm, khiến khả năng anh ta nhìn thấy động vật hoạt động càng thấp, trừ cú mèo hay bướm đêm. Mà một sinh vật nhỏ bé cỡ đó thì không thể nào nhìn thấy từ bên trong căn phòng sáng đèn này được."
+      "text": "Ban đầu, Shin thực sự cho rằng anh vừa trông thấy một con bướm hay thứ gì tương tự, nhưng ánh mắt của Joschka lại đang dán chặt vào một thứ ở xa hơn rất nhiều. Ngoài ra trời cũng đã về đêm, khiến khả năng anh nhìn thấy động vật hoạt động càng thấp, trừ cú mèo hay bướm đêm. Mà một sinh vật nhỏ bé cỡ đó thì không thể nào nhìn thấy từ bên trong căn phòng sáng đèn này được."
     },
     {
       "type": "dialogue",
@@ -425,7 +425,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chúng được phóng từ mặt đất với vận tốc cực lớn xấp xỉ tám nghìn mét mỗi giây lên độ cao từ vài trăm đến vài nghìn kilômét. Và từ độ cao hàng trăm mét ấy, chúng rơi vượt qua đường chân trời với vận tốc tám nghìn mét mỗi giây."
+      "text": "Chúng được phóng từ mặt đất với vận tốc cực lớn xấp xỉ tám nghìn mét mỗi giây lên độ cao từ vài trăm đến vài nghìn kilômét. Và từ độ cao hàng trăm kilômét ấy, chúng rơi vượt qua đường chân trời với vận tốc tám nghìn mét mỗi giây."
     }
   ]
 });

@@ -85,11 +85,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Karlstahl có thể đã từ bỏ quê hương mình từ rất lâu rồi, nhưng… nhưng ông vẫn chưa sa đọa đến mức tình nguyện biến thành một cỗ máy chiến đấu thảm hại đã đánh mất chủ nhân chỉ huy nó, chỉ biết lang thang khắp thế gian dưới sự thôi thúc của bản năng tàn sát vô nghĩa."
+      "text": "Karlstahl có thể đã từ bỏ quê hương mình từ rất lâu rồi, nhưng… nhưng ông vẫn chưa sa đọa đến mức tình nguyện biến thành một cỗ máy chiến đấu thảm hại đã đánh mất chủ nhân, chỉ biết lang thang khắp thế gian dưới sự thôi thúc của bản năng tàn sát vô nghĩa."
     },
     {
       "type": "narration",
-      "text": "Ông nâng khẩu súng ngắn trên tay lên — dù nặng chưa đầy một ki-lô-gam nhưng vẫn tạo cảm giác nặng trĩu hơn thế nhiều — rồi kề sát vào thái dương mình. Viên đạn đầu tiên đã nằm sẵn trong nòng. Đó là mẫu súng ngắn tự động tiêu chuẩn của lục quân Cộng hòa; nó không có chốt an toàn thủ công, và vì là loại hoạt động kép nên người dùng có thể bóp cò ngay mà không cần lên búa đập."
+      "text": "Ông nâng khẩu súng ngắn trên tay lên — dù nặng chưa đầy một kilôgam nhưng vẫn tạo cảm giác nặng trĩu hơn thế nhiều — rồi kề sát vào thái dương mình. Viên đạn đầu tiên đã nằm sẵn trong nòng. Đó là mẫu súng ngắn tự động tiêu chuẩn của lục quân Cộng hòa; nó không có chốt an toàn thủ công, và vì là loại hoạt động kép nên người dùng có thể bóp cò ngay mà không cần lên búa đập."
     },
     {
       "type": "narration",

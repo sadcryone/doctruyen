@@ -725,7 +725,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Họ lê lết bước chân, rên rỉ vì kiệt sức. Các bậc cha mẹ càu nhàu mệt mỏi khi phải bế theo những đứa trẻ con và trẻ nhỏ đang khóc lóc. Trong khi đám thường dân bước đi uể oải, những cỗ Reginleif vây quanh lại chẳng thốt ra lấy một lời thúc giục. Họ không bảo đám dân mau lên, chỉ đơn thuần đi bao bọc xung quanh. Thỉnh thoảng họ dừng lại, quan sát bốn phía, ngoài ra chỉ lặng lẽ tiến bước."
+      "text": "Họ lê lết bước chân, rên rỉ vì kiệt sức. Các bậc cha mẹ càu nhàu mệt mỏi khi phải bế theo những đứa trẻ đang khóc lóc. Trong khi đám thường dân bước đi uể oải, những cỗ Reginleif vây quanh lại chẳng thốt ra lấy một lời thúc giục. Họ không bảo đám dân mau lên, chỉ đơn thuần đi bao bọc xung quanh. Thỉnh thoảng họ dừng lại, quan sát bốn phía, ngoài ra chỉ lặng lẽ tiến bước."
     },
     {
       "type": "narration",
@@ -1323,7 +1323,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "radio",
-      "text": "“Đừng để chúng bị cướp mất khỏi tay cô một lần nữa. Cơn cuồng nộ của Quả Phụ Đen không được phép tái diễn thêm lần nào nữa đâu. Thử đặt mình vào vị trí của tôi mà xem. Phải trơ mắt nhìn cô và Willem, hai con quỷ chiến trường đẫm máu các người, phát điên trên chiến trận. Một lần là quá đủ rồi… Phải rồi, nhớ nhắn với Willem rằng lần này gã không cần phải nghĩ tới chuyện trả thù gấp mười lần đâu. Hồi gã còn là thiếu tá trong quân đoàn bộ binh cơ giới thì còn châm chước được, chứ một Chuẩn tướng kiêm Tham mưu trưởng thì không nên vung rìu lao vào chặt lũ sắt vụn Legion đó đâu.”"
+      "text": "“Đừng để chúng bị cướp mất khỏi tay cô một lần nữa. Cơn cuồng nộ của Góa Phụ Đen không được phép tái diễn thêm lần nào nữa đâu. Thử đặt mình vào vị trí của tôi mà xem. Phải trơ mắt nhìn cô và Willem, hai con quỷ chiến trường đẫm máu các người, phát điên trên chiến trận. Một lần là quá đủ rồi… Phải rồi, nhớ nhắn với Willem rằng lần này gã không cần phải nghĩ tới chuyện trả thù gấp mười lần đâu. Hồi gã còn là thiếu tá trong quân đoàn bộ binh cơ giới thì còn châm chước được, chứ một Chuẩn tướng kiêm Tham mưu trưởng thì không nên vung rìu lao vào chặt lũ sắt vụn Legion đó đâu.”"
     },
     {
       "type": "narration",
@@ -1343,7 +1343,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ehrenfried — Rìu Sát Thủ, thợ săn quái vật sắt vụn. Quả Phụ Đen, sát thủ Legion."
+      "text": "Ehrenfried — Bọ Ngựa Sát Thủ, thợ săn quái vật sắt vụn. Góa Phụ Đen, sát thủ Legion."
     },
     {
       "type": "narration",
@@ -1363,7 +1363,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Grethe vẫn nhớ rõ bản thân mình hồi đó. Nhớ người đồng đội mang danh Rìu Sát Thủ. Nhớ sự điên cuồng tột độ của cả hai."
+      "text": "Grethe vẫn nhớ rõ bản thân mình hồi đó. Nhớ người đồng đội mang danh Bọ Ngựa Sát Thủ. Nhớ sự điên cuồng tột độ của cả hai."
     },
     {
       "type": "radio",

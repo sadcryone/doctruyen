@@ -145,7 +145,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nhưng con Leuca đang bò trên mặt băng lúc này lại khác xa một sinh vật đáng sợ như thế. Nó chỉ là một cá thể non nớt, nhỏ bé. Nó đã bị cuốn trôi theo tảng băng, tách khỏi vùng biển phương bắc và dạt vào bờ."
+      "text": "Nhưng con Leuca đang bò trên mặt băng lúc này lại khác xa một sinh vật đáng sợ như thế. Nó chỉ là một cá thể non nớt, nhỏ bé bị cuốn trôi theo tảng băng, tách khỏi vùng biển phương bắc và dạt vào bờ."
     },
     {
       "type": "narration",

@@ -37,7 +37,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Những con người của chiến trường dành cả đời cho chiến tranh luôn bị tầng lớp công dân bình thường, sống trong hòa bình khinh miệt."
+      "text": "Những con người của chiến trường dành cả đời cho chiến tranh luôn bị tầng lớp thường dân sống trong cảnh hòa bình khinh miệt."
     },
     {
       "type": "dialogue",
@@ -97,7 +97,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vánagandr có khả năng đạt tốc độ hành trình xấp xỉ một trăm kilômét mỗi giờ, nhưng để đổi lấy việc đưa khối lượng chiến đấu năm mươi tấn di chuyển ở vận tốc ấy, chúng tiêu tốn nhiên liệu cực kỳ khủng khiếp. Chúng bắt buộc phải có xe bồn chở nhiên liệu đi cùng, đồng nghĩa với việc không thể chạy hết tốc lực để vượt qua bốn trăm kilômét nhanh nhất có thể. Xét cho cùng, những chiếc xe bồn đó vừa chậm chạp vừa không có vũ trang, nghĩa là chúng cần phải được bảo vệ."
+      "text": "Vánagandr có khả năng đạt tốc độ hành trình xấp xỉ một trăm kilômét mỗi giờ, nhưng để đổi lấy việc đưa khối lượng chiến đấu năm mươi tấn di chuyển ở vận tốc ấy, chúng tiêu tốn nhiên liệu cực kỳ khủng khiếp. Chúng bắt buộc phải có xe bồn chở nhiên liệu đi cùng, đồng nghĩa với việc không thể chạy hết tốc lực để vượt qua bốn trăm kilômét nhanh nhất có thể. Dẫu sao thì những chiếc xe bồn đó vừa chậm chạp vừa không có vũ trang, nghĩa là chúng cần phải được bảo vệ."
     },
     {
       "type": "narration",
@@ -117,7 +117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ngược lại, không gì có thể thay thế được những sinh mạng đã mất. Ngay cả khi gạt sang một bên khía cạnh đạo đức, loài người là một trong những loài động vật có vú phát triển chậm nhất khi xét đến thời gian để một đứa trẻ sơ sinh đạt tới tuổi trưởng thành, mất từ một đến hai thập kỷ. Liên bang vốn đã rơi vào tình cảnh buộc phải dựa vào một bộ phận lính trẻ em để duy trì quân số; họ không thể để binh sĩ chết một cách vô ích."
+      "text": "Ngược lại, không gì có thể thay thế được những sinh mạng đã mất. Ngay cả khi gạt sang một bên khía cạnh đạo đức, loài người là một trong những loài động vật có vú phát triển chậm nhất khi xét đến thời gian để một đứa trẻ sơ sinh đạt tới tuổi trưởng thành, mất từ một đến hai thập kỷ. Liên bang vốn đã rơi vào tình cảnh buộc phải dựa vào một bộ phận lính trẻ em để duy trì quân số; họ không thể để binh sĩ bỏ mạng uổng phí."
     },
     {
       "type": "dialogue",
@@ -205,7 +205,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Lena thực sự xem Cộng hòa là quê hương nơi mình sinh ra và lớn lên. Cô không muốn nhìn nó diệt vong. Là một công dân Cộng hòa là một phần bản sắc của cô, và việc Cộng hòa biến mất khỏi mặt đất chẳng khác nào đánh mất một phần con người mình. Thế nhưng..."
+      "text": "Lena thực sự xem Cộng hòa là quê hương nơi mình sinh ra và lớn lên. Cô không muốn nhìn nó diệt vong. Việc là một công dân Cộng hòa vốn là một phần bản sắc của cô, và để Cộng hòa biến mất khỏi mặt đất chẳng khác nào đánh mất một phần con người mình. Thế nhưng..."
     },
     {
       "type": "dialogue",
@@ -273,7 +273,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Bất chấp việc từng bị Cộng hòa bức hại, Shin và các Eighty-Six vẫn sẽ đi cứu nó. Ngay cả khi Lena có mang trong lòng chút mặc cảm tội lỗi hay băn khoăn nào về điều đó, bây giờ cũng không phải lúc hay dịp thích hợp để bộc lộ ra. Làm vậy chỉ khiến Shin và các Eighty-Six cảm thấy bị xúc phạm mà thôi."
+      "text": "Bất chấp việc từng bị Cộng hòa bức hại, Shin và các Eighty-Six vẫn sẽ đi cứu nó. Ngay cả khi Lena có mang trong lòng chút mặc cảm tội lỗi hay băn khoăn nào về điều đó, bây giờ cũng không phải lúc thích hợp để bộc lộ ra. Làm vậy chỉ khiến Shin và các Eighty-Six cảm thấy bị xúc phạm mà thôi."
     },
     {
       "type": "dialogue",
@@ -401,7 +401,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "\"Tôi ghen tị đấy,\" Grethe hùa theo bầu không khí thoải mái ấy. \"Nếu tình hình không phải thế này, tôi cũng muốn nhờ anh chỉ giáo cho mình nữa.\""
+      "text": "\"Tôi ghen tị đấy,\" Grethe hùa theo bầu không khí thoải mái ấy. \"Nếu tình hình không phải thế này, tôi cũng muốn nhờ ngài chỉ giáo cho mình nữa.\""
     },
     {
       "type": "narration",
@@ -607,7 +607,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Trong khi đó, Annette — người sống sót của gia tộc Penrose vốn là quý tộc Đế quốc cũ trước khi di cư sang Cộng hòa — cũng bị dội bom bởi hàng loạt lá thư yêu cầu cô đứng ra làm trung gian kết nối với các gia tộc quý tộc Đế quốc cũ khác mà gia đình cô từng quen biết."
+      "text": "Trong khi đó, Annette — người sống sót của gia tộc Penrose vốn là quý tộc Đế quốc cũ trước khi di cư sang Cộng hòa — cũng bị hàng loạt lá thư yêu cầu cô đứng ra làm trung gian kết nối với các gia tộc quý tộc Đế quốc cũ khác mà gia đình cô từng quen biết dội tới tấp."
     },
     {
       "type": "dialogue",
@@ -691,7 +691,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "\"Aaah, giá mà lúc này có ngài tham mưu trưởng đó giúp một tay thì tốt biết mấy.\""
+      "text": "\"Ôi, giá mà lúc này có ngài tham mưu trưởng đó giúp một tay thì tốt biết mấy.\""
     },
     {
       "type": "scene-break",
@@ -851,7 +851,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Xét cho cùng, Liên bang đâu có tiếp nhận hàng triệu người tị nạn chỉ vì lòng bác ái thuần túy. Họ có thể đã rút về tuyến phòng thủ thứ hai sau khi Cuộc Tổng Tấn Công Quy Mô Lớn Lần Thứ Hai nổ ra, nhưng điều đó phải trả giá bằng vô số thương vong. Họ cần binh lính để tái thiết lực lượng. Lúc này, độ tuổi lao động trên khắp Liên bang đã bắt đầu huy động đến cả phụ nữ và thiếu niên. Điều đó có nghĩa là họ cần tìm nguồn nhân lực từ bên ngoài Liên bang, dù chỉ là giữ thể diện bề ngoài và không bao giờ vượt quá lằn ranh của sự tàn nhẫn."
+      "text": "Xét cho cùng, Liên bang đâu có tiếp nhận hàng triệu người tị nạn chỉ vì lòng bác ái thuần túy. Họ có thể đã rút về tuyến phòng thủ thứ hai sau khi Cuộc Tổng Tấn Công Quy Mô Lớn Lần Thứ Hai nổ ra, nhưng điều đó phải trả giá bằng vô số thương vong. Họ cần binh lính để tái thiết lực lượng. Lúc này, lực lượng lao động trên khắp Liên bang đã bắt đầu phải huy động đến cả phụ nữ và thiếu niên. Điều đó có nghĩa là họ cần tìm nguồn nhân lực từ bên ngoài Liên bang, dù chỉ là giữ thể diện bề ngoài và không bao giờ vượt quá lằn ranh của sự tàn nhẫn."
     },
     {
       "type": "narration",

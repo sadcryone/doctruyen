@@ -169,7 +169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Người này có vóc dáng cao gầy, nuôi tóc dài và chẳng hiểu sao lại búi thành một búi lốm đốm. Màu tóc gốc của họ là nâu đỏ, còn đôi mắt màu xanh lục."
+      "text": "Người này có vóc dáng cao gầy, nuôi tóc dài và chẳng hiểu sao lại búi thành một búi lốm đốm. Tóc vốn có màu nâu đỏ, còn đôi mắt màu xanh lục."
     },
     {
       "type": "dialogue",
@@ -193,7 +193,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt xanh lục của họ cho thấy rõ đây không phải là lời phản bác, mà là một câu hỏi thực sự."
+      "text": "Đôi mắt xanh lục ấy cho thấy rõ đây không phải lời phản bác, mà là một câu hỏi thực sự."
     },
     {
       "type": "dialogue",
@@ -225,7 +225,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nghĩ thầm rằng người đứng đầu Bộ Tổng tham mưu quân đoàn mặt trận phía tây—Bọ Ngựa Sát Thủ—hẳn chẳng hề thấy thành tựu của chính mình ấn tượng chút nào, Grethe chuyển tiếp câu chuyện. Một khi đã phóng, vệ tinh không thể thay đổi quỹ đạo. Tương tự, một khi tên lửa đạn đạo bắt đầu rơi xuống, không thể đổi hướng của nó được nữa. Chính vì nắm rõ điều đó, do Legion nhắm thẳng vào các tiền tuyến nơi phần lớn quân lực Liên bang tập trung, ông đã lập kế hoạch rút lui nhằm đưa đại quân lùi về nơi an toàn."
+      "text": "Nghĩ thầm rằng người đứng đầu Bộ Tổng tham mưu quân đoàn mặt trận phía tây—Bọ Ngựa Sát Thủ—hẳn chẳng hề thấy thành tựu của chính mình ấn tượng chút nào, Grethe chuyển sang vấn đề tiếp theo. Một khi đã phóng, vệ tinh không thể thay đổi quỹ đạo. Tương tự, một khi tên lửa đạn đạo bắt đầu rơi xuống, không thể đổi hướng của nó được nữa. Chính vì nắm rõ điều đó, do Legion nhắm thẳng vào các tiền tuyến nơi phần lớn quân lực Liên bang tập trung, ông đã lập kế hoạch rút lui nhằm đưa đại quân lùi về nơi an toàn."
     },
     {
       "type": "narration",
@@ -469,7 +469,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Thế nên binh sĩ phải quát tháo họ, lôi họ ra khỏi nhà, bế con cái họ lên và chĩa súng ép họ bước về nơi an toàn. Nhưng tất nhiên, những người dân bị đuổi khỏi nhà mình không khỏi căm phẫn. Căm phẫn cả những gì bị đối xử, lẫn sự yên bình đến tương phản của thành phố này."
+      "text": "Thế nên binh sĩ phải quát tháo họ, lôi họ ra khỏi nhà, bế con cái họ lên và chĩa súng ép họ bước về nơi an toàn. Nhưng tất nhiên, những người dân bị đuổi khỏi nhà mình không khỏi căm phẫn. Căm phẫn cả cách mình bị đối xử, lẫn sự yên bình đến chói mắt của thành phố này."
     },
     {
       "type": "dialogue",
@@ -781,7 +781,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Khi cậu ngước đôi mắt bạc lên nhìn lại, cô khẽ nhún vai. Anju nghiêng đầu mỉm cười. Sự chân thành và chỉn chu của Dustin là một phần nét duyên của cậu, nhưng…"
+      "text": "Khi cậu ngước đôi mắt bạc lên nhìn lại, cô khẽ nhún vai. Anju nghiêng đầu mỉm cười. Sự chân thành và chỉn chu của Dustin là một phần điểm đáng mến của cậu, nhưng…"
     },
     {
       "type": "dialogue",
@@ -897,7 +897,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Thế nhưng dù bản thân cũng là một đứa trẻ như thế, Frederica chẳng có tâm trí nào để thưởng thức phim hoạt hình. Kurena, Shiden và những người khác đều đang ăn trong nhà ăn, thỉnh thoảng lại lén liếc nhìn cô bé đầy lo lắng khi đôi mắt cô dán chặt vào bản tin đang phát trên TV."
+      "text": "Thế nhưng dù bản thân cũng là một đứa trẻ như thế, Frederica chẳng có tâm trí nào để thưởng thức phim hoạt hình. Kurena, Shiden và những người khác đều đang ăn trong nhà ăn, thỉnh thoảng lại lén liếc nhìn cô bé đầy lo lắng khi đôi mắt cô bé dán chặt vào bản tin đang phát trên TV."
     },
     {
       "type": "narration",
@@ -985,7 +985,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Ít nhất là không phải lúc này,” cậu nói tiếp. “Nếu xem tin tức làm em căng thẳng quá, thì cứ chuyển kênh thôi.”"
+      "text": "“Ít nhất là không phải lúc này,” cậu nói tiếp. “Nếu xem tin tức làm nhóc căng thẳng quá, thì cứ chuyển kênh thôi.”"
     },
     {
       "type": "narration",
@@ -993,7 +993,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ngay cả khi toàn bộ phạm vi kiểm soát của nhân loại đã thu hẹp đi ghê gớm đến thế, những sinh vật hoang dã này vẫn đi săn mồi và nuôi nấng đàn con một cách bình thản."
+      "text": "Ngay cả khi toàn bộ phạm vi kiểm soát của nhân loại đã thu hẹp đi ghê gớm đến thế, những sinh vật hoang dã này vẫn bình thản đi săn mồi và nuôi nấng đàn con."
     },
     {
       "type": "dialogue",

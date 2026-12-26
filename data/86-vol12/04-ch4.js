@@ -41,7 +41,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "—một con heo con lao tới húc thẳng vào khoeo chân Lena, làm cô ngã nhào. Con heo con lăn kềnh ra đất, bốn chân chổng ngược lên trời giãy đành đạch một cách bất lực. Lena vội chống tay đỡ lấy người nhưng lại làm trầy cả khuỷu tay. Khi cô còn đang ngồi bệt dưới đất, nhất thời chưa đứng dậy nổi, chú chó đen liền chạy vòng quanh cô đầy lo lắng."
+      "text": "—một con heo con lao tới húc thẳng vào khoeo chân Lena, làm cô ngã nhào. Con heo con lăn kềnh ra đất, bốn chân chổng ngược lên trời giãy đành đạch bất lực. Lena vội chống tay đỡ lấy người nhưng lại làm trầy cả khuỷu tay. Khi cô còn đang ngồi bệt dưới đất, nhất thời chưa đứng dậy nổi, chú chó đen liền chạy vòng quanh cô đầy lo lắng."
     },
     {
       "type": "dialogue",
@@ -61,7 +61,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Kích thước của nó hẳn phải khổng lồ đến mức phi lý nếu nó đang đứng dưới đáy hồ chứa bên kia đập, ngay cả khi lòng hồ đã bồi đắp cả trăm năm phù sa. Chiếc cổ dài vươn cao hơn thân đập vốn đã sừng sững tới ba mươi mét — hay nói đúng hơn, nó trông giống một cái cổ, nhưng thực chất lại là cần trục kết cấu giàn giáo. Chiếc móc đồ sộ làm từ thứ trông như dây cáp kim loại dày đặc, trang bị hệ thống thủy lực thừa sức nhấc bổng khối lượng hàng tấn một cách dễ dàng."
+      "text": "Kích thước của nó hẳn phải khổng lồ đến mức phi lý nếu nó đang đứng dưới đáy hồ chứa bên kia đập, ngay cả khi lòng hồ đã bồi đắp cả trăm năm phù sa. Chiếc cổ dài vươn cao hơn thân đập vốn đã sừng sững tới ba mươi mét — hay nói đúng hơn, nó trông giống một cái cổ, nhưng thực chất lại là cần trục kết cấu giàn giáo. Chiếc móc đồ sộ làm từ thứ trông như dây cáp kim loại dày đặc, trang bị hệ thống thủy lực thừa sức nhấc bổng khối lượng hàng tấn dễ như trở bàn tay."
     },
     {
       "type": "dialogue",
@@ -617,7 +617,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vì bộ binh bọc thép chỉ to hơn người thường một chút nên rất khó bị phát hiện. Người lính bộ binh bọc thép bò lên bờ hồ chứa, dùng camera gắn dưới kính che mặt quay lại hình ảnh rồi truyền thẳng sang cho Undertaker. Shin rơi vào im lặng."
+      "text": "Vì bộ binh bọc thép chỉ cao lớn hơn người thường một chút nên rất khó bị phát hiện. Người lính ấy bò lên bờ hồ chứa, dùng camera gắn dưới kính che mặt quay lại hình ảnh rồi truyền thẳng sang cho Undertaker. Shin rơi vào im lặng."
     },
     {
       "type": "radio",
@@ -737,7 +737,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Ngay từ đầu chính Legion đã ép Liên bang phải dấn thân vào nhiệm vụ tiến công này, giờ lại tự mình bày biện đối sách à? Chúng chính là đối sách mà Legion dựng lên để đẩy lùi chiến dịch mà chính chúng ép Liên bang phải thực hiện. Thật nực cười. Cố tình bắt bọn ta chia quân, để rồi rốt cuộc chính chúng cũng phải xé lẻ lực lượng theo.”"
+      "text": "“Ngay từ đầu chính Legion đã ép Liên bang phải dấn thân vào chiến dịch tiến công này, giờ lại tự mình bày biện đối sách để đẩy lùi nó à? Thật nực cười. Cố tình bắt bọn ta chia quân, để rồi rốt cuộc chính chúng cũng phải xé lẻ lực lượng theo.”"
     },
     {
       "type": "narration",
@@ -765,7 +765,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Suiu lên tiếng. Giọng nói của cô mang âm sắc phi giới tính độc đáo, vừa có nét dịu dàng của thiếu nữ lại vừa phảng phất sự cầu kỳ của thiếu niên. Và ngay lúc này, nó còn ẩn chứa nét cười hung tợn — sự ngây thơ tàn nhẫn của một loài mèo lớn sắp sửa vồ mồi."
+      "text": "Suiu lên tiếng. Giọng nói của cô mang âm sắc phi giới tính độc đáo, vừa có nét dịu dàng của thiếu nữ lại vừa phảng phất nét thanh tao của thiếu niên. Và ngay lúc này, nó còn ẩn chứa nét cười hung tợn — sự ngây thơ tàn nhẫn của một loài mèo lớn sắp sửa vồ mồi."
     },
     {
       "type": "radio",
@@ -853,7 +853,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Bất kể giới quý tộc nắm quyền chỉ huy tổng thể có tỏ ra tàn nhẫn đến đâu, những người lính trực tiếp chiến đấu ngoài này vẫn coi đội trinh sát vừa là “đôi mắt” quan trọng vừa là đồng đội của mình. Họ sẽ chẳng thể ngủ yên nếu Ishmael và người của anh bỏ mạng khi làm nhiệm vụ, chứ đừng nói đến chuyện bỏ mặc họ. Ngay cả khi họ là người tị nạn từ nước khác hay dân xứ Hạm Quốc."
+      "text": "Bất kể giới quý tộc nắm quyền chỉ huy tổng thể có tỏ ra tàn nhẫn đến đâu, những người lính trực tiếp chiến đấu ngoài này vẫn coi đội trinh sát vừa là “đôi mắt” quan trọng vừa là đồng đội của mình. Những người lính ấy sẽ chẳng thể ngủ yên nếu Ishmael và thuộc hạ bỏ mạng khi làm nhiệm vụ, chứ đừng nói đến chuyện bỏ mặc nhóm trinh sát. Ngay cả khi họ là người tị nạn từ nước khác hay dân xứ Hạm Quốc."
     },
     {
       "type": "dialogue",
@@ -909,7 +909,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mặt trận Bắc số 2 hoàn toàn đủ sức đối phó Legion ngay cả khi không có Tử Thần của Lữ đoàn Biệt kích — người có thể nghe thấy tiếng vọng của những bóng ma. Suy cho cùng, từ trước tới nay họ vẫn luôn chiến đấu mà không cần tới sự trợ giúp của cậu."
+      "text": "Mặt trận Bắc số 2 hoàn toàn đủ sức đối phó Legion ngay cả khi không có Tử Thần của Lữ đoàn Biệt kích — người có thể nghe thấy tiếng vọng của những bóng ma. Trước nay họ vẫn luôn chiến đấu mà chẳng cần tới sự trợ giúp của cậu đấy thôi."
     },
     {
       "type": "dialogue",
@@ -1117,7 +1117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mele không hiểu tại sao, nhưng chẳng rõ vì lẽ gì, trong lòng cậu ta lại dấy lên cảm giác ấy."
+      "text": "Mele không hiểu tại sao trong lòng mình lại dấy lên cảm giác ấy."
     },
     {
       "type": "scene-break",
@@ -1153,7 +1153,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một con Dinosauria xoay cảm biến quang học màu xanh lam về phía cô và đồng đội. Tháp pháo cùng tám chân nâng đỡ thân hình đồ sộ lập tức chuyển hướng đối diện với họ, vận dụng thông số cơ động phi lý để di chuyển ở tốc độ tối đa mà không hề có lấy một động tác thừa. Chỉ trong chớp mắt, nó đã ngắm trúng Chaika. Suy cho cùng, Alkonost cũng chỉ là vũ khí tiêu hao, trang bị của chúng chẳng thể nào bì kịp hỏa lực vượt trội và lớp giáp dày cộp của quân át chủ bài nhà Legion."
+      "text": "Một con Dinosauria xoay cảm biến quang học màu xanh lam về phía cô và đồng đội. Tháp pháo cùng tám chân nâng đỡ thân hình đồ sộ lập tức chuyển hướng đối diện với họ, vận dụng thông số cơ động phi lý để di chuyển ở tốc độ tối đa mà không hề có lấy một động tác thừa. Chỉ trong chớp mắt, nó đã ngắm trúng Chaika. Dẫu sao thì Alkonost cũng chỉ là thứ vũ khí tiêu hao, trang bị của chúng chẳng thể nào bì kịp hỏa lực vượt trội và lớp giáp dày cộp của quân át chủ bài nhà Legion."
     },
     {
       "type": "narration",
@@ -1185,7 +1185,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Các Sirin suy cho cùng cũng chỉ là linh kiện của Alkonost. Là sản phẩm công nghiệp sản xuất hàng loạt nên tất cả đều được tiêu chuẩn hóa, giống hệt nhau từ trong ra ngoài. Ngay cả ký ức chiến đấu luân chuyển và được truy xuất trong bộ não nhân tạo của họ cũng đồng nhất giữa mọi Sirin. Dữ liệu chiến đấu của toàn bộ Sirin tiền nhiệm được thu thập về nhà máy sản xuất, phân tích để tối ưu hóa chiến thuật rồi sao lưu định kỳ, cập nhật đồng bộ cho tất cả đơn vị Sirin hiện tại."
+      "text": "Về bản chất, các Sirin cũng chỉ là linh kiện của Alkonost. Là sản phẩm công nghiệp sản xuất hàng loạt nên tất cả đều được tiêu chuẩn hóa, giống hệt nhau từ trong ra ngoài. Ngay cả ký ức chiến đấu luân chuyển và được truy xuất trong bộ não nhân tạo của họ cũng đồng nhất giữa mọi Sirin. Dữ liệu chiến đấu của toàn bộ Sirin tiền nhiệm được thu thập về nhà máy sản xuất, phân tích để tối ưu hóa chiến thuật rồi sao lưu định kỳ, cập nhật đồng bộ cho tất cả đơn vị Sirin hiện tại."
     },
     {
       "type": "narration",
@@ -1325,7 +1325,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Khi xuyên qua mặt nước, đạn bị giảm tốc và lệch quỹ đạo, nên chưa thể phá hủy được phần chân nằm sâu dưới lòng hồ. Thế nhưng, ngay tại phần gốc của mỗi cặp chân trên con Aranea đều có lắp cảm biến quang học. Đám cảm biến ấy vốn dùng để che lấp điểm mù cho cỗ máy công trình hạng nặng này, nên khi bị nhắm bắn liên tiếp, con Aranea lập tức bị buộc phải đứng khựng lại."
+      "text": "Khi xuyên qua mặt nước, đạn bị giảm tốc và lệch quỹ đạo, nên chưa thể phá hủy được phần chân nằm sâu dưới lòng hồ. Thế nhưng, ngay tại phần gốc của mỗi cặp chân trên con Aranea đều có lắp cảm biến quang học. Đám cảm biến ấy vốn dùng để che lấp điểm mù cho cỗ máy công trình hạng nặng này, nên khi bị nhắm bắn liên tiếp, con Aranea lập tức phải đứng khựng lại."
     },
     {
       "type": "radio",
@@ -1491,7 +1491,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Gunslinger truyền đoạn băng ghi hình từ cảm biến quang học qua đường truyền dữ liệu, bật lên trên cửa sổ ba chiều. Giữa một khoảng trống giữa tán rừng mùa thu, một nàng tiên cá trắng muốt như tuyết đang bơi lội trong cái ao nhuộm sắc đỏ."
+      "text": "Gunslinger truyền đoạn băng ghi hình từ cảm biến quang học qua đường truyền dữ liệu, bật lên trên cửa sổ ba chiều. Giữa một khoảng trống dưới tán rừng mùa thu, một nàng tiên cá trắng muốt như tuyết đang bơi lội trong cái ao nhuộm sắc đỏ."
     },
     {
       "type": "dialogue",
@@ -1879,7 +1879,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Grethe đáp lời, nhưng đúng lúc bà lên tiếng, Frederica bỗng kêu ré lên qua Cộng hưởng. Xem ra Grethe vừa túm cổ áo lôi cô bé ra khỏi Gadyuka để giải cứu cho chàng hoàng tử."
+      "text": "Grethe đáp lời, nhưng đúng lúc cô lên tiếng, Frederica bỗng kêu ré lên qua Cộng hưởng. Xem ra Grethe vừa túm cổ áo lôi cô bé ra khỏi Gadyuka để giải cứu cho chàng hoàng tử."
     },
     {
       "type": "radio",

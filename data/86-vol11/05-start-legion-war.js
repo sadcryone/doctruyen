@@ -45,7 +45,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Tiền tuyến đang bị đẩy lùi với tốc độ kinh hoàng. Họ liên tục điều thêm hết đợt binh sĩ này đến đợt binh sĩ khác, nhưng vẫn không tài nào chặn nổi bước tiến của binh đoàn máy bay không người lái tự hành của Đế quốc — Legion."
+      "text": "Tiền tuyến đang bị đẩy lùi với tốc độ kinh hoàng. Họ liên tục điều thêm hết đợt binh sĩ này đến đợt binh sĩ khác, nhưng vẫn không tài nào chặn nổi bước tiến của binh đoàn vũ khí tự hành không người lái của Đế quốc — Legion."
     },
     {
       "type": "dialogue",
@@ -61,7 +61,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "thought",
-      "text": "Aah. Cậu không nhận ra sao, Václav?"
+      "text": "À. Cậu không nhận ra sao, Václav?"
     },
     {
       "type": "thought",
@@ -69,7 +69,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "thought",
-      "text": "Ngay trong lòng cậu cũng đã phân chia họ khác biệt với người Alba mất rồi."
+      "text": "Ngay trong thâm tâm, cậu cũng đã tách bạch họ khỏi người Alba mất rồi."
     },
     {
       "type": "scene-break",
@@ -77,7 +77,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Bố mẹ và anh trai chẳng xem gì khác ngoài tin tức thời sự. Không được xem chương trình hoạt hình yêu thích, Shin cảm thấy thật bực bội. Người anh trai mà cậu hết mực yêu quý cũng chẳng còn chơi với cậu nhiều như trước nữa. Nhưng điều khiến cậu càng thêm bất an chính là vẻ mặt nghiêm trọng của cả nhà mỗi khi nhìn vào màn hình tivi."
+      "text": "Bố mẹ và anh trai chẳng xem gì khác ngoài tin tức thời sự. Không được xem chương trình hoạt hình yêu thích, Shin cảm thấy thật bực bội. Người anh trai mà cậu hết mực yêu quý cũng chẳng còn chơi với cậu nhiều như trước nữa. Nhưng điều khiến cậu bất an hơn cả chính là vẻ mặt nghiêm trọng của cả nhà mỗi khi nhìn vào màn hình tivi."
     },
     {
       "type": "narration",
@@ -121,7 +121,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vừa đi dạo trên phố trong lúc nắm tay cha, Anju vừa thầm nghĩ rằng hôm nay chúng lại dán nhiều hơn hẳn hôm trước."
+      "text": "Vừa nắm tay cha đi dạo trên phố, Anju vừa thầm nghĩ hôm nay chúng lại được dán nhiều hơn hẳn hôm qua."
     },
     {
       "type": "scene-break",
@@ -129,7 +129,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Các bản tin chỉ toàn đưa tin về tình hình chiến sự ngày một xấu đi. Sau khi uống xong tách cà phê sáng, Aldrecht chắc chắn rằng con gái mình không nghe thấy mới khe khẽ thì thầm."
+      "text": "Các bản tin chỉ toàn nói về tình hình chiến sự ngày một xấu đi. Sau khi uống xong tách cà phê sáng, Aldrecht chắc chắn rằng con gái mình không nghe thấy, ông mới khe khẽ thì thầm."
     },
     {
       "type": "dialogue",
@@ -185,7 +185,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ngày nào cũng xem, Shiden dần bị cuốn theo những lập luận ấy. Ai là người có lỗi? Cái gì là nguyên nhân? Cô bé chẳng thực sự hiểu rõ tại sao, nhưng câu trả lời thì quá rõ ràng rồi."
+      "text": "Ngày nào cũng xem, Shiden dần bị cuốn theo những lập luận ấy. Ai là người có lỗi? Cái gì là nguyên nhân? Cô bé chẳng thực sự hiểu tại sao, nhưng câu trả lời thì quá rõ ràng rồi."
     },
     {
       "type": "dialogue",
@@ -193,7 +193,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "\"Đúng rồi! Lỗi tại Đế quốc hết!\" Em gái cô cũng hồn nhiên bắt chước theo."
+      "text": "\"Đúng rồi! Lỗi tại Đế quốc hết!\" Em gái cô bé cũng hồn nhiên bắt chước theo."
     },
     {
       "type": "scene-break",
@@ -229,7 +229,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Một gò đất cao chất ngất hiện ra trước mắt Karlstahl. Nó được tạo thành từ thi thể binh sĩ quân đội họ, chất chồng lên nhau chẳng khác nào những bao cát. Người ta thậm chí còn chẳng gửi đủ túi đựng thi thể, và sẽ chẳng còn bao lâu nữa họ sẽ buộc phải vứt bỏ hài cốt của những người lính đã ngã xuống."
+      "text": "Một gò đất cao chất ngất hiện ra trước mắt Karlstahl. Nó được tạo thành từ thi thể binh sĩ phe mình, chất chồng lên nhau chẳng khác nào những bao cát. Người ta thậm chí còn chẳng gửi đủ túi đựng thi thể, và sẽ chẳng còn bao lâu nữa họ sẽ buộc phải vứt bỏ hài cốt của những người lính đã ngã xuống."
     },
     {
       "type": "narration",

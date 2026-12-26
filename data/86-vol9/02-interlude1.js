@@ -129,7 +129,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ngay cả khi nó tiếp cận được Lữ đoàn Biệt kích và Nữ hoàng của họ, đội quân ấy vẫn thừa sức lập ra các biện pháp đối phó hiệu quả để hạ gục nó. Thực tế đã chứng minh nó liên tiếp bại trận dưới tay Undertaker—cỗ máy cũng được tối ưu cho cận chiến nhưng khác ở chỗ có phi công điều khiển."
+      "text": "Ngay cả khi nó tiếp cận được Lữ đoàn Biệt kích và Nữ hoàng của họ, đội quân ấy vẫn thừa sức tung ra các phương án đối phó hiệu quả để hạ gục nó. Thực tế đã chứng minh nó liên tiếp bại trận dưới tay Undertaker—cỗ máy cũng được tối ưu cho cận chiến nhưng khác ở chỗ có phi công điều khiển."
     },
     {
       "type": "narration",
@@ -141,7 +141,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vừa nói, Grethe vừa chống tay lên má, tay kia phẩy nhẹ một cái đầy vẻ gạt đi. Cô chẳng thích thú gì sự tàn nhẫn của chủ đề này, nhưng cô đã chẳng thể leo lên tới cấp đại tá nếu không hiểu rằng đôi khi người ta buộc phải thực dụng đến mức vô tình như thế."
+      "text": "Vừa nói, Grethe vừa chống tay lên má, tay kia phẩy nhẹ một cái đầy vẻ gạt đi. Cô chẳng thích thú gì sự tàn nhẫn của chủ đề này, nhưng cô sẽ chẳng thể leo lên tới cấp đại tá nếu không hiểu rằng đôi khi người ta buộc phải thực dụng đến mức vô tình như thế."
     },
     {
       "type": "dialogue",
@@ -201,7 +201,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi nói thẳng trước để ghi nhận luôn nhé, các Trung đoàn Tự do chẳng được lòng dư luận chút nào đâu…,” Grethe nhận xét. “Bất chấp bao nhiêu binh lính bình dân phải bỏ mạng, giới quý tộc chỉ chăm chăm vào cuộc đấu đá quyền lực của riêng mình. Và thế là đám lính dưới trướng họ cũng học theo thói bất chấp thủ đoạn để tranh công.”"
+      "text": "“Tôi nói thẳng trước luôn nhé, các Trung đoàn Tự do chẳng được lòng dư luận chút nào đâu…” Grethe nhận xét. “Bất chấp bao nhiêu binh lính bình dân phải bỏ mạng, giới quý tộc chỉ chăm chăm vào cuộc đấu đá quyền lực của riêng mình. Và thế là đám lính dưới trướng họ cũng học theo thói bất chấp thủ đoạn để tranh công.”"
     },
     {
       "type": "narration",
@@ -241,7 +241,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Richard nhún vai. Grethe nói đúng, ở một mức độ nào đó. Noctiluca chẳng có giá trị gì về mặt thu thập tình báo. Shin đã xác nhận điều đó. Tên Shepherd chiếm giữ nó không phải sĩ quan Đế quốc, nên nó chẳng nắm giữ thông tin mà họ cần nhất."
+      "text": "Richard nhún vai. Grethe nói đúng, ở một mức độ nào đó. Noctiluca chẳng có giá trị gì về mặt thu thập tình báo. Shin đã xác nhận điều đó. Tên Shepherd điều khiển nó không phải sĩ quan Đế quốc, nên nó chẳng nắm giữ thông tin mà họ cần nhất."
     },
     {
       "type": "dialogue",
@@ -253,7 +253,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Và còn có thế lực Onyx lớn mạnh nhất, kẻ sau chiến tranh rất có thể sẽ đụng độ trực diện với gia tộc Brantolote cùng các gia tộc Pyrope dưới trướng ả trong cuộc đua đưa Nữ Đại Công tước lên ngôi."
+      "text": "Và còn có thế lực Onyx lớn mạnh nhất—cái tên sau chiến tranh rất có thể sẽ đụng độ trực diện với gia tộc Brantolote cùng các gia tộc Pyrope dưới trướng ả trong cuộc đua đưa Nữ Đại Công tước lên ngôi."
     },
     {
       "type": "narration",
@@ -265,7 +265,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Chính bọn chúng là kẻ không muốn cậu ta cướp mất chiến công đánh chìm đơn vị hùng mạnh nhất từ trước đến nay của Legion một cách vang dội. Chúng muốn ngáng đường, không cho cậu ta và các Eighty-Six phô diễn thêm bất kỳ kỳ tích anh hùng nào trước mắt dân chúng nữa. Đó chính là toan tính của con hồ ly nhà Brantolote cùng phe cánh tân triều của ả.”"
+      "text": "“Chính bọn chúng không muốn cậu ta lập nên chiến công vang dội khi đánh chìm đơn vị hùng mạnh nhất từ trước đến nay của Legion. Chúng muốn ngáng đường, không cho cậu ta và các Eighty-Six phô diễn thêm bất kỳ kỳ tích anh hùng nào trước mắt dân chúng nữa. Đó chính là toan tính của con hồ ly nhà Brantolote cùng phe cánh tân triều của ả.”"
     }
   ]
 });

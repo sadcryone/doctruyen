@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Hỏa lực từ hai khẩu súng máy xoay quét rạp đám binh sĩ đang tháo chạy trong màn mưa máu. Những kẻ toan núp sau bức tường đá đổ nát lập tức bị đạn pháo xe tăng thổi bay, biến thành thứ hỗn hợp bầy nhầy giữa gạch vụn và thịt nát. Kẻ nào cố lẩn vào bóng tối cũng bị đạn đa năng kích nổ trên không xé xác bằng hàng loạt mảnh văng. Thậm chí có kẻ hoảng loạn đến mất trí, tay không lao thẳng vào những cỗ Vánagandr, để rồi bị đôi chân kim loại của chúng hất văng đi một cách thản nhiên."
+      "text": "Hỏa lực từ hai khẩu súng máy xoay quét rạp đám binh sĩ đang tháo chạy trong màn mưa máu. Những kẻ toan núp sau bức tường đá đổ nát lập tức bị đạn pháo xe tăng thổi bay, biến thành thứ hỗn hợp bầy nhầy giữa gạch vụn và thịt nát. Kẻ nào cố lẩn vào bóng tối cũng bị đạn đa năng kích nổ trên không xé xác bằng hàng loạt mảnh văng. Thậm chí có kẻ hoảng loạn đến mất trí, tay không lao thẳng vào những cỗ Vánagandr, để rồi bị đôi chân kim loại của chúng hất văng đi không chút thương tiếc."
     },
     {
       "type": "narration",
@@ -293,15 +293,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tay trái vẫn còn lành lặn, nhưng cơ thể Yono nặng trịch và cứ tuột khỏi tay cậu ta vì trơn máu. Phải liên tục xốc lại người cô bé khiến Milha vừa bực dọc vừa khó chịu."
+      "text": "Tay trái vẫn còn lành lặn, nhưng cơ thể Yono nặng trịch và cứ tuột khỏi tay cậu ta vì trơn máu. Phải liên tục xốc lại người cô gái khiến Milha vừa bực dọc vừa khó chịu."
     },
     {
       "type": "narration",
-      "text": "Cô bé vừa phiền phức, yếu ớt lại nhát gan, nhưng đối với cậu ta vẫn chẳng khác nào em gái ruột. Dù thấy cô bé rắc rối thật đấy, cậu ta vẫn phải bảo vệ nó; chính cái bản tính yếu đuối nhút nhát ấy càng khiến cậu ta muốn che chở cho nó khỏi thế giới này."
+      "text": "Cô vừa phiền phức, yếu ớt lại nhát gan, nhưng đối với cậu ta vẫn chẳng khác nào em gái ruột. Dù thấy cô rắc rối thật đấy, cậu ta vẫn phải bảo vệ cô; chính cái bản tính yếu đuối nhút nhát ấy càng khiến cậu ta muốn che chở cho cô khỏi thế giới này."
     },
     {
       "type": "narration",
-      "text": "Thế mà sao tự dưng con bé lại thôi không khóc lóc rúm ró như mọi khi nữa?"
+      "text": "Thế mà sao tự dưng Yono lại thôi không khóc lóc rúm ró như mọi khi nữa?"
     },
     {
       "type": "narration",
@@ -325,15 +325,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Con bé đã chẳng còn khóc lóc hay co rúm lại từ nãy giờ rồi. Cậu ta cứ phải xốc nó lên hết lần này đến lần khác, nhưng nó chẳng tự nhúc nhích lấy một phân. Cũng phải thôi..."
+      "text": "Yono đã chẳng còn khóc lóc hay co rúm lại từ nãy giờ rồi. Cậu ta cứ phải xốc cô lên hết lần này đến lần khác, nhưng cô chẳng tự nhúc nhích lấy một phân. Cũng phải thôi..."
     },
     {
       "type": "narration",
-      "text": "...vì đầu nó có còn trên cổ nữa đâu."
+      "text": "...vì đầu cô có còn trên cổ nữa đâu."
     },
     {
       "type": "narration",
-      "text": "Không có đầu, nghĩa là chẳng còn miệng hay mắt, nên con bé đâu thể rơi nước mắt hay gào khóc được nữa. Và kẻ đã biến con bé thành ra nông nỗi này, kẻ đã đẩy Yono vào kết cục thảm thương ấy..."
+      "text": "Không có đầu, nghĩa là chẳng còn miệng hay mắt, nên cô đâu thể rơi nước mắt hay gào khóc được nữa. Và kẻ đã biến cô thành ra nông nỗi này, kẻ đã đẩy Yono vào kết cục thảm thương ấy..."
     },
     {
       "type": "narration",
@@ -405,7 +405,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Họ chẳng hề đoái hoài đến nỗi nhọc nhằn đi kèm với tự do và bình đẳng, hoặc giả họ đã tin một cách vô trách nhiệm rằng chỉ vì bản thân mình gánh vác được nên..."
+      "text": "Họ chẳng hề đoái hoài đến nỗi nhọc nhằn đi kèm với tự do và bình đẳng, hoặc giả họ đã vô trách nhiệm tin rằng chỉ vì bản thân mình gánh vác được nên..."
     },
     {
       "type": "narration",
@@ -505,7 +505,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mele đâu biết rằng hệ thống điều khiển cảm biến quang học được cài đặt để bám theo hướng nhìn của Processor bên trong buồng lái. Cậu ta coi đó là biểu hiện cho sự thờ ơ của kẻ điều khiển. Cậu ta mặc định rằng vì mình nhìn thấy chúng, nên tên Processor kia hẳn cũng đã trông thấy họ, nhưng lại cố tình ngoảnh mặt làm ngơ một cách lạnh lùng."
+      "text": "Mele đâu biết rằng hệ thống điều khiển cảm biến quang học được cài đặt để bám theo hướng nhìn của Processor bên trong buồng lái. Cậu ta coi đó là biểu hiện cho sự thờ ơ của kẻ điều khiển. Cậu ta mặc định rằng vì mình nhìn thấy chúng, nên tên Processor kia hẳn cũng đã trông thấy họ, nhưng lại lạnh lùng ngoảnh mặt làm ngơ."
     },
     {
       "type": "narration",
@@ -839,7 +839,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
       "type": "image",
       "src": "images/86-vol12/ch5_art_1.jpg",
       "caption": "Frederica ngẩng cao đầu khẳng định ý chí không ngoảnh mặt làm ngơ trước bi kịch chiến tranh, khiến Vika thoáng sững sờ nhận ra thân phận thực sự của cô bé.",
-      "alt": "Minh họa Chương 5: Frederica và Dustin"
+      "alt": "Minh họa Chương 5: Frederica và Vika"
     },
     {
       "type": "narration",
@@ -1115,7 +1115,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Giọng Claude nghe như đang dò xét khoảng cách giữa hai người, thế nhưng hồi còn tưởng Henry chỉ là Người Điều Phối của đơn vị mình, thằng bé từng nói chuyện với cậu bằng giọng điệu vô cùng thoải mái không chút khách sáo. Việc nó bắt đầu cư xử thế này ngay khi biết người ở đầu dây bên kia là anh trai mình giống như một lời nhắc nhở phũ phàng về quãng thời gian xa cách và vết rạn nứt trong mối quan hệ của cả hai."
+      "text": "Giọng Claude nghe như đang dò xét khoảng cách giữa hai người, thế nhưng hồi còn tưởng Henry chỉ là Người Điều Phối của đơn vị mình, thằng bé từng nói chuyện với cậu bằng giọng điệu vô cùng thoải mái không chút khách sáo. Việc cậu ta bắt đầu cư xử thế này ngay khi biết người ở đầu dây bên kia là anh trai mình giống như một lời nhắc nhở phũ phàng về quãng thời gian xa cách và vết rạn nứt trong mối quan hệ của cả hai."
     },
     {
       "type": "thought",
@@ -1143,7 +1143,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Henry hỏi, cố giữ cho giọng mình thật bình tĩnh. Việc Claude gọi được cho cậu chứng tỏ thằng bé đang ở căn cứ hậu phương."
+      "text": "Henry hỏi, cố giữ cho giọng mình thật bình tĩnh. Việc Claude gọi được cho cậu chứng tỏ em cậu đang ở căn cứ hậu phương."
     },
     {
       "type": "dialogue",
@@ -1191,7 +1191,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "radio",
-      "text": "“Ừm… Nghe anh kể mà thấy vất vả quá…”"
+      "text": "“Ừm… Nghe cậu kể mà thấy vất vả quá…”"
     },
     {
       "type": "dialogue",
@@ -1275,11 +1275,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Đừng lo, các cậu vốn đã nâng đỡ tôi quá đủ rồi. Nếu có gì thì tôi lại thích cậu làm nũng với tôi hơn đấy, Shin. Giống như hồi nãy, lúc cậu bị ‘thiếu tôi’ trầm trọng ấy.”"
+      "text": "“Đừng lo, các cậu vốn đã nâng đỡ tôi quá đủ rồi. Thậm chí tôi còn thích cậu làm nũng với tôi hơn đấy, Shin. Giống như hồi nãy, lúc cậu kêu bị ‘thiếu tôi’ trầm trọng ấy.”"
     },
     {
       "type": "radio",
-      "text": "“Ồ. Vậy tôi coi đó là lời hứa miệng được chứ?”"
+      "text": "“Ồ. Vậy tôi coi đó là một lời hứa nhé?”"
     },
     {
       "type": "narration",
@@ -1300,7 +1300,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     {
       "type": "image",
       "src": "images/86-vol12/ch5_art_2.jpg",
-      "caption": "Shin và Lena mỉm cười trò chuyện qua Cộng hưởng Tri giác",
+      "caption": "Shin và Lena mỉm cười trò chuyện qua Cộng hưởng Giác quan",
       "alt": "Minh họa Chương 5: Shin và Lena"
     },
     {
@@ -1501,7 +1501,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vika nhớ lại những gì mình từng nói với Frederica, cùng những lời mà công dân Cộng hòa và những người sống sót của Trung đoàn Kính Mừng Maria đã gào lên. Hãy cứu chúng tôi. Hãy bảo vệ chúng tôi. Hãy cứu rỗi chúng tôi. Họ bám víu, đòi hỏi và đi theo một cách mù quáng—như một đàn cừu, xô đẩy cả chính mình lẫn cô gái thái thú dẫn đường lao thẳng xuống vực thẳm."
+      "text": "Vika nhớ lại những gì mình từng nói với Frederica, cùng những lời mà công dân Cộng hòa và những người sống sót của Trung đoàn Kính Mừng Maria đã gào lên. Hãy cứu chúng tôi. Hãy bảo vệ chúng tôi. Hãy cứu rỗi chúng tôi. Họ bám víu, đòi hỏi và mù quáng đi theo—như một đàn cừu, xô đẩy cả chính mình lẫn cô gái thái thú dẫn đường lao thẳng xuống vực thẳm."
     },
     {
       "type": "narration",
@@ -1629,7 +1629,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Lệnh cấm này bao gồm cả bom bẩn. Có lẽ việc sử dụng lò phản ứng hạt nhân và uranium nghèo, cũng như các tấm giáp có pha uranium nghèo, là những ngoại lệ duy nhất. Chuyện này cũng giống hệt giai thoại buồn cười về việc lệnh hạn chế sử dụng vũ khí sinh học trở nên khắt khe đến mức chúng không còn có thể tác chiến cùng binh lính thông thường được nữa."
+      "text": "Lệnh cấm này bao gồm cả bom bẩn. Có lẽ việc sử dụng lò phản ứng hạt nhân và uranium nghèo, cũng như các tấm giáp có pha uranium nghèo, là những ngoại lệ duy nhất. Chuyện này cũng giống hệt giai thoại dở khóc dở cười về việc lệnh hạn chế sử dụng vũ khí sinh học trở nên khắt khe đến mức chúng không còn có thể tác chiến cùng binh lính thông thường được nữa."
     },
     {
       "type": "narration",
@@ -1657,7 +1657,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Phòng trường hợp thất bại của nhân loại đã được định đoạt và họ chẳng bao giờ giành được chìa khóa để tắt đứng Legion. Yatrai, hậu duệ của một dòng tộc chiến binh đã bảo vệ Đế quốc suốt ngàn năm, hơi nghiêng đầu nhìn bóng ma bất tử của một gia tộc chiến binh khác."
+      "text": "Phòng trường hợp thất bại của nhân loại đã được định đoạt và họ chẳng bao giờ giành được chìa khóa để vô hiệu hóa Legion. Yatrai, hậu duệ của một dòng tộc chiến binh đã bảo vệ Đế quốc suốt ngàn năm, hơi nghiêng đầu nhìn bóng ma bất tử của một gia tộc chiến binh khác."
     },
     {
       "type": "dialogue",
@@ -1921,7 +1921,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một khách sạn lớn ở trung tâm thành phố được trưng dụng làm trụ sở chính phủ, trong khi các khách sạn còn lại và những căn biệt thự vùng ngoại ô được cấp cho quan chức cấp cao cùng cựu quý tộc Celena. Dù là dân tị nạn chạy sang đây lánh nạn, họ vẫn được sống trong những dinh thự sang trọng bậc nhất. Tuy nhiên, kể từ khi những kẻ liên quan đến vụ thiết bị nghe lén bị bắt giữ, một bầu không khí căng thẳng kỳ lạ đã bao trùm khắp khu vực. Liên bang không chỉ bắt những sĩ quan cấp thấp trực tiếp vận hành thiết bị nghe lén, mà còn tóm luôn cả những quan chức cấp cao đã hạ lệnh cho họ làm vậy. Cứ hễ phát hiện thêm ai dính líu đến vụ việc là quân cảnh Liên bang lại ập đến bắt đi, khiến giới thượng lưu chẳng tài nào tận hưởng nổi cuộc sống xa hoa của mình nữa."
+      "text": "Một khách sạn lớn ở trung tâm thành phố được trưng dụng làm trụ sở chính phủ, trong khi các khách sạn còn lại và những căn biệt thự vùng ngoại ô được cấp cho quan chức cấp cao cùng cựu quý tộc Celena. Dù mang thân phận dân tị nạn, họ vẫn được sống trong những dinh thự sang trọng bậc nhất. Tuy nhiên, kể từ khi những kẻ liên quan đến vụ thiết bị nghe lén bị bắt giữ, một bầu không khí căng thẳng kỳ lạ đã bao trùm khắp khu vực. Liên bang không chỉ bắt những sĩ quan cấp thấp trực tiếp vận hành thiết bị nghe lén, mà còn tóm luôn cả những quan chức cấp cao đã hạ lệnh cho họ làm vậy. Cứ hễ phát hiện thêm ai dính líu đến vụ việc là quân cảnh Liên bang lại ập đến bắt đi, khiến giới thượng lưu chẳng tài nào tận hưởng nổi cuộc sống xa hoa của mình nữa."
     },
     {
       "type": "narration",
@@ -1989,7 +1989,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Gương mặt của những chàng trai đã chết ngay trước mắt cậu, những người trẻ chỉ lớn hơn cậu vài tuổi, vẻ mặt giận dữ của họ, cùng tiếng gào thét bỗng bồng bềnh trôi nổi trong tâm trí cậu tựa những bong bóng xà phòng. Nó khiến hơi thở của Shin nghẹn lại nơi cổ họng."
+      "text": "Gương mặt của những chàng trai đã chết ngay trước mắt cậu, những người trẻ chỉ lớn hơn cậu vài tuổi, vẻ mặt giận dữ của họ, cùng tiếng gào thét bỗng bồng bềnh trong tâm trí cậu tựa những bong bóng xà phòng. Nó khiến hơi thở của Shin nghẹn lại nơi cổ họng."
     },
     {
       "type": "narration",

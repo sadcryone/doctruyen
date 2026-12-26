@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Mãng Xà Xiềng Xích dường như lúc nào cũng đi theo sau cô bé vài bước chân. Có lẽ hắn làm vậy vì lớn tuổi hơn cô, hoặc có lẽ vì Shin và những người khác đã nhờ hắn trông chừng cô bé. Thế nhưng đột nhiên, Vika hé môi."
+      "text": "Mãng Xà Xiềng Xích dường như lúc nào cũng đi theo sau cô bé vài bước chân. Có lẽ hắn làm vậy vì lớn tuổi hơn cô bé, hoặc có lẽ vì Shin và những người khác đã nhờ hắn trông chừng cô bé. Thế nhưng đột nhiên, Vika hé môi."
     },
     {
       "type": "dialogue",
@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Đừng bao giờ quay lại làm Bọ Ngựa Sát Nhân nữa… Anh ấy nói nhìn thấy cảnh đó khiến anh ấy rất bận lòng, và anh ấy muốn ngài đừng bao giờ làm vậy nữa.”"
+      "text": "“Đừng bao giờ quay lại làm Bọ Ngựa Sát Thủ nữa… Anh ấy nói nhìn thấy cảnh đó khiến anh ấy rất bận lòng, và anh ấy muốn ngài đừng bao giờ làm vậy nữa.”"
     },
     {
       "type": "narration",
@@ -185,7 +185,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Lại có một giọng nói khác khiến Theo liên tưởng đến tiếng thủy tinh vỡ, lần này phát ra từ một màn hình ba chiều chiếu lên mặt bên của một tòa nhà. Đó là một bản tin thời sự đưa tin về tình hình chiến sự. Sự sụp đổ của nước Cộng hòa vài ngày trước không được nhắc tới nhiều. Nhưng ngay sau đó, bản tin đưa tin rằng lực lượng dự bị của Liên hiệp Vương quốc tại chân dãy núi Long Thi đã thất thủ — một đòn giáng đầy chấn động đối với Liên bang."
+      "text": "Lại có một giọng nói khác khiến Theo liên tưởng đến tiếng thủy tinh vỡ, lần này phát ra từ một màn hình ba chiều chiếu lên mặt bên của một tòa nhà. Đó là một bản tin thời sự cập nhật tình hình chiến sự. Sự sụp đổ của nước Cộng hòa vài ngày trước không được nhắc tới nhiều. Nhưng ngay sau đó, bản tin thông báo rằng lực lượng dự bị của Liên hiệp Vương quốc tại chân dãy núi Long Thi đã thất thủ — một đòn giáng đầy chấn động đối với Liên bang."
     },
     {
       "type": "narration",
@@ -205,7 +205,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Với chúng tôi…?”"
+      "text": "“Với chúng ta…?”"
     },
     {
       "type": "scene-break",
@@ -213,7 +213,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Khi viên phụ tá của Willem thả lỏng đôi vai xuống, Grethe cũng khẽ thở phào trút bỏ hơi thở nén chặt trong lồng ngực. Ngước nhìn cô — và có lẽ cũng thoáng liếc thấy phản ứng của viên phụ tá — ngài Tham mưu trưởng quay lại chủ đề đang dang dở."
+      "text": "Khi viên phụ tá của Willem thả lỏng đôi vai, Grethe cũng khẽ thở phào trút bỏ nỗi căng thẳng nén chặt trong lồng ngực. Ngước nhìn cô — và có lẽ cũng thoáng liếc thấy phản ứng của viên phụ tá — ngài Tham mưu trưởng quay lại chủ đề đang dang dở."
     },
     {
       "type": "dialogue",

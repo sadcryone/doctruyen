@@ -9,7 +9,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Trong nhà chứa khí tài của căn cứ tiền tuyến không còn vang lên bất kỳ âm thanh nào nữa. Không còn tiếng gầm rít của súng đạn và đạn pháo từ đám Legion, cũng chẳng còn tiếng đội bảo trì gồng mình chống trả chúng."
+      "text": "Trong nhà chứa khí tài của căn cứ tiền tuyến không còn vang lên bất kỳ âm thanh nào nữa. Không còn tiếng gầm rít của súng máy và đạn pháo từ đám Legion, cũng chẳng còn tiếng đội bảo trì gồng mình chống trả chúng."
     },
     {
       "type": "narration",
@@ -61,7 +61,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Kẻ đã ném gia đình ông ra chiến trường chính là nước Cộng hòa. Và những tên thường dân từng đẩy các Eighty-Six ra nơi mũi tên hòn đạn kia hiện vẫn đang sống nhởn nhơ vô lo vô nghĩ. Và nếu Rito cùng những đứa khác sống sót, đám thường dân đó có khi cũng sẽ bám víu vào chúng như lũ ký sinh trùng để mà tiếp tục sống."
+      "text": "Kẻ đã ném gia đình ông ra chiến trường chính là nước Cộng hòa. Và những tên thường dân từng đẩy các Eighty-Six ra nơi mũi tên hòn đạn kia hiện vẫn đang sống nhởn nhơ vô lo vô nghĩ. Rồi nếu Rito cùng những đứa khác sống sót, đám thường dân đó có khi cũng sẽ bám víu vào chúng như lũ ký sinh trùng để mà tiếp tục sống."
     },
     {
       "type": "narration",
@@ -69,7 +69,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Mà tội ác thì phải bị trừng phạt. Nói cách khác, tội nghiệt của đám dân thường Cộng hòa phải hứng chịu quả báo thích đáng."
+      "text": "Mà tội ác thì phải bị trừng phạt. Nói cách khác, đám dân thường Cộng hòa phải hứng chịu quả báo thích đáng cho tội nghiệt của chúng."
     },
     {
       "type": "narration",

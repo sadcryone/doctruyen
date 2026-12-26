@@ -21,7 +21,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ông ấy là nhân vật trong dàn cast có nhiệm vụ gắn liền với công tác phân tích thông tin nhất, nên lần này tôi quyết định bôi nhọ thanh danh của ông ấy một phen. Thực ra, rất nhiều tội ác chiến tranh mà ông ấy bị buộc tội lại do những người có cấp bậc cao hơn ông ấy gây ra. Rất có khả năng một nhân vật máu mặt nào đó trong Hội đồng Tham mưu trưởng Liên quân Trung ương đã định tự sát để gánh trách nhiệm cho chuyện đó… chỉ là bị những người xung quanh ngăn lại mà thôi."
+      "text": "Ông ấy là nhân vật có vai trò gắn liền với công tác phân tích thông tin nhất trong truyện, nên lần này tôi quyết định bôi nhọ thanh danh của ông ấy một phen. Thực ra, rất nhiều tội ác chiến tranh mà ông ấy bị buộc tội lại do những người có cấp bậc cao hơn ông ấy gây ra. Rất có khả năng một nhân vật máu mặt nào đó trong Hội đồng Tham mưu trưởng Liên quân Trung ương đã định tự sát để gánh trách nhiệm cho chuyện đó… chỉ là bị những người xung quanh ngăn lại mà thôi."
     },
     {
       "type": "narration",

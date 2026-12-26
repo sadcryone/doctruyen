@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Khi nghe đối phương buột miệng buột miệng hỏi hờ hững, Frederica đã nghĩ rằng thời khắc ấy cuối cùng cũng đã điểm. Hoàng tộc Adel-Adler của Đế quốc từ lâu đã bị giáng xuống thành những kẻ cai trị bù nhìn, hiếm khi lộ diện trước hàng ngũ quý tộc cấp thấp, chứ đừng nói đến đám dân thường. Kể từ khi phụ hoàng cô băng hà và cô bé phải đăng cơ lúc còn ẵm ngửa, chuyện một người ngoại quốc không nhận ra thân phận thực sự của cô cũng là lẽ đương nhiên."
+      "text": "Khi nghe đối phương buột miệng hỏi hờ hững, Frederica đã nghĩ rằng thời khắc ấy cuối cùng cũng đã điểm. Hoàng tộc Adel-Adler của Đế quốc từ lâu đã bị giáng xuống thành những kẻ cai trị bù nhìn, hiếm khi lộ diện trước hàng ngũ quý tộc cấp thấp, chứ đừng nói đến đám dân thường. Kể từ khi phụ hoàng băng hà và cô bé phải đăng cơ lúc còn ẵm ngửa, chuyện một người ngoại quốc không nhận ra thân phận thực sự của cô cũng là lẽ đương nhiên."
     },
     {
       "type": "narration",
@@ -157,11 +157,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một đoàn tàu bốc cháy. Tiếng la hét gào thét và sắc lửa ngùn ngụt. Quê hương cô, Cộng hòa San Magnolia, bị phong tỏa và biến thành một bữa tiệc báo thù đồi bại. Người dân Cộng hòa tháo chạy vào trong Gran Mur để tìm đường sống. Tiếng súng vang rền như tràng pháo tay tán thưởng. Tàn lửa cuộn lên tựa đống lửa trại. Những bức tường thành đổ nát mà cô chẳng thể cứu vãn, mà cô đã ruồng bỏ, mà cô đã mặc kệ cho đến chết. Sắc màu của lửa và máu. Những thanh âm của thù hận và oán hờn. Từng đàn bướm Vi máy móc Lỏng bay vút lên bầu trời như thể đang thăng thiên."
+      "text": "Một đoàn tàu bốc cháy. Tiếng gào thét kinh hoàng và sắc lửa ngùn ngụt. Quê hương cô, Cộng hòa San Magnolia, bị phong tỏa và biến thành một bữa tiệc báo thù đồi bại. Người dân Cộng hòa tháo chạy vào trong Gran Mur để tìm đường sống. Tiếng súng vang rền như tràng pháo tay tán thưởng. Tàn lửa cuộn lên tựa đống lửa trại. Những bức tường thành đổ nát mà cô chẳng thể cứu vãn, mà cô đã ruồng bỏ, mà cô đã bỏ mặc đến chết. Sắc màu của lửa và máu. Những thanh âm của thù hận và oán hờn. Từng đàn bướm Vi máy móc dạng lỏng bay vút lên bầu trời như thể đang thăng thiên."
     },
     {
       "type": "narration",
-      "text": "Những bóng ma của Eighty-Six, những kẻ đã chọn lòng căm thù và khát khao báo oán để rồi hóa thành Shepherd, gia nhập hàng ngũ lũ máy móc giết người. Giọng nói của họ, gào thét và sủa rống, chỉ đòi hỏi duy nhất một điều: tàn sát."
+      "text": "Những bóng ma của Eighty-Six, những kẻ đã chọn lòng căm thù và khát khao báo oán để rồi hóa thành Shepherd, gia nhập hàng ngũ lũ máy móc giết người. Giọng nói của họ, gào thét và gầm rống, chỉ đòi hỏi duy nhất một điều: tàn sát."
     },
     {
       "type": "thought",
@@ -357,7 +357,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cậu cúi gằm đầu, nhăn nhó, lưng khom lại chẳng còn lấy một mảnh uy nghiêm hay động lực nào. Vẻ mặt khắc nghiệt vừa nãy, khí thế bức người của người đứng đầu tương lai của đại gia tộc chiến binh Nouzen, cả hai đều biến mất không dấu vết. Viên trung úy đang làm nhiệm vụ cảnh vệ trố mắt nhìn cậu đầy kinh ngạc, nhất thời quên mất cả phép lịch sự phải giữ với cậu. Yatrai chẳng thèm để bụng sự thất lễ của viên sĩ quan, hay đúng hơn, cậu dường như còn chẳng buồn nhận ra. Hệt như hoàng tộc thuở xưa, lũ dân thường chẳng đáng để cậu bận tâm hơn một con ruồi đậu trên tường."
+      "text": "Cậu cúi gằm đầu, nhăn nhó, lưng khom lại chẳng còn lấy một mảnh uy nghiêm hay động lực nào. Vẻ mặt khắc nghiệt vừa nãy, cùng khí thế bức người của người đứng đầu tương lai đại gia tộc chiến binh Nouzen, cả hai đều biến mất không dấu vết. Viên trung úy đang làm nhiệm vụ cảnh vệ trố mắt nhìn cậu đầy kinh ngạc, nhất thời quên mất cả phép lịch sự phải giữ với cậu. Yatrai chẳng thèm để bụng sự thất lễ của viên sĩ quan, hay đúng hơn, cậu dường như còn chẳng buồn nhận ra. Hệt như hoàng tộc thuở xưa, lũ dân thường chẳng đáng để cậu bận tâm hơn một con ruồi đậu trên tường."
     },
     {
       "type": "dialogue",
@@ -381,7 +381,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Hẳn cậu ghét cay ghét đắng ý nghĩ phải kế vị đến mức dù đã chấp nhận chuyện đó là không thể tránh khỏi, cậu vẫn phải nhấn mạnh đi nhấn mạnh lại rằng mình không hề muốn—không chỉ một lần, mà tới tận hai lần. Gia tộc Nouzen, một dòng họ đã lâu đời ngay từ thuở Đế quốc mới thành lập, có con cháu đông đúc, len lỏi khắp chính phủ, quân đội và vô số tập đoàn. Nhưng ngồi vào chiếc ghế người đứng đầu một gia tộc như vậy chẳng hề hấp dẫn như người ngoài vẫn tưởng."
+      "text": "Hẳn cậu ghét cay ghét đắng ý nghĩ phải kế vị đến mức dù đã chấp nhận chuyện đó là không thể tránh khỏi, cậu vẫn phải nhấn mạnh đi nhấn mạnh lại rằng mình không hề muốn—không chỉ một lần, mà tới tận hai lần. Gia tộc Nouzen, một dòng họ lâu đời ngay từ thuở Đế quốc mới thành lập, có con cháu đông đúc, len lỏi khắp chính phủ, quân đội và vô số tập đoàn. Nhưng ngồi vào chiếc ghế người đứng đầu một gia tộc như vậy chẳng hề hấp dẫn như người ngoài vẫn tưởng."
     },
     {
       "type": "narration",
@@ -473,7 +473,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Chỉ mới nửa tháng trôi qua kể từ chiến dịch tại Cộng hòa. Chiến tuyến đã bị đẩy lùi hàng chục ki-lô-mét, và giờ đây, tiếng pháo gầm rú từ xa đã trở thành thứ tạp âm nền quen thuộc mỗi ngày tại căn cứ Rüstkammer. Và tương tự, nhịp sống thường nhật của các đại đội trưởng cùng các phó chỉ huy cũng thay đổi, với việc bổ sung thêm các buổi huấn luyện chỉ huy cấp cao định kỳ."
+      "text": "Chỉ mới nửa tháng trôi qua kể từ chiến dịch tại Cộng hòa. Chiến tuyến đã bị đẩy lùi hàng chục ki-lô-mét, và giờ đây, tiếng pháo gầm rú từ xa đã trở thành thứ tạp âm nền quen thuộc mỗi ngày tại căn cứ Rüstkammer. Nhịp sống thường nhật của các đại đội trưởng cùng các phó chỉ huy cũng thay đổi theo, khi có thêm các buổi huấn luyện chỉ huy cấp cao định kỳ."
     },
     {
       "type": "narration",
@@ -669,7 +669,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Chứng kiến những Eighty-Six giống hệt như mình bị lòng căm thù nuốt chửng, và tận mắt nhìn con người chết một cách thảm khốc, kinh hoàng như thế là một trải nghiệm đầy đau đớn, ngay cả khi họ chẳng đứng về phe nào trong cuộc tàn sát đó. Nó thực sự đau đớn—ngay cả đối với những Eighty-Six vốn đã quen nhìn xác chết nát bấy… những kẻ đã quen chứng kiến con người quằn quại trong ranh giới nghiệt ngã giữa việc bị thương quá nặng để sống sót nhưng lại chưa đủ nặng để chết cho nhanh. Vài người trong số họ đã phải đi tư vấn tâm lý sau chiến dịch và nhận lệnh nghỉ ngơi để hồi phục."
+      "text": "Chứng kiến những Eighty-Six giống hệt như mình bị lòng căm thù nuốt chửng, và tận mắt nhìn con người chết thảm khốc, kinh hoàng như thế là một trải nghiệm đầy đau đớn, ngay cả khi họ chẳng đứng về phe nào trong cuộc tàn sát đó. Nó thực sự đau đớn—ngay cả đối với những Eighty-Six vốn đã quen nhìn xác chết nát bấy… những kẻ đã quen chứng kiến con người quằn quại trong ranh giới nghiệt ngã giữa việc bị thương quá nặng để sống sót nhưng lại chưa đủ nặng để chết cho nhanh. Vài người trong số họ đã phải đi tư vấn tâm lý sau chiến dịch và nhận lệnh nghỉ ngơi để hồi phục."
     },
     {
       "type": "narration",
@@ -685,7 +685,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Phác đồ điều trị được kê đơn là tạm đình chỉ công tác của Lena trong vòng một tháng để cô đi nghỉ phép—và cô sẽ lên chuyến bay vận tải chiều hôm ấy để tới nơi dưỡng bệnh."
+      "text": "Phác đồ điều trị được kê đơn là tạm dừng công tác của Lena trong vòng một tháng để cô đi nghỉ phép—và cô sẽ lên chuyến bay vận tải chiều hôm ấy để tới nơi dưỡng bệnh."
     },
     {
       "type": "narration",
@@ -769,7 +769,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Thiếu úy Perschmann bước lại gần cô. Cô ấy có đôi mắt xanh lục và mái tóc đỏ búi gọn gàng ra sau. Dáng người mảnh khảnh, đeo cặp kính gọng bạc và đứng thẳng lưng tắp."
+      "text": "Thiếu úy Perschmann bước lại gần cô. Cô có đôi mắt xanh lục và mái tóc đỏ búi gọn gàng ra sau. Dáng người mảnh khảnh, đeo cặp kính gọng bạc và đứng thẳng lưng tắp."
     },
     {
       "type": "dialogue",
@@ -785,7 +785,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Shin giơ hai tay lên trời, như thể muốn bảo cô ấy đừng có chọc quê cậu nữa."
+      "text": "Shin giơ hai tay lên trời, như thể muốn bảo cô đừng chọc quê cậu nữa."
     },
     {
       "type": "dialogue",
@@ -861,7 +861,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ở Chiến khu Tám Mươi Sáu, mỗi phi đội chỉ có một biên chế cố định, nên ngay cả người bị thương hay ốm đau cũng chẳng thể thoát khỏi việc ra trận. Thật khó tin là giờ đây họ lại được cho phép nghỉ ngơi để chữa lành những tổn thương về mặt tinh thần hay cảm xúc."
+      "text": "Ở Chiến khu Tám Mươi Sáu, mỗi phi đội chỉ có một biên chế cố định, nên ngay cả người bị thương hay ốm đau cũng chẳng thể thoát khỏi việc ra trận. Thật khó tin là giờ đây họ lại được phép nghỉ ngơi để chữa lành những tổn thương về mặt tinh thần hay cảm xúc."
     },
     {
       "type": "dialogue",
@@ -1101,7 +1101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Dustin chỉ biết kết luận rằng, suy cho cùng, đó cũng là một cách để giải tỏa căng thẳng."
+      "text": "Dustin chỉ biết kết luận rằng, xét cho cùng, đó cũng là cách để giải tỏa căng thẳng."
     },
     {
       "type": "narration",
@@ -1219,7 +1219,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Ta hiểu... Với các cậu hẳn mọi chuyện trông như thế thật.” Grethe khẽ thở dài. “Nhưng sự thật là *vẫn còn*. Đúng là các Processor được giải cứu cùng lứa trẻ ấy đều bàng hoàng. Họ không nghĩ còn đứa trẻ nhỏ nào sống sót, và cũng kể cho chúng ta nghe cuộc sống trong trại tập trung khắc nghiệt đến mức chẳng đứa trẻ nào có thể qua khỏi. Dẫu vậy, Liên bang vẫn nuôi hy vọng rằng sẽ có những đứa trẻ sống sót.”"
+      "text": "“Ta hiểu... Với các cậu hẳn mọi chuyện trông như thế thật.” Grethe khẽ thở dài. “Nhưng sự thật là *vẫn còn*. Đúng là các Processor được giải cứu cùng lứa trẻ ấy đều bàng hoàng. Họ không nghĩ còn đứa trẻ nhỏ nào sống sót, và cũng kể cho chúng ta nghe cuộc sống trong trại tập trung khắc nghiệt đến mức chẳng đứa trẻ nào có thể qua khỏi. Dẫu vậy, Liên bang vẫn hy vọng sẽ có những đứa trẻ sống sót.”"
     },
     {
       "type": "narration",
@@ -1335,7 +1335,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Chủ nhân cất tiếng, bằng một giọng nói khác với người chủ từng sở hữu cậu và các em gái. Đó là một giọng nói khác — một con người khác. Nhưng kẻ đó ra lệnh cho cậu và đòi hỏi sự phục tùng tuyệt đối, vậy nên kẻ này cũng là chủ nhân của cậu."
+      "text": "Chủ nhân cất tiếng, bằng một giọng nói khác hẳn người chủ từng sở hữu cậu và các em gái. Một giọng nói khác — một con người khác. Nhưng kẻ đó ra lệnh cho cậu và đòi hỏi sự phục tùng tuyệt đối, nên kẻ này cũng là chủ nhân của cậu."
     },
     {
       "type": "thought",
@@ -1759,7 +1759,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt màu ca cao khói của cô ánh lên nỗi bi thương khi cô khẽ gật đầu — đôi mắt đặc trưng của tộc Cairns. Mái tóc mềm mượt được chăm chút kỹ lưỡng có cùng màu với đôi mắt, tết thành hai bím buông dọc xuống bờ vai áo quân phục."
+      "text": "Đôi mắt màu ca cao khói của cô ánh lên nỗi bi thương khi cô khẽ gật đầu — đôi mắt đặc trưng của tộc Cairns. Mái tóc mềm mượt được chăm chút kỹ lưỡng có cùng màu với đôi mắt, tết thành hai bím buông xuống bờ vai áo quân phục."
     },
     {
       "type": "thought",
@@ -1811,7 +1811,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trong lúc trả lời câu hỏi của sĩ quan quân cảnh, Theo bất giác cảm thấy sau gáy nhói lên cảm giác khó chịu... ngay đúng vị trí Thiết bị RAID từng được cấy vào người cậu ở Khu Tám Sáu theo kiểu không thể tháo bỏ."
+      "text": "Trong lúc trả lời câu hỏi của sĩ quan quân cảnh, Theo bất giác thấy sau gáy nhói lên một cơn buốt khó chịu... ngay đúng vị trí Thiết bị RAID từng được cấy vào người cậu ở Khu Tám Sáu theo kiểu không thể tháo bỏ."
     },
     {
       "type": "narration",

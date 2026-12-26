@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Vâng… Ừm. Cảm ơn thuyền trưởng suốt thời gian qua đã luôn trông nom tôi…,” Theo nói, khẽ cúi đầu."
+      "text": "“Vâng… Ừm. Cảm ơn thuyền trưởng suốt thời gian qua đã luôn trông nom tôi…” Theo nói, khẽ cúi đầu."
     },
     {
       "type": "narration",
@@ -125,7 +125,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trước chiến dịch Tháp Ảo Ảnh, ông cũng từng nói với Theo những lời tương tự. Nhưng lần này, Theo chỉ khẽ mỉm cười đầy mỉa mai. Cậu không còn mang tâm trạng kháng cự và phủ nhận một cách mù quáng, liều lĩnh như hồi ấy nữa."
+      "text": "Trước chiến dịch Tháp Ảo Ảnh, ông cũng từng nói với Theo những lời tương tự. Nhưng lần này, Theo chỉ khẽ mỉm cười đầy mỉa mai. Cậu không còn giữ tâm trạng kháng cự và phủ nhận mù quáng, liều lĩnh như hồi ấy nữa."
     },
     {
       "type": "narration",

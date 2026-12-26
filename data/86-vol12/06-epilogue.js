@@ -5,7 +5,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
   "content": [
     {
       "type": "narration",
-      "text": "Dựa trên thông tin thu thập được từ việc nghe lén tàn quân Liên bang, tình báo cho thấy Lữ đoàn Biệt kích đã quay trở lại đóng quân tại mặt trận phía tây. Thế nhưng, họ lại bất ngờ xuất hiện ở tận mặt trận phía bắc thứ hai xa xôi, khiến No Face nhận ra phe mình đã bị mớm thông tin giả. Hắn không rõ Liên bang đã tóm gọn những mục tiêu Cộng hòa mà họ vẫn nghe lén và thay thế chúng từ bao giờ. Phải công nhận kẻ địch đã xử lý tình huống này vô cùng khéo léo."
+      "text": "Dựa trên thông tin thu thập được từ việc nghe lén tàn dư Cộng hòa, tình báo cho thấy Lữ đoàn Biệt kích đã quay trở lại đóng quân tại mặt trận phía tây. Thế nhưng, họ lại bất ngờ xuất hiện ở tận mặt trận phía bắc thứ hai xa xôi, khiến No Face nhận ra phe mình đã bị mớm thông tin giả. Hắn không rõ Liên bang đã tóm gọn những mục tiêu Cộng hòa mà họ vẫn nghe lén và thay thế chúng từ bao giờ. Phải công nhận kẻ địch đã xử lý tình huống này vô cùng khéo léo."
     },
     {
       "type": "narration",
@@ -29,23 +29,23 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đôi bốt và người ngợm Citri lấm lem bùn đất đến vậy là bởi, nghe đâu cô bé đã đi bộ gần như suốt quãng đường từ nhà ở vùng lãnh thổ lên tận thủ đô. Dù được cha dượng cho một khoản tiền tiêu vặt khá rủng rỉnh và cũng có sẵn xe buýt đường dài lẫn tàu hỏa chạy thẳng về thủ đô, cô bé vẫn chọn cuốc bộ, chỉ trừ lúc lẻn lên một chuyến tàu chở hàng để rời khỏi thị trấn."
+      "text": "Đôi bốt và người ngợm Citri lấm lem bùn đất đến vậy là bởi, nghe đâu cô đã đi bộ gần như suốt quãng đường từ nhà ở vùng lãnh thổ lên tận thủ đô. Dù được cha dượng cho một khoản tiền tiêu vặt khá rủng rỉnh và cũng có sẵn xe buýt đường dài lẫn tàu hỏa chạy thẳng về thủ đô, cô vẫn chọn cuốc bộ, chỉ trừ lúc lẻn lên một chuyến tàu chở hàng để rời khỏi thị trấn."
     },
     {
       "type": "narration",
-      "text": "Cô bé không thể dùng phương tiện công cộng. Thực tế, hễ có thể là cô bé chủ động tránh xa chúng hết mức, cố né mọi nơi tụ tập đông người."
+      "text": "Cô không thể dùng phương tiện công cộng. Thực tế, hễ có thể là cô chủ động tránh xa chúng hết mức, cố né mọi nơi tụ tập đông người."
     },
     {
       "type": "narration",
-      "text": "Yuuto hỏi cô bé tại sao."
+      "text": "Yuuto hỏi cô tại sao."
     },
     {
       "type": "narration",
-      "text": "Cậu đã quay lưng lại với bổn phận của một người lính khi không báo cáo cô bé cho quân đội Liên bang. Nhưng bảo cậu báo cáo *chuyện này* thì cậu chịu chết. Cậu biết trình báo với quân đội là việc đúng đắn phải làm, song nếu làm thế, cô gái này sẽ bị quân đội Liên bang bắt giữ và có lẽ chẳng bao giờ còn được thấy ánh mặt trời nữa."
+      "text": "Cậu đã quay lưng lại với bổn phận của một người lính khi không báo cáo chuyện của cô cho quân đội Liên bang. Nhưng bảo cậu báo cáo *chuyện này* thì cậu chịu chết. Cậu biết trình báo với quân đội là việc đúng đắn phải làm, song nếu làm thế, cô gái này sẽ bị quân đội Liên bang bắt giữ và có lẽ chẳng bao giờ còn được thấy ánh mặt trời nữa."
     },
     {
       "type": "narration",
-      "text": "Cô bé không còn nhiều thời gian, thế nên cô đành hạ quyết tâm tìm đến những người đồng hương Eighty-Six. Dù chưa từng sát cánh chiến đấu cùng nhau, cô vẫn biết họ khó lòng mà không cảm thông với mình, và nếu bị ép phải lựa chọn giữa cô và Liên bang, họ sẽ sẵn sàng phản bội quân đội để đứng về phía cô, dẫu lòng chẳng hề dễ chịu."
+      "text": "Citri không còn nhiều thời gian, thế nên cô đành hạ quyết tâm tìm đến những người đồng hương Eighty-Six. Dù chưa từng sát cánh chiến đấu cùng nhau, cô vẫn biết họ khó lòng mà không cảm thông với mình, và nếu bị ép phải lựa chọn giữa cô và Liên bang, họ sẽ sẵn sàng phản bội quân đội để đứng về phía cô, dẫu lòng chẳng hề dễ chịu."
     },
     {
       "type": "narration",
@@ -57,7 +57,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Ừ. Mấy đứa đang cố tránh mặt người khác hết sức có thể mà. Nhưng như thế nghĩa là các em cần có người đi mua lương thực hộ cho tới khi rời khỏi Liên bang. Và sau đó, các em cũng cần người dẫn đường băng qua vùng lãnh thổ của Legion nữa.”"
+      "text": "“Ừ. Các em đang cố tránh mặt người khác hết sức có thể mà. Nhưng như thế nghĩa là các em cần có người đi mua lương thực hộ cho tới khi rời khỏi Liên bang. Và sau đó, các em cũng cần người dẫn đường băng qua vùng lãnh thổ của Legion nữa.”"
     },
     {
       "type": "narration",
@@ -77,7 +77,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "cô bé khẽ nói."
+      "text": "cô khẽ nói."
     },
     {
       "type": "dialogue",
@@ -93,7 +93,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Yuuto nhớ lại điều ước ấy. Điều ước mà Citri cùng những chú nai con—tộc Actaeon—khác đã nói ra."
+      "text": "Yuuto nhớ lại điều ước ấy. Điều ước của Citri cùng những chú nai con khác thuộc tộc Actaeon."
     },
     {
       "type": "thought",
@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Và cậu cũng nhớ lại một chuyện khác mà Citri đã nhắc tới—cái tên mà cô bé đã hỏi cậu."
+      "text": "Và cậu cũng nhớ lại một chuyện khác mà Citri đã nhắc tới—cái tên mà cô đã hỏi cậu."
     },
     {
       "type": "thought",
