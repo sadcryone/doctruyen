@@ -12,7 +12,7 @@
     ttsRate: 1,
     ttsVoice: "",
     ttsAutoNext: true,
-    currentBookId: "86-vol8",
+    currentBookId: "86-vol12",
     bookProgress: {}, // { [bookId]: { chapterIndex: 0, scrollY: 0 } }
     bookmarks: []     // [{ bookId, chapterIndex, chapterTitle, paraIndex, preview, createdAt }]
   };

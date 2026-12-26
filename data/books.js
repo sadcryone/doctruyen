@@ -1,5 +1,82 @@
 window.NOVEL_LIBRARY.registerBookList([
   {
+    id: "86-vol12",
+    files: [
+      "data/86-vol12/meta.js",
+      "data/86-vol12/00-intro.js",
+      "data/86-vol12/00-prologue.js",
+      "data/86-vol12/01-ch1.js",
+      "data/86-vol12/02-ch2.js",
+      "data/86-vol12/03-ch3.js",
+      "data/86-vol12/04-ch4.js",
+      "data/86-vol12/05-ch5.js",
+      "data/86-vol12/06-epilogue.js",
+      "data/86-vol12/07-afterword.js"
+    ],
+    title: "86 -EIGHTY-SIX- Tập 12",
+    subtitle: "Thánh Đạn Xanh",
+    author: "Asato Asato • Minh họa: Shirabii",
+    cover: "images/86-vol12/cover.jpg",
+    description:
+      "Lữ đoàn Biệt kích Tám Sáu bước vào giai đoạn khốc liệt mới của cuộc chiến chống Legion, với sự góp mặt của bộ binh giáp trụ Úlfhéðnar, khái niệm Tinh linh Nhân tạo và những bí mật ẩn sau màn sương.",
+    footerNote: "86 -EIGHTY-SIX- Tập 12: Thánh Đạn Xanh • Bản dịch cá nhân"
+  },
+  {
+    id: "86-vol11",
+    files: [
+      "data/86-vol11/meta.js",
+      "data/86-vol11/00-intro.js",
+      "data/86-vol11/01-d-minus-2.js",
+      "data/86-vol11/02-d-minus-1.js",
+      "data/86-vol11/03-d-day.js",
+      "data/86-vol11/04-d-plus-1.js",
+      "data/86-vol11/05-start-legion-war.js",
+      "data/86-vol11/06-d-plus-3.js",
+      "data/86-vol11/07-fall-liberte.js",
+      "data/86-vol11/08-d-plus-10.js",
+      "data/86-vol11/09-spearhead-barracks.js",
+      "data/86-vol11/10-d-plus-11-p1.js",
+      "data/86-vol11/11-caution-drones.js",
+      "data/86-vol11/12-republic-capital.js",
+      "data/86-vol11/13-d-plus-11-p2.js",
+      "data/86-vol11/14-d-plus-18.js",
+      "data/86-vol11/15-first-sector.js",
+      "data/86-vol11/16-afterword.js"
+    ],
+    title: "86 -EIGHTY-SIX- Tập 11",
+    subtitle: "Dies Passionis (Ngày Thống Khổ)",
+    author: "Asato Asato • Minh họa: Shirabii",
+    cover: "images/86-vol11/cover.jpg",
+    description:
+      "Cuộc Tổng Tấn Công Quy Mô Lớn Lần Thứ Hai của Legion bùng nổ ngày 1 tháng 10. Lữ đoàn Biệt kích Tám Sáu bước vào Chiến dịch Lorica Sacra, quay trở lại chính Cộng hòa San Magnolia đang sụp đổ để hộ tống cuộc di tản sinh tử.",
+    footerNote: "86 -EIGHTY-SIX- Tập 11: Dies Passionis • Bản dịch cá nhân"
+  },
+  {
+    id: "86-vol9",
+    files: [
+      "data/86-vol9/meta.js",
+      "data/86-vol9/00-intro.js",
+      "data/86-vol9/00-prologue.js",
+      "data/86-vol9/01-ch1.js",
+      "data/86-vol9/02-interlude1.js",
+      "data/86-vol9/03-ch2.js",
+      "data/86-vol9/04-interlude2.js",
+      "data/86-vol9/05-ch3.js",
+      "data/86-vol9/06-interlude3.js",
+      "data/86-vol9/07-ch4.js",
+      "data/86-vol9/08-ch5.js",
+      "data/86-vol9/09-epilogue.js",
+      "data/86-vol9/10-afterword.js"
+    ],
+    title: "86 -EIGHTY-SIX- Tập 9",
+    subtitle: "Valkyrie Đổ Bộ",
+    author: "Asato Asato • Minh họa: Shirabii",
+    cover: "images/86-vol9/cover.jpg",
+    description:
+      "Lữ đoàn Biệt kích Tám Sáu tiến quân sang Thánh Quốc Noiryanaruse ở cực Tây lục địa để truy vết Noctiluca và điểm tắt toàn bộ Legion, khép lại hành trình về niềm kiêu hãnh và những vết sẹo kéo dài từ Tập 4.",
+    footerNote: "86 -EIGHTY-SIX- Tập 9: Valkyrie Đổ Bộ • Bản dịch cá nhân"
+  },
+  {
     id: "86-vol8",
     files: ["data/86-vol8/meta.js", "data/86-vol8/00-intro.js", "data/86-vol8/00-prologue.js", "data/86-vol8/01-ch1.js", "data/86-vol8/02-ch2.js", "data/86-vol8/03-ch3.js", "data/86-vol8/04-ch4.js", "data/86-vol8/05-ch5.js", "data/86-vol8/06-afterword.js"],
     title: "86 -EIGHTY-SIX- Tập 8",
