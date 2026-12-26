@@ -49,7 +49,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Thứ vũ khí được rêu rao là máy bay không người lái tự hành, hóa ra lại do con người điều khiển. Do những đứa trẻ điều khiển."
+      "text": "Thứ vũ khí được rêu rao là khí tài tự hành không người lái, hóa ra lại có người ngồi bên trong. Do những đứa trẻ điều khiển."
     },
     {
       "type": "narration",
@@ -65,11 +65,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Thế nhưng, cỗ Lyano-Shu chỉ dài vỏn vẹn một trăm hai mươi xăng-ti-mét. Thậm chí còn nhỏ hơn cả vóc dáng của Frederica. Vậy nên Lena đã đinh ninh không thể có ai ngồi vừa bên trong."
+      "text": "Thế nhưng, cỗ Lyano-Shu chỉ dài vỏn vẹn 120 cm. Thậm chí còn nhỏ hơn cả vóc dáng của Frederica. Vậy nên Lena đã đinh ninh không thể có ai ngồi vừa bên trong."
     },
     {
       "type": "narration",
-      "text": "Nhưng nếu người điều khiển là một đứa trẻ còn nhỏ hơn cả Frederica—người mới bước vào đầu tuổi thiếu niên—hay thậm chí nhỏ như Svenja, cô bé còn chưa tròn mười tuổi thì…"
+      "text": "Nhưng nếu người điều khiển là một đứa trẻ còn nhỏ hơn cả Frederica—người mới bước vào đầu tuổi thiếu niên—hay thậm chí nhỏ như Svenja, chưa tròn mười tuổi thì…"
     },
     {
       "type": "dialogue",
@@ -81,7 +81,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Họ làm chúng nhỏ như thế vì ngay từ đầu đã tính nhét *trẻ con* vào trong…! Để thu gọn diện tích bề mặt và tiết kiệm nguyên vật liệu! Thật… kinh tởm! Họ dùng con người—dùng cả trẻ em—như linh kiện cho máy bay không người lái…!”"
+      "text": "“Họ làm chúng nhỏ như thế vì ngay từ đầu đã tính nhét *trẻ con* vào trong…! Để thu gọn diện tích bề mặt và tiết kiệm nguyên vật liệu! Thật… kinh tởm! Họ dùng con người—dùng cả trẻ em—như linh kiện cho vũ khí tự hành…!”"
     },
     {
       "type": "narration",
@@ -169,7 +169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Suy rộng ra, đó là kết quả của nền giáo dục. Mà giáo dục, theo một khía cạnh nào đó, cũng có thể xem là tẩy não."
+      "text": "Nói cho cùng, đó là kết quả của nền giáo dục. Mà giáo dục, theo một khía cạnh nào đó, cũng có thể xem là tẩy não."
     },
     {
       "type": "narration",
@@ -313,7 +313,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nó buộc cô phải nhận ra—và không thể chối bỏ—ham muốn của chính mình. Ham muốn gạt bỏ tương lai, ngay cả khi điều đó đập tan tương lai mà *cậu ấy* hằng mong ước."
+      "text": "Nó buộc cô phải nhận ra—và không thể chối bỏ—ham muốn của chính mình. Ham muốn gạt bỏ tương lai, ngay cả khi điều đó đập tan tương lai mà *cậu* hằng mong ước."
     },
     {
       "type": "dialogue",
@@ -337,7 +337,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đó là thứ ích kỷ đến mức anh ta không tài nào nghe nổi. Nếu Hilnå không phải một đứa trẻ, anh ta thậm chí chẳng buồn thấy thương hại. Cô bé hẳn đã chịu nhiều tổn thương, thật đáng thương. Nhưng gào thét một cách kịch tính về những vết sẹo của mình rồi giơ chúng ra làm lý do biện minh thì giải quyết được cái gì chứ?"
+      "text": "Đó là thứ lý lẽ ích kỷ đến mức anh không tài nào nuốt nổi. Nếu Hilnå không phải một đứa trẻ, anh thậm chí chẳng buồn thấy thương hại. Thiếu nữ ấy hẳn đã chịu nhiều tổn thương, thật đáng thương. Nhưng gào thét đầy kịch tính về những vết sẹo của mình rồi giơ chúng ra làm lý do biện minh thì giải quyết được cái gì chứ?"
     },
     {
       "type": "dialogue",
@@ -357,7 +357,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hilnå tò mò nhìn anh ta. *Thiếu tá Günter phải không nhỉ? Chỉ huy Trung đoàn Tự do Myrmecoleo… Sao một người chỉ huy lại có thể chậm hiểu đến thế chứ?*"
+      "text": "Hilnå tò mò nhìn anh. *Thiếu tá Günter phải không nhỉ? Chỉ huy Trung đoàn Tự do Myrmecoleo… Sao một người chỉ huy lại có thể chậm hiểu đến thế chứ?*"
     },
     {
       "type": "dialogue",
@@ -397,7 +397,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hãy để họ bị đóng dấu kẻ phản bội."
+      "text": "Hãy để họ mang danh kẻ phản bội."
     },
     {
       "type": "narration",
@@ -465,7 +465,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Hilnå. Tất cả những tính toán đó chỉ có tác dụng nếu sau khi cô tiêu diệt Lữ đoàn Viễn chinh, Liên bang thèm lắng nghe bất cứ lời nào cô nói.”"
+      "text": "“Hilnå. Tất cả những tính toán đó chỉ có tác dụng nếu sau khi cô tiêu diệt Lữ đoàn Biệt kích, Liên bang thèm lắng nghe bất cứ lời nào cô nói.”"
     },
     {
       "type": "narration",
@@ -513,11 +513,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hilnå mới chỉ gây nhiễu *liên lạc vô tuyến*. Nhưng Liên bang chưa từng tiết lộ cho Thánh Quốc về *công nghệ đó*. Và vì Liên bang kiên quyết giữ bí mật tuyệt đối thông tin này, Lena đoán hẳn họ đang đề phòng điều gì đó. Thế nên cô không hề hé răng nửa lời với Hilnå, ngay cả khi cô bé đối xử với cô vô cùng tử tế."
+      "text": "Hilnå mới chỉ gây nhiễu *liên lạc vô tuyến*. Nhưng Liên bang chưa từng tiết lộ cho Thánh Quốc về *công nghệ đó*. Và vì Liên bang kiên quyết giữ bí mật tuyệt đối thông tin này, Lena đoán hẳn họ đang đề phòng điều gì đó. Thế nên cô không hề hé răng nửa lời với Hilnå, ngay cả khi thiếu nữ ấy đối xử với cô vô cùng tử tế."
     },
     {
       "type": "narration",
-      "text": "Họ cũng bị cấm tiết lộ năng lực của Shin và sự tồn tại của các Sirin. Vika, Hoàng tử Liên hiệp Vương quốc, đã không tham gia mà cử Zashya đi thay. Và cuối cùng, Zelene—người họ vốn chẳng ngại mang theo tới các Nước Hạm đội—cũng không được đưa tới Thánh Quốc. Biết tất cả những điều đó càng khẳng định rõ Lena không được phép tin tưởng các chỉ huy của đất nước này."
+      "text": "Họ cũng bị cấm tiết lộ năng lực của Shin và sự tồn tại của các Sirin. Vika, Hoàng tử Liên hiệp Vương quốc, đã không tham gia mà cử Zashya đi thay. Và cuối cùng, Zelene—người họ từng chẳng ngại đưa tới Các Quốc gia Hạm đội—cũng không được đưa tới Thánh Quốc. Biết tất cả những điều đó càng khẳng định rõ Lena không được phép tin tưởng các chỉ huy của đất nước này."
     },
     {
       "type": "narration",
@@ -581,7 +581,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Tất cả các đơn vị Liên bang và Lữ đoàn Viễn chinh—các vị được toàn quyền nổ súng vào bọn chúng. Liên bang sẽ không phải chịu bất kỳ trách nhiệm nào về thương vong gây ra cho lũ phiến quân.”"
+      "text": "“Tất cả các đơn vị Liên bang và Lữ đoàn Biệt kích—các vị được toàn quyền nổ súng vào bọn chúng. Liên bang sẽ không phải chịu bất kỳ trách nhiệm nào về thương vong gây ra cho lũ phiến quân.”"
     },
     {
       "type": "narration",
@@ -725,7 +725,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Loay hoay tìm cách xoay xở trên lớp tro bụi, lũ Fah-Maras giãy giụa như cá mắc cạn. Đàn Vánagandr khép vòng vây như bầy sói đói, nổ súng ở cự ly gần thổi bay chúng. Sau khi bắn cạn nòng pháo, lũ Lyano-Shu trở nên vô hại, phơi mình trước tiếng gầm của pháo nòng trơn 120 mm, tiếng rít chói tai của súng máy xoay 12.7 mm và tràng đạn liên thanh từ súng trường tấn công hạng nặng."
+      "text": "Loay hoay tìm cách xoay xở trên lớp tro bụi, lũ Fah-Maras giãy giụa như cá mắc cạn. Đàn Vánagandr khép vòng vây như bầy sói đói, nổ súng ở cự ly gần thổi bay chúng. Sau khi bắn cạn nòng pháo, lũ Lyano-Shu trở nên vô hại, phơi mình trước tiếng gầm của pháo nòng trơn 120 mm, tiếng rít chói tai của súng máy xoay 12,7 mm và tràng đạn liên thanh từ súng trường tấn công hạng nặng."
     },
     {
       "type": "radio",
@@ -757,7 +757,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Chúng đơn giản là choáng váng đến mức đứng chôn chân tại chỗ, hoặc có lẽ vỡ trận vì quá khiếp sợ. Một vài con Lyano-Shu thậm chí còn xoay người một cách hớ hênh, ngây dại nhìn chằm chằm cỗ máy địch vừa hạ gục chỉ huy của mình. Như những đứa trẻ ngây thơ mắt tròn xoe ngơ ngác nhìn quanh, chợt nhận ra anh chị mình vừa biến mất đâu mất tiêu."
+      "text": "Chúng đơn giản là choáng váng đến mức đứng chôn chân tại chỗ, hoặc có lẽ vỡ trận vì quá khiếp sợ. Một vài con Lyano-Shu thậm chí còn hớ hênh xoay người, ngây dại nhìn chằm chằm cỗ máy địch vừa hạ gục chỉ huy của mình. Như những đứa trẻ ngây thơ mắt tròn xoe ngơ ngác nhìn quanh, chợt nhận ra anh chị mình vừa biến mất đâu mất tiêu."
     },
     {
       "type": "narration",
@@ -765,7 +765,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đây cũng là một phần lý do anh ta và các Eighty-Six ban đầu lầm tưởng Lyano-Shu là máy không người lái. Không chỉ vì chúng quá nhỏ so với người bình thường, mà mọi thao tác chúng thực hiện đều chậm chạp và cứng nhắc đến lạ. Cảm giác như từng hành động từ tiến lên đến khai hỏa đều có một độ trễ nhất định. Như thể nhất cử nhất động đều phải chờ lệnh trực tiếp. Một sự thiếu linh hoạt không thể nào có ở một người lính được huấn luyện bài bản."
+      "text": "Đây cũng là một phần lý do anh và các Eighty-Six ban đầu lầm tưởng Lyano-Shu là máy không người lái. Không chỉ vì chúng quá nhỏ so với người bình thường, mà mọi thao tác chúng thực hiện đều chậm chạp và cứng nhắc đến lạ. Cảm giác như từng hành động từ tiến lên đến khai hỏa đều có một độ trễ nhất định. Như thể nhất cử nhất động đều phải chờ lệnh trực tiếp. Một sự thiếu linh hoạt không thể nào có ở một người lính được huấn luyện bài bản."
     },
     {
       "type": "narration",
@@ -793,7 +793,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trong một giây, Gilwiese khẽ nín thở. Chẳng cần ngoái lại, anh ta cũng cảm nhận được Svenja đang co rúm người lại phía sau lưng mình. Đè nén cảm xúc ấy xuống, anh ta lặp lại mệnh lệnh."
+      "text": "Trong một giây, Gilwiese khẽ nín thở. Chẳng cần ngoái lại, anh cũng cảm nhận được Svenja đang co rúm người lại phía sau lưng mình. Đè nén cảm xúc ấy xuống, anh lặp lại mệnh lệnh."
     },
     {
       "type": "dialogue",
@@ -873,7 +873,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cuộc thảm sát màu đỏ chu sa vẫn tiếp diễn. Đám quý tộc Pyrope reo hò hoan hỉ, hăng máu, say sưa trong cơn phấn khích. Như những cậu thiếu niên chạy nhảy trên cánh đồng xuân thanh bình. Họ buộc phải làm vậy, bằng không sẽ không tài nào chịu đựng nổi. Họ buộc phải thắng. Đó là vai trò của họ. Vai trò đầu tiên mà những phế phẩm lai tạp vô dụng như họ từng được giao phó, và cũng là cơ hội cuối cùng để chuộc lại danh dự."
+      "text": "Cuộc thảm sát màu đỏ chu sa vẫn tiếp diễn. Đám quý tộc Pyrope reo hò hoan hỉ, hăng máu, say sưa trong cơn phấn khích, chẳng khác nào lũ thiếu niên tung tăng trên cánh đồng xuân thanh bình. Họ buộc phải làm vậy, bằng không sẽ không tài nào chịu đựng nổi. Họ buộc phải thắng. Đó là vai trò của họ. Vai trò đầu tiên mà những phế phẩm lai tạp vô dụng như họ từng được giao phó, và cũng là cơ hội cuối cùng để chuộc lại danh dự."
     },
     {
       "type": "narration",
@@ -917,7 +917,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Svenja ngồi giữa chiến trường kinh hoàng ấy, vừa bị cấm bóp cò cỗ vũ khí thiết giáp mình đang ngồi, lại vừa chẳng thể nào hân hoan trước men say chiến trận. Với cô bé, cảnh tượng này chỉ toàn sự ghê rợn. Cô bé ngồi tái mét và run rẩy, nhưng không tài nào rời mắt đi được. Là *con gái* của Nữ Đại Công tước Brantolote, cô bé không được phép quay mặt khỏi trận chiến."
+      "text": "Svenja ngồi giữa chiến trường kinh hoàng ấy, vừa bị cấm bóp cò cỗ vũ khí thiết giáp mình đang ngồi, lại vừa chẳng thể nào hân hoan trước men say chiến trận. Với cô, cảnh tượng này chỉ toàn sự ghê rợn. Thiếu nữ ấy ngồi tái mét và run rẩy, nhưng không tài nào rời mắt đi được. Là *con gái* của Nữ Đại Công tước Brantolote, cô không được phép quay mặt khỏi trận chiến."
     },
     {
       "type": "radio",
@@ -925,11 +925,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“C-có chứ, tất nhiên là thấy rồi!” Cô bé gật đầu, hai mắt ngấn lệ. “Nhát lao đâm đầu tiên dưới hào nước kia đẹp lắm, phải không? Tilda, Siegfried!”"
+      "text": "“C-có chứ, tất nhiên là thấy rồi!” Cô gật đầu, hai mắt ngấn lệ. “Nhát lao đâm đầu tiên dưới hào nước kia đẹp lắm, phải không? Tilda, Siegfried!”"
     },
     {
       "type": "narration",
-      "text": "Cô bé gọi tên nữ phó chỉ huy cùng phi công của chị ta khi họ reo hò tự hào. Cô bé tận mắt thấy cỗ Vánagandr nặng năm mươi tấn tàn nhẫn nghiền nát một chiếc Lyano-Shu, dễ dàng ép vỡ khoang lái của nó. Cô bé thấy chất lỏng đỏ thẫm rỉ ra từ đống sắt vụn."
+      "text": "Cô gọi tên nữ phó chỉ huy cùng phi công của chị ta khi họ reo hò tự hào. Cô tận mắt thấy cỗ Vánagandr nặng năm mươi tấn tàn nhẫn nghiền nát một chiếc Lyano-Shu, dễ dàng ép vỡ khoang lái của nó. Cô thấy chất lỏng đỏ thẫm rỉ ra từ đống sắt vụn."
     },
     {
       "type": "dialogue",
@@ -953,7 +953,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Anh ta bất giác tặc lưỡi đầy bực bội."
+      "text": "Anh bất giác tặc lưỡi đầy bực bội."
     },
     {
       "type": "dialogue",
@@ -965,7 +965,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một sự im lặng rợn người bao trùm lấy hai anh em, tựa khoảnh khắc đáng sợ ngay trước khi tấm kính vỡ tan. Gilwiese giật mình quay lại, mở to mắt nhìn Svenja. Gương mặt xinh xắn của cô bé hoàn toàn vô cảm, và giọng nói thoát ra từ đôi môi ấy nghe chẳng khác nào một bà lão."
+      "text": "Một sự im lặng rợn người bao trùm lấy hai anh em, tựa khoảnh khắc đáng sợ ngay trước khi tấm kính vỡ tan. Gilwiese giật mình quay lại, mở to mắt nhìn Svenja. Gương mặt xinh xắn của thiếu nữ ấy hoàn toàn vô cảm, và giọng nói thoát ra từ đôi môi ấy nghe chẳng khác nào một bà lão."
     },
     {
       "type": "dialogue",
@@ -973,7 +973,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt vàng của cô bé trống rỗng, chỉ biết phản chiếu ánh sáng như mặt gương soi bóng một vầng trăng tròn vốn không hề tồn tại."
+      "text": "Đôi mắt vàng của cô trống rỗng, chỉ biết phản chiếu ánh sáng như mặt gương soi bóng một vầng trăng tròn vốn không hề tồn tại."
     },
     {
       "type": "dialogue",
@@ -985,7 +985,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Với anh cũng phải thế chứ, Anh ơi! Phải thế mà! Tất cả chúng ta, từng người một, đều phải hoàn thành vai trò này! Đó là tất cả những gì ta có. Em, anh, và mọi người—chẳng còn gì khác thuộc về chúng ta đâu. Sao anh lại bảo phải dừng lại chứ?!”"
+      "text": "“Với anh cũng phải thế chứ, anh ơi! Phải thế mà! Tất cả chúng ta, từng người một, đều phải hoàn thành vai trò này! Đó là tất cả những gì ta có. Em, anh, và mọi người—chẳng còn gì khác thuộc về chúng ta đâu. Sao anh lại bảo phải dừng lại chứ?!”"
     },
     {
       "type": "dialogue",
@@ -993,7 +993,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Đừng tước đoạt nó khỏi em! Và anh cũng đừng vứt bỏ vai trò của mình, Anh ơi! Bởi làm thế nghĩa là anh bỏ rơi bọn em. Thứ duy nhất chúng ta có là vai trò này và nhau thôi. Đó là lý do chúng ta luôn ở bên nhau, phải không? Anh cũng thấy thế mà, đúng không Anh? Chúng ta có là gì đâu. Chỉ là lũ chó hoang chẳng có lấy một danh phận, ngoài những đồng đội cùng chung vết sẹo và sống chung một chuồng!”"
+      "text": "“Đừng tước đoạt nó khỏi em! Và anh cũng đừng vứt bỏ vai trò của mình, anh ơi! Bởi làm thế nghĩa là anh bỏ rơi bọn em. Thứ duy nhất chúng ta có là vai trò này và nhau thôi. Đó là lý do chúng ta luôn ở bên nhau, phải không? Anh cũng thấy thế mà, đúng không anh? Chúng ta có là gì đâu. Chỉ là lũ chó hoang chẳng có lấy một danh phận, ngoài những đồng đội cùng chung vết sẹo và sống chung một chuồng!”"
     },
     {
       "type": "dialogue",
@@ -1001,7 +1001,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nghe tiếng em gái gào khóc khiến anh ta nghiến chặt răng."
+      "text": "Nghe tiếng em gái gào khóc khiến anh nghiến chặt răng."
     },
     {
       "type": "thought",
@@ -1009,11 +1009,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đúng như cô bé nói. Con đường duy nhất mở ra trước mắt họ là hoàn thành vai trò được giao. Trung đoàn Tự do Myrmecoleo chẳng qua chỉ là con tốt thí trong cuộc tranh giành quyền lực của Nữ Đại Công tước Brantolote. Và nếu không chứng minh được giá trị lợi dụng, họ sẽ lại bị tống cổ về kiếp chó hoang vô dụng."
+      "text": "Đúng như Svenja nói. Con đường duy nhất mở ra trước mắt họ là hoàn thành vai trò được giao. Trung đoàn Tự do Myrmecoleo chẳng qua chỉ là con tốt thí trong cuộc tranh giành quyền lực của Nữ Đại Công tước Brantolote. Và nếu không chứng minh được giá trị lợi dụng, họ sẽ lại bị tống cổ về kiếp chó hoang vô dụng."
     },
     {
       "type": "narration",
-      "text": "Vậy nên, để giữ cho Svenja và các đồng đội không bị đẩy ngược vào chuồng lợn, anh ta buộc phải giúp họ trở thành thanh gươm mang lại thêm vinh quang cho gia tộc."
+      "text": "Vậy nên, để giữ cho Svenja và các đồng đội không bị đẩy ngược vào chuồng lợn, anh buộc phải giúp họ trở thành thanh gươm mang lại thêm vinh quang cho gia tộc."
     },
     {
       "type": "thought",
@@ -1037,7 +1037,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi nghe thấy hết đấy. Cô bé Linh vật… tên là Svenja phải không? Cô bé quên tắt bộ đàm rồi.”"
+      "text": "“Tôi nghe thấy hết đấy. Linh vật… tên là Svenja phải không? Em ấy quên tắt bộ đàm rồi.”"
     },
     {
       "type": "narration",
@@ -1045,7 +1045,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Kurena có thể nghe thấy Gilwiese đang lúng túng nghẹn lời. Anh ta vội vàng ngắt đường truyền rồi kết nối lại ngay giây sau đó."
+      "text": "Kurena có thể nghe thấy Gilwiese đang lúng túng nghẹn lời. Anh vội vàng ngắt đường truyền rồi kết nối lại ngay giây sau đó."
     },
     {
       "type": "radio",
@@ -1085,7 +1085,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cứ như thể Svenja vừa yểm một loại lời nguyền trói buộc Gilwiese bên mình, giống hệt cách những người lính Myrmecoleo đã nguyền rủa Svenja để cô bé mãi gắn chặt với họ. Họ là đồng đội, là anh em cùng mang chung những vết sẹo, nên những vết sẹo ấy hẳn đã trở thành sợi dây ràng buộc. Một lời nguyền dưới hình hài của niềm kiêu hãnh, của nỗi đau chung."
+      "text": "Cứ như thể Svenja vừa yểm một loại lời nguyền trói buộc Gilwiese bên mình, giống hệt cách những người lính Myrmecoleo đã nguyền rủa Svenja để cô mãi gắn chặt với họ. Họ là đồng đội, là anh em cùng mang chung những vết sẹo, nên những vết sẹo ấy hẳn đã trở thành sợi dây ràng buộc. Một lời nguyền dưới hình hài của niềm kiêu hãnh, của nỗi đau chung."
     },
     {
       "type": "thought",
@@ -1109,7 +1109,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Không có tiếng trả lời, nhưng đoán rằng cô bé vẫn đang nghe, Kurena nói tiếp: “Tôi biết thật khó khăn, nhưng đừng lấy vết sẹo của em ra làm con tin để giữ chân anh trai mình… Làm ơn đấy.”"
+      "text": "Không có tiếng trả lời, nhưng đoán rằng thiếu nữ ấy vẫn đang nghe, Kurena nói tiếp: “Tôi biết thật khó khăn, nhưng đừng lấy vết sẹo của em ra làm con tin để giữ chân anh trai mình… Làm ơn đấy.”"
     },
     {
       "type": "thought",
@@ -1133,7 +1133,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cậu ấy đã tìm thấy một ước mơ cho riêng mình. Và cô mừng cho cậu. Một phần trong cô thực sự, chân thành muốn nhìn thấy điều đó thành hiện thực. Ngẩng đầu lên, cô nghiến chặt răng, gồng mình chống chọi cơn choáng váng đầy sợ hãi bất chợt ập tới."
+      "text": "Cậu đã tìm thấy một ước mơ cho riêng mình. Và cô mừng cho cậu. Một phần trong cô thực sự, chân thành muốn nhìn thấy điều đó thành hiện thực. Ngẩng đầu lên, cô nghiến chặt răng, gồng mình chống chọi cơn choáng váng đầy sợ hãi bất chợt ập tới."
     },
     {
       "type": "narration",
@@ -1385,7 +1385,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Năm khẩu pháo điện từ của Halcyon đột ngột phớt lờ tiểu đoàn không vận mà xoay về một hướng bất ngờ. Các tháp pháo khổng lồ quay chuyển, rít lên chói tai và tóe lửa rào rào khi hướng về phía Nam. Nó đang nhắm thẳng hướng Trauerschwan—nó đã phát hiện ra chiếc xe đang tiến tới."
+      "text": "Năm khẩu pháo điện từ của Halcyon đột ngột phớt lờ tiểu đoàn không vận mà xoay về một hướng bất ngờ. Các tháp pháo khổng lồ quay chuyển, rít lên chói tai và tóe lửa rào rào khi hướng về phía Nam. Nó đang nhắm thẳng hướng Trauerschwan—nó đã phát hiện ra cỗ pháo đang tiến tới."
     },
     {
       "type": "paragraph",
@@ -1409,7 +1409,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Lựa chọn của Halcyon hoàn toàn chính xác. Tận dụng đúng khoảnh khắc làn đạn pháo kích dịu xuống, Johanna đã hoàn tất công tác chuẩn bị khai hỏa lần nữa. Từng luồng điện cao thế nhảy múa kèm tiếng rít xé tai chạy dọc nòng súng dài như ngọn giáo."
+      "text": "Lựa chọn của Halcyon hoàn toàn chính xác. Tận dụng đúng khoảnh khắc làn đạn pháo kích dịu xuống, Johanna đã sẵn sàng khai hỏa lần nữa. Từng luồng điện cao thế nhảy múa kèm tiếng rít xé tai chạy dọc nòng súng dài như ngọn giáo."
     },
     {
       "type": "dialogue",
@@ -1473,7 +1473,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Cò súng."
+      "text": "Siết cò."
     },
     {
       "type": "paragraph",
@@ -1581,7 +1581,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Tiểu đoàn không vận đã bị kéo vào cuộc chiến dai dẳng hơn dự kiến. Nhưng dẫu vậy, họ vẫn liều mạng câu về cho cô đúng một trăm bảy mươi giây này. Với màn phản bội của Quân đoàn số 3, Lữ đoàn Viễn chinh trở thành chướng ngại duy nhất còn lại cản đường cô đánh bại Legion. Ấy thế mà bất chấp mọi biến cố bất ngờ, đồng đội vẫn mở đường đưa cô tới đúng vị trí đã định."
+      "text": "Tiểu đoàn không vận đã bị kéo vào cuộc chiến dai dẳng hơn dự kiến. Nhưng dẫu vậy, họ vẫn liều mạng câu về cho cô đúng một trăm bảy mươi giây này. Sau màn phản bội của Quân đoàn số 3, lại thêm bao biến cố bất ngờ cản đường họ tiêu diệt Legion. Ấy thế mà bất chấp mọi nghịch cảnh, đồng đội vẫn mở lối đưa cô tới đúng vị trí đã định."
     },
     {
       "type": "paragraph",
@@ -1653,7 +1653,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Xác nhận trúng đích,” Frederica lên tiếng. “Mà lại là bắn trúng trực diện nữa chứ. Xuất sắc lắm… Kurena.”"
+      "text": "“Xác nhận trúng đích,” Frederica lên tiếng. “Lại còn trúng thẳng chính diện nữa chứ. Xuất sắc lắm… Kurena.”"
     },
     {
       "type": "dialogue",
@@ -1757,7 +1757,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Hilnå không nhịn được bật cười khẩy đầy khinh miệt trước sự lo lắng chân thành quá rõ rệt trong giọng nói kia. Một kẻ tự xưng là Nữ hoàng Nhuốm Máu mà lại giả vờ nhân từ được tới mức này sao?"
+      "text": "Hilnå không nhịn được bật cười khẩy đầy khinh miệt trước sự lo lắng chân thành quá rõ rệt trong giọng nói kia. Một kẻ tự xưng là Nữ hoàng Đẫm Máu mà lại giả vờ nhân từ được tới mức này sao?"
     },
     {
       "type": "dialogue",
@@ -1777,7 +1777,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Tôi thấy có một sư đoàn thuộc Quân đoàn số 3 được giao nhiệm vụ cầm chân Legion trong lúc chủ lực Lữ đoàn Viễn chinh tiến vào vị trí khai hỏa. Họ vẫn bám trụ lại đúng vị trí cũ, tiếp tục ngăn chặn Legion.”"
+      "text": "“Tôi thấy có một sư đoàn thuộc Quân đoàn số 3 được giao nhiệm vụ cầm chân Legion trong lúc chủ lực Lữ đoàn Biệt kích tiến vào vị trí khai hỏa. Họ vẫn bám trụ lại đúng vị trí cũ, tiếp tục ngăn chặn Legion.”"
     },
     {
       "type": "dialogue",
@@ -1797,7 +1797,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Đường truyền ngắt. Và như thể đó là tín hiệu, một tốp lính mặc quân phục xám ngọc trai—những người lính không thuộc quyền chỉ huy của cô ta—xông thẳng vào trung tâm chỉ huy. Băng tay họ mang biểu tượng chim săn mồi. Quân Teshat thuộc Quân đoàn số 2. Tất cả đều lăm lăm súng trường tiến công, đồng loạt chĩa thẳng về phía cô bé."
+      "text": "Đường truyền ngắt. Và như thể đó là tín hiệu, một tốp lính mặc quân phục xám ngọc trai—những người lính không thuộc quyền chỉ huy của cô ta—xông thẳng vào trung tâm chỉ huy. Băng tay họ mang biểu tượng chim săn mồi. Quân Teshat thuộc Quân đoàn số 2. Tất cả đều lăm lăm súng trường tiến công, đồng loạt chĩa thẳng về phía thiếu nữ."
     },
     {
       "type": "paragraph",
@@ -1945,7 +1945,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Phía Bắc Thánh Quốc—điểm sâu nhất của khu vực trống nằm lọt trong lãnh thổ Legion. Nơi xa nhất mà cơ thể con người có thể tồn tại nếu không mặc đồ bảo hộ. Dị năng của Svenja kém xa *bản gốc*, nên tầm cảm nhận ngắn hơn nhiều. Nếu không đưa cô bé tới tận đây, cô bé sẽ không thể phát hiện ra *nó*."
+      "text": "Phía Bắc Thánh Quốc—điểm sâu nhất của khu vực trống nằm lọt trong lãnh thổ Legion. Nơi xa nhất mà cơ thể con người có thể tồn tại nếu không mặc đồ bảo hộ. Dị năng của Svenja kém xa *bản gốc*, nên tầm cảm nhận ngắn hơn nhiều. Nếu không đưa cô tới tận đây, cô sẽ không thể phát hiện ra *nó*."
     },
     {
       "type": "dialogue",
@@ -1953,7 +1953,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Đôi mắt vàng kim của Svenja bừng sáng khi nhìn xa xăm về phía Bắc. Dị năng Esper là thứ duy nhất mà quá trình chọn giống nhân tạo tái tạo lại được, dẫu chỉ là một phần. Cô bé là một trong số ít những nhà tiên tri Heliodor còn sót lại ở Liên bang lẫn Thánh Quốc, có khả năng định vị mối đe dọa từ khoảng cách xa."
+      "text": "Đôi mắt vàng kim của Svenja bừng sáng khi nhìn xa xăm về phía Bắc. Dị năng Esper là thứ duy nhất mà quá trình chọn giống nhân tạo tái tạo lại được, dẫu chỉ là một phần. Cô là một trong số ít những nhà tiên tri Heliodor còn sót lại ở Liên bang lẫn Thánh Quốc, có khả năng định vị mối đe dọa từ khoảng cách xa."
     },
     {
       "type": "dialogue",
@@ -2141,7 +2141,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Quân Teshat có lẽ không phải chịu trách nhiệm vì họ chỉ làm theo mệnh lệnh. Nhưng Hilnå thì đã phản bội tổ quốc. Lena từng hỏi số phận cô bé sẽ ra sao sau chuyện này… nhưng Thánh Tướng thứ nhất Totoka chỉ bảo cô bé sẽ không bị xử tử. Giáo luật nghiêm cấm sát sinh như một tội ác tuyệt đối, và chính Thánh Quốc đã ép tộc Teshat tòng quân. Dẫu cô ta là tội đồ, hành quyết vẫn bị coi là giết người và là trọng tội. Vì lẽ đó, Thánh Quốc không áp dụng án tử hình."
+      "text": "Quân Teshat có lẽ không phải chịu trách nhiệm vì họ chỉ làm theo mệnh lệnh. Nhưng Hilnå thì đã phản bội tổ quốc. Lena từng hỏi số phận cô sẽ ra sao sau chuyện này… nhưng Thánh Tướng thứ nhất Totoka chỉ bảo cô sẽ không bị xử tử. Giáo luật nghiêm cấm sát sinh như một tội ác tuyệt đối, và chính Thánh Quốc đã ép tộc Teshat tòng quân. Dẫu cô ta là tội đồ, hành quyết vẫn bị coi là giết người và là trọng tội. Vì lẽ đó, Thánh Quốc không áp dụng án tử hình."
     },
     {
       "type": "thought",
@@ -2149,11 +2149,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Khi các thánh nhân phụ trách triều chính tới thăm doanh trại mà Lữ đoàn Biệt kích sử dụng trong chuyến viễn chinh, cô đã gặp Thánh Tướng thứ nhất ngay tại sảnh doanh trại. Đó là câu trả lời cậu ta đưa ra khi cô hỏi."
+      "text": "Khi các thánh nhân phụ trách triều chính tới thăm doanh trại mà Lữ đoàn Biệt kích sử dụng trong chuyến viễn chinh, cô đã gặp Thánh Tướng thứ nhất ngay tại sảnh doanh trại. Đó là câu trả lời anh đưa ra khi cô hỏi."
     },
     {
       "type": "paragraph",
-      "text": "Cũng giống như Hilnå, cậu ta trẻ hơn rất nhiều so với cấp bậc của mình. Trông chỉ tầm đôi mươi, mái tóc vàng dài tết gọn thành bím. Đôi mắt cũng mang sắc vàng kim."
+      "text": "Cũng giống như Hilnå, anh trẻ hơn rất nhiều so với cấp bậc của mình. Trông chỉ tầm đôi mươi, mái tóc vàng dài tết gọn thành bím. Đôi mắt cũng mang sắc vàng kim."
     },
     {
       "type": "thought",
@@ -2169,7 +2169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Lena hoàn toàn thấu hiểu nỗi lòng của vị tướng trẻ ấy. Cậu ta dự định đấu tranh chống lại những tập tục đã thống trị mảnh đất này suốt bao thế kỷ. Có lẽ như một cách chuộc lại lỗi lầm cho Hilnå. Cô bé từng bị cướp mất gia đình rồi bị chiến tranh ép khoác lên vai vai trò thánh nữ."
+      "text": "Lena hoàn toàn thấu hiểu nỗi lòng của vị tướng trẻ ấy. Anh dự định đấu tranh chống lại những tập tục đã thống trị mảnh đất này suốt bao thế kỷ. Có lẽ như một cách chuộc lại lỗi lầm cho Hilnå—thiếu nữ từng bị cướp mất gia đình rồi bị chiến tranh ép khoác lên mình vai trò thánh nữ."
     },
     {
       "type": "paragraph",
@@ -2221,7 +2221,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Hồi các Eighty-Six mới được Liên bang tiếp nhận, họ từng bị thương hại và bảo hãy bước vào chiếc lồng bình yên. Liên bang bảo làm vậy là vì hạnh phúc của họ… Nhưng các Eighty-Six căm ghét điều đó. Kurena đến giờ vẫn ghét cái ý tưởng ấy. Tự do suy cho cùng là quyền được lựa chọn—bao gồm cả việc chọn điều gì khiến mình hạnh phúc và muốn sống cuộc đời ra sao."
+      "text": "Hồi các Eighty-Six mới được Liên bang tiếp nhận, họ từng bị thương hại và bảo hãy bước vào chiếc lồng bình yên. Liên bang bảo làm vậy là vì hạnh phúc của họ… Nhưng các Eighty-Six căm ghét điều đó. Kurena đến giờ vẫn ghét cái ý tưởng ấy. Tự do, xét cho cùng, là quyền được lựa chọn—bao gồm cả việc chọn điều gì khiến mình hạnh phúc và muốn sống cuộc đời ra sao."
     },
     {
       "type": "paragraph",
@@ -2325,7 +2325,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Cậu từng bị thương trong chiến dịch trước và vừa bình phục đã lập tức được điều đi chỉ huy chiến dịch không vận này. Nhiệm vụ lần này cũng vắt kiệt sức cậu theo cách riêng. Chắc chắn cậu đang mệt lử rồi. Cuốn sách đang đọc dở vẫn mở trên tay, và trông cậu lúc này yếu ớt đến mức thiếu vắng con mèo đen nằm trên đùi tự dưng thấy hơi lạ lẫm."
+      "text": "Cậu từng bị thương trong chiến dịch trước và vừa bình phục đã lập tức được điều đi chỉ huy chiến dịch không vận này. Nhiệm vụ lần này cũng vắt kiệt sức cậu theo cách riêng. Chắc chắn cậu đang mệt lử rồi. Cuốn sách đang đọc dở vẫn mở trên tay, và trông cậu lúc này thư thái đến mức thiếu vắng con mèo đen nằm trên đùi tự dưng thấy hơi lạ lẫm."
     },
     {
       "type": "image",
@@ -2341,7 +2341,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Cô liếc nhìn Raiden đang ngồi ghế đối diện; cậu ta chỉ nhướng mày trêu chọc rồi đứng dậy. Raiden rời khoang, vỗ vai Rito cùng mấy cậu nhóc đội Claymore đang tò mò ngó vào rồi kéo cả lũ đi cùng. Sau đó cậu ta gật đầu ra hiệu cho vài thành viên cũ của đội Spearhead ngồi gần đó như Claude, Tohru và Dustin cùng đứng dậy rời đi."
+      "text": "Cô liếc nhìn Raiden đang ngồi ghế đối diện; cậu chỉ nhướng mày trêu chọc rồi đứng dậy. Raiden rời khoang, vỗ vai Rito cùng mấy cậu nhóc đội Claymore đang tò mò ngó vào rồi kéo cả lũ đi cùng. Sau đó cậu gật đầu ra hiệu cho vài thành viên cũ của đội Spearhead ngồi gần đó như Claude, Tohru và Dustin cùng đứng dậy rời đi."
     },
     {
       "type": "paragraph",

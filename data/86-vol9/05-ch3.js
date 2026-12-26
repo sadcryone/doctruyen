@@ -5,19 +5,19 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
   "content": [
     {
       "type": "dialogue",
-      "text": "“Ừm… Đại úy? Đại úy… Nouzen.”"
+      "text": "“Ừm… Đội trưởng? Đội trưởng… Nouzen.”"
     },
     {
       "type": "narration",
-      "text": "Hồi đó, Kurena vẫn gọi Shin là Đại úy Nouzen. Cô mới được điều chuyển về đơn vị của cậu không lâu, nhưng đã kịp nghe đủ lời đồn về cậu từ chiến trường trước. Tử thần không đầu của Khu Tám Sáu. Bất cứ ai chiến đấu bên cạnh cậu, ngoại trừ “gã người sói” làm phó chỉ huy, đều bỏ mạng. Một Xử lý giả bị nguyền rủa. Kurena sợ những lời đồn ấy, mà vẻ ngoài lạnh như băng của cậu càng khiến chúng có vẻ đáng tin hơn. Thế nên cô hầu như chẳng dám mở lời với cậu."
+      "text": "Hồi đó, Kurena vẫn gọi Shin là Đội trưởng Nouzen. Cô mới được điều chuyển về đơn vị của cậu chưa lâu, nhưng đã kịp nghe đủ thứ lời đồn về cậu từ chiến trường trước. Tử thần không đầu của Khu 86. Bất cứ ai chiến đấu bên cạnh cậu—ngoại trừ “gã người sói” giữ chức phó chỉ huy—đều bỏ mạng. Một Processor bị nguyền rủa. Kurena sợ những lời đồn ấy, mà vẻ ngoài lạnh như băng của cậu càng khiến chúng có vẻ đáng tin hơn. Thế nên cô hầu như chẳng dám mở lời với cậu."
     },
     {
       "type": "narration",
-      "text": "Khi ấy, Shin mới bắt đầu trổ mã, dáng người không hẳn là mảnh khảnh mà đúng hơn là gầy guộc, trông mong manh dễ vỡ. Cậu ít nói, nét mặt hiếm khi thay đổi, cũng chẳng có vẻ gì là tin tưởng người khác. Vậy nên trước tiếng gọi của Kurena, cậu chỉ lặng lẽ quay sang nhìn."
+      "text": "Khi ấy, Shin mới bắt đầu trổ mã; dáng người không hẳn mảnh khảnh mà đúng hơn là gầy guộc, trông mong manh dễ vỡ. Cậu ít nói, nét mặt hiếm khi thay đổi, cũng chẳng có vẻ gì là tin tưởng người khác. Vậy nên trước tiếng gọi của Kurena, cậu chỉ lặng lẽ quay sang nhìn."
     },
     {
       "type": "narration",
-      "text": "Đôi mắt cậu đỏ như máu. Thứ màu sắc của những kẻ đã định sẵn phải bỏ mạng. Nhìn thẳng vào ánh mắt lạnh lẽo ấy khiến Kurena theo phản xạ mà cứng đờ người. Có lẽ người ta gọi cậu là tử thần vì trên người cậu như mang theo sắc màu của cái chết. Mang theo tên tuổi của những đồng đội đã khuất. Mang theo trái tim của họ. Và gánh vác bổn phận đưa tất cả bọn họ đi đến đích cuối cùng mà không bao giờ chùn bước."
+      "text": "Đôi mắt cậu đỏ như máu—thứ màu sắc của những kẻ đã định sẵn phải bỏ mạng. Nhìn thẳng vào ánh mắt lạnh lẽo ấy khiến Kurena theo phản xạ mà cứng đờ người. Có lẽ người ta gọi cậu là tử thần vì trên người cậu như mang theo sắc màu của cái chết. Mang theo tên tuổi của những đồng đội đã khuất. Mang theo trái tim của họ. Và gánh vác bổn phận đưa tất cả bọn họ đi đến đích cuối cùng mà không bao giờ chùn bước."
     },
     {
       "type": "narration",
@@ -33,7 +33,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Ừm… Em…”"
+      "text": "“Ừm… Tôi…”"
     },
     {
       "type": "scene-break",
@@ -41,11 +41,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vùng chiến sự nơi Halcyon án ngữ, chỉ vài năm trước vẫn còn là một căn cứ tiền tiêu của Thánh Quốc. Xa hơn nữa, nơi đây từng là một thành phố cổ nay chỉ còn là đống đổ nát. Những bức tường ốp gạch trắng xỉn màu dựng lên như những tấm bia mộ, còn các tòa nhà cao tầng hình khối chữ nhật vây quanh chiến trường chẳng khác nào những bức tường thành bằng đá."
+      "text": "Vùng chiến sự nơi Halcyon án ngữ, chỉ vài năm trước vẫn còn là một căn cứ tiền tiêu của Thánh Quốc. Xa hơn nữa, nơi đây từng là một thành phố cổ nay chỉ còn lại đống đổ nát. Những bức tường ốp gạch trắng xỉn màu dựng lên như những tấm bia mộ, còn các tòa cao ốc hình khối chữ nhật vây quanh chiến trường chẳng khác nào những bức tường thành bằng đá."
     },
     {
       "type": "narration",
-      "text": "Có một dãy nhà mang cùng sắc xám ngọc trai như các căn cứ hậu phương của Thánh Quốc, và xen giữa chúng là một tháp pháo phòng không bỏ hoang. Undertaker đáp xuống phía sau ngọn tháp ấy, đặt chân lên mặt đất phủ đầy tro bụi."
+      "text": "Một dãy nhà mang cùng sắc xám ngọc trai như các căn cứ hậu phương của Thánh Quốc nằm xen giữa một tháp pháo phòng không bỏ hoang. Undertaker đáp xuống phía sau ngọn tháp ấy, đặt chân lên mặt đất phủ đầy tro bụi."
     },
     {
       "type": "narration",
@@ -65,7 +65,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Tiếng gọi của Shin lập tức được hồi đáp. Đội trưởng Trung đội 4 không thuộc đơn vị phòng thủ đầu tiên của Khu 1, nhưng là một Người Mang Tên từng sống sót qua chiến dịch tấn công quy mô lớn năm ngoái. Kỹ năng lẫn khả năng chỉ huy của cậu ta chẳng hề thua kém Anju, Raiden, Kurena hay bất kỳ trung đội trưởng nào khác. Đội trưởng Trung đội 3—người đang thay thế vị trí của Theo—cũng vậy."
+      "text": "Tiếng gọi của Shin lập tức được hồi đáp. Đội trưởng Trung đội 4 không thuộc đơn vị phòng thủ đầu tiên của Khu thứ Nhất, nhưng là một Người Mang Tên từng sống sót qua chiến dịch tấn công quy mô lớn năm ngoái. Kỹ năng lẫn khả năng chỉ huy của cậu ta chẳng hề thua kém Anju, Raiden, Kurena hay bất kỳ trung đội trưởng nào khác. Đội trưởng Trung đội 3—người đang thay thế vị trí của Theo—cũng vậy."
     },
     {
       "type": "narration",
@@ -93,23 +93,23 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Tiếng hít khí đầy kinh ngạc của ai đó lọt vào mạng Cộng hưởng. Ngay cả những Eighty-Six dày dạn trận mạc cũng phải sững sờ khiếp đảm trước kích thước khó tin ấy. Đường nét vạm vỡ trên tấm lưng tròn trịa nhô cao như ngọn đồi gợi nhớ đến một con lợn rừng hay con nhím. Nó cao tới bốn mươi mét, bề ngang trải rộng chừng bảy trăm mét. Trông nó chẳng khác gì một con nhím khổng lồ không gai."
+      "text": "Tiếng hít khí đầy kinh ngạc của ai đó lọt vào mạng Cộng hưởng. Ngay cả những Eighty-Six dày dạn trận mạc cũng phải sững sờ khiếp đảm trước kích thước khó tin ấy. Đường nét vạm vỡ trên tấm lưng tròn trịa nhô cao như ngọn đồi gợi nhớ đến một con lợn rừng hay con nhím. Nó cao tới bốn mươi mét, bề ngang trải rộng chừng bảy trăm mét, trông chẳng khác gì một con nhím khổng lồ không gai."
     },
     {
       "type": "narration",
-      "text": "Ngay cả một con Dinosauria cũng chỉ như con muỗi mắt nếu đem so với khối thân hình đồ sộ này. Halcyon vốn được chế tạo từ nền tảng một con Weisel, nên mỗi lần nó chạm xuống mặt đất, những lỗ hổng dưới bụng lại lộ ra. Chúng vốn dùng để xuất xưởng các đơn vị Legion mới chế tạo, nhưng giờ nhìn chỉ như những lỗ kim nhỏ xíu. Khắp người Halcyon chi chít cảm biến quang học, bố trí dày đặc như thể để bù đắp cho vô số điểm mù của cơ thể khổng lồ."
+      "text": "Ngay cả một con Dinosauria cũng chỉ như con muỗi mắt nếu đem so với khối thân hình đồ sộ này. Halcyon vốn được chế tạo từ nền tảng một con Weisel, nên mỗi lần nó giẫm bước, những cửa xả dưới bụng lại lộ ra. Chúng vốn dùng để xuất xưởng các đơn vị Legion mới chế tạo, nhưng giờ nhìn chỉ như những lỗ kim nhỏ xíu. Khắp người Halcyon chi chít cảm biến quang học, bố trí dày đặc như thể để bù đắp cho vô số điểm mù của cơ thể khổng lồ."
     },
     {
       "type": "narration",
-      "text": "Dọc chính giữa lưng nó là một cấu trúc hình quạt trông giống vây lưng cá chọi hoặc đuôi công—một dãy bộ tản nhiệt đặc trưng của mọi chủng Legion. Điều đó chứng tỏ một sự thật khó tin: con quái vật này không phải một nhà máy sản xuất đơn thuần, mà là một cỗ máy chiến đấu tự hành có khả năng di chuyển."
+      "text": "Dọc chính giữa lưng nó là một cấu trúc hình quạt trông giống vây lưng cá chọi hoặc đuôi công—một dãy bộ tản nhiệt đặc trưng của mọi chủng Legion. Điều đó chứng tỏ một sự thật khó tin: con quái vật này không phải nhà máy sản xuất đơn thuần, mà là một cỗ máy chiến đấu tự hành có khả năng di chuyển."
     },
     {
       "type": "narration",
-      "text": "Cứ như thể một con quái thú Behemoth được hồi sinh trong hình hài cơ khí chạy bằng dây cót. Giống như con rồng nhiều đầu trong Sách Khải Huyền. Chỉ có điều, thay vì bảy cái đầu, trên đỉnh thân nó đội năm khẩu pháo điện từ 800 mm, từng nòng pháo xoay chuyển lùng sục đám bộ xương không đầu đang ẩn nấp dưới bóng tàn tích đổ nát."
+      "text": "Cứ như thể một con quái thú Behemoth được hồi sinh trong hình hài cơ khí. Giống như con rồng nhiều đầu trong Khải Huyền. Chỉ có điều, thay vì bảy cái đầu, trên đỉnh thân nó đội năm khẩu pháo điện từ 800 mm, từng nòng pháo xoay chuyển lùng sục đám bộ xương không đầu đang ẩn nấp dưới bóng tàn tích đổ nát."
     },
     {
       "type": "narration",
-      "text": "Shin lên tiếng, giọng thận trọng nhưng bình tĩnh."
+      "text": "Shin lên tiếng, giọng thận trọng nhưng điềm tĩnh."
     },
     {
       "type": "dialogue",
@@ -133,7 +133,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Rõ,” đội trưởng của đội Scythe đáp lời. “May là đây là chiến trường đô thị có nhiều nhà cao tầng. Chúng ta có thể thu hút sự chú ý của bọn pháo điện từ rồi mượn các tòa nhà chắn đạn để áp sát.”"
+      "text": "“Rõ,” đội trưởng đội Scythe đáp lời. “May là đây là chiến trường đô thị có nhiều nhà cao tầng. Chúng ta có thể thu hút sự chú ý của bọn pháo điện từ rồi mượn các tòa nhà chắn đạn để áp sát.”"
     },
     {
       "type": "radio",
@@ -141,7 +141,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Còn các đội pháo binh như đội Archer và đội Quarrel bọn tôi sẽ vào vị trí bắn yểm trợ cho các đội cận chiến. Bọn tôi sẽ nấp sau các tòa nhà, giống như cách đội Spearhead di chuyển…”"
+      "text": "“Còn các đội pháo binh như Archer và Quarrel bọn tôi sẽ vào vị trí bắn yểm trợ cho các đội cận chiến. Bọn tôi sẽ nấp sau các tòa nhà, giống như cách đội Spearhead di chuyển…”"
     },
     {
       "type": "narration",
@@ -173,7 +173,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Para-RAID truyền giọng nói ấy đi xa hàng chục ki-lô-mét, tới tận tai Lena, Frederica và Kurena."
+      "text": "Para-RAID truyền giọng nói ấy đi xa hàng chục kilômét, tới tận tai Lena, Frederica và Kurena."
     },
     {
       "type": "telepathy",
@@ -193,15 +193,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Shana đã rơi xuống biển cùng ngọn tháp thép đổ sập. Con Noctiluca khi ấy đang tuần tra dưới chính vùng biển sâu đó, hẳn đã thu hồi thi thể cô rồi tích hợp mạng lưới thần kinh của cô vào một trong các khẩu pháo điện từ của nó."
+      "text": "Shana đã rơi xuống biển cùng ngọn tháp thép đổ sập. Con Noctiluca khi ấy đang tuần tra dưới chính vùng biển sâu đó hẳn đã thu hồi thi thể cô, rồi tích hợp mạng lưới thần kinh của cô vào một trong các khẩu pháo điện từ của nó."
     },
     {
       "type": "narration",
-      "text": "Không phải với tư cách Cừu Đen, mà là Kẻ Chăn Cừu."
+      "text": "Không phải với tư cách Black Sheep, mà là Shepherd."
     },
     {
       "type": "narration",
-      "text": "Làn nước tối đen, lạnh buốt của vùng biển phương Bắc lạnh gần đến mức đóng băng. Quá trình phân hủy mô não của Shana sau khi chết có lẽ vì thế mà kéo dài hơn. Shin, người nghe được tiếng nói của lũ vong hồn cơ khí, hẳn phải biết điều đó."
+      "text": "Làn nước tối đen, lạnh buốt của vùng biển phương Bắc lạnh gần đến mức đóng băng. Quá trình phân hủy mô não của Shana sau khi chết có lẽ vì thế mà kéo dài hơn. Shin—người nghe được tiếng nói của lũ vong hồn cơ khí—hẳn phải biết điều đó."
     },
     {
       "type": "narration",
@@ -297,7 +297,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đang chạy dọc con đường phố Thánh Quốc được quy hoạch theo ô bàn cờ, Shin chợt khựng lại. Nghe thấy những tiếng hú ấy, cậu lập tức ngước nhìn lên. Âm thanh đó không phải của một đơn vị ẩn nấp ở chế độ chờ. Đó là một giọng nói khác vang dội lên từ sâu bên trong Halcyon."
+      "text": "Đang chạy dọc con đường phố Thánh Quốc được quy hoạch theo ô bàn cờ, Shin chợt khựng lại. Nghe thấy những tiếng hú ấy, cậu lập tức ngước nhìn lên. Âm thanh đó không phải của một đơn vị ẩn nấp ở chế độ chờ, mà là một giọng nói khác vang dội lên từ sâu bên trong Halcyon."
     },
     {
       "type": "narration",
@@ -357,7 +357,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lời cảnh báo vào giây cuối cùng ấy đã đến vừa kịp lúc. Các Eighty-Six vốn đã quen với việc không bao giờ đứng đối diện trực diện với kẻ thù. Dù sao thì, đối đầu trực diện với một con Löwe hay Dinosauria trong những cỗ quan tài bằng nhôm với hỏa lực ít ỏi chẳng khác nào tự sát. Không một chiếc Juggernaut nào bị cuốn vào bán kính hủy diệt rộng lớn ấy. Tuy nhiên…"
+      "text": "Lời cảnh báo vào giây cuối cùng ấy đã đến vừa kịp lúc. Các Eighty-Six vốn đã quen với việc không bao giờ đứng đối diện trực diện với kẻ thù. Dẫu sao thì, đối đầu trực diện với một con Löwe hay Dinosauria trong những cỗ quan tài nhôm với hỏa lực ít ỏi chẳng khác nào tự sát. Không một chiếc Juggernaut nào bị cuốn vào bán kính hủy diệt rộng lớn ấy. Tuy nhiên…"
     },
     {
       "type": "dialogue",
@@ -381,7 +381,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Shin nghe thấy năm Xử lý giả thở phào nhẹ nhõm khi vừa kịp né thoát loạt đạn ấy. Một trong số họ, Bernholdt, tặc lưỡi."
+      "text": "Shin nghe thấy năm Processor thở phào nhẹ nhõm khi vừa kịp né thoát loạt đạn ấy. Một trong số họ, Bernholdt, tặc lưỡi."
     },
     {
       "type": "radio",
@@ -429,7 +429,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lực lượng nghi binh đã thu hút phần lớn sự chú ý của quân Legion, nhưng ngay cả vậy, tuyến đường mà Trauerschwan cùng Lữ đoàn Viễn chinh Liên bang tiến quân tuyệt đối chẳng hề vắng bóng quân thù. Sau khi nhận tin tiểu đoàn tiên phong đã khai chiến, đại quân của Lữ đoàn Viễn chinh Liên bang cuối cùng cũng giao tranh với quân Legion ở vị trí cách điểm khai hỏa dự kiến hai mươi ki-lô-mét."
+      "text": "Lực lượng nghi binh đã thu hút phần lớn sự chú ý của quân Legion, nhưng ngay cả vậy, tuyến đường mà Trauerschwan cùng Lữ đoàn Viễn chinh Liên bang tiến quân tuyệt đối chẳng hề vắng bóng quân thù. Sau khi nhận tin tiểu đoàn tiên phong đã khai chiến, đại quân của Lữ đoàn Viễn chinh Liên bang cuối cùng cũng giao tranh với quân Legion ở vị trí cách điểm khai hỏa dự kiến hai mươi kilômét."
     },
     {
       "type": "narration",
@@ -445,11 +445,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đúng lúc Gilwiese vừa khóa tầm ngắm vào sườn một con Löwe, cậu chợt nín thở khi hai chân sau của Mock Turtle thụt xuống mặt đất. Bên dưới lớp tro phủ có một hố sụt ẩn giấu, và cậu đã vô tình bước trúng."
+      "text": "Đúng lúc Gilwiese vừa khóa tầm ngắm vào sườn một con Löwe, anh chợt nín thở khi hai chân sau của Mock Turtle thụt xuống mặt đất. Bên dưới lớp tro phủ có một hố sụt ẩn giấu, và anh đã vô tình bước trúng."
     },
     {
       "type": "narration",
-      "text": "Cậu nhanh tay gạt cần điều khiển, mặc kệ tiếng hét nhỏ của Svenja đang ngồi gọn ở ghế pháo thủ phía sau. Gilwiese lập tức chỉnh lại hướng thân của Mock Turtle rồi bóp cò. Hệ thống điều khiển hỏa lực độ chính xác cao của Vánagandr luôn biết giữ chặt đường ngắm vào mục tiêu trong tầm bắn. Ngay cả khi cỗ máy bị nghiêng hay thậm chí lật nhào, tháp pháo vẫn khóa chặt vào kẻ địch đã định vị."
+      "text": "Anh nhanh tay gạt cần điều khiển, mặc kệ tiếng hét nhỏ của Svenja đang ngồi gọn ở ghế pháo thủ phía sau. Gilwiese lập tức chỉnh lại hướng thân của Mock Turtle rồi bóp cò. Hệ thống điều khiển hỏa lực độ chính xác cao của Vánagandr luôn biết giữ chặt đường ngắm vào mục tiêu trong tầm bắn. Ngay cả khi cỗ máy bị nghiêng hay thậm chí lật nhào, tháp pháo vẫn khóa chặt vào kẻ địch đã định vị."
     },
     {
       "type": "narration",
@@ -461,15 +461,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“K-Không sao… Chuyện này chẳng bõ bèn gì với ta đâu, Anh à.”"
+      "text": "“K-Không sao… Chuyện này chẳng bõ bèn gì với ta đâu, Huynh trưởng.”"
     },
     {
       "type": "narration",
-      "text": "Có vẻ cú giật lúc bắn vừa nãy đã khiến cô bé đập đầu vào thành ghế. Cô bé Linh vật xoa xoa cái đầu nhỏ đang đau nhói, đôi mắt rưng rưng nước nhưng vẫn dũng cảm gật đầu. Rồi cô bé vội vàng vuốt lại chiếc váy đã xộc xệch. Là “con gái” của Nữ đại công tước Brantolote, cô bé đứng đây như biểu tượng của các đơn vị Đế quốc cũ, nên ngay cả trên chiến trường cũng không được phép lộ vẻ nhếch nhác."
+      "text": "Có vẻ cú giật lúc bắn vừa nãy đã khiến Công chúa đập đầu vào thành ghế. Nàng Linh vật trẻ tuổi xoa xoa cái đầu đang đau nhói, đôi mắt rưng rưng nước nhưng vẫn dũng cảm gật đầu. Rồi cô vội vàng vuốt lại chiếc váy đã xộc xệch. Là “con gái” của Nữ đại công tước Brantolote, cô đứng đây như biểu tượng của các đơn vị Đế quốc cũ, nên ngay cả trên chiến trường cũng không được phép lộ vẻ nhếch nhác."
     },
     {
       "type": "narration",
-      "text": "Nhìn quanh, Gilwiese thấy những chiếc Vánagandr khác và cả đám Reginleif của các đơn vị trinh sát cũng đang vướng chân vấp ngã liên tục bởi lớp tro giòn bở. Tệ hơn nữa, màn hình quang học của cậu bắt đầu lấm tấm những vệt mờ kỳ lạ. Mỗi lần họ di chuyển nhanh, những cạnh sắc nhọn của tro núi lửa lại cứa từng vết xước nhỏ dần lên thấu kính cảm biến quang học."
+      "text": "Nhìn quanh, Gilwiese thấy những chiếc Vánagandr khác và cả đám Reginleif của các đơn vị trinh sát cũng đang vướng chân vấp ngã liên tục bởi lớp tro giòn bở. Tệ hơn nữa, màn hình quang học của anh bắt đầu lấm tấm những vệt mờ kỳ lạ. Mỗi lần họ di chuyển nhanh, những cạnh sắc nhọn của tro núi lửa lại cứa từng vết xước nhỏ dần lên thấu kính cảm biến quang học."
     },
     {
       "type": "narration",
@@ -485,7 +485,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cậu nén lại cơn thôi thúc muốn tặc lưỡi; dù sao cũng đang có Công chúa ở đây. Thay vào đó, Gilwiese cay đắng thì thầm. Cậu từng nghĩ họ đã huấn luyện kỹ lưỡng để ứng phó mọi tình huống phát sinh, vậy mà…"
+      "text": "Anh nén lại cơn thôi thúc muốn tặc lưỡi; dù sao cũng đang có Công chúa ở đây. Thay vào đó, Gilwiese cay đắng thì thầm. Anh từng nghĩ họ đã huấn luyện kỹ lưỡng để ứng phó mọi tình huống phát sinh, vậy mà…"
     },
     {
       "type": "dialogue",
@@ -529,7 +529,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Kể cả cậu không báo vị trí mìn tự hành thì bọn này vẫn tự xoay xở được mà. Có khi cậu quên rồi đấy, chứ hồi ở Khu Tám Sáu lẫn đợt tổng tấn công quy mô lớn năm ngoái, không có cậu ở bên bọn này vẫn sống sót ngon lành.”"
+      "text": "“Kể cả cậu không báo vị trí mìn tự hành thì bọn này vẫn tự xoay xở được mà. Có khi cậu quên rồi đấy, chứ hồi ở Khu 86 lẫn đợt tổng tấn công quy mô lớn năm ngoái, không có cậu ở bên bọn này vẫn sống sót ngon lành.”"
     },
     {
       "type": "dialogue",
@@ -605,11 +605,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hỏa lực yểm trợ từ các máy hộ tống của cậu xé toạc phòng tuyến Legion. Do không biết sợ hãi vì vốn chẳng phải sinh vật sống, lũ Legion xông lên bảo vệ con Löwe giá trị hơn và chắn ngang đường Milan. Một con Grauwolf trèo lên nóc con Löwe mà Rito đang nhắm tới. Vung lưỡi dao tần số cao, nó chĩa mũi nhọn tới trước hòng chặn đứng đường lao của Milan…"
+      "text": "Hỏa lực yểm trợ từ các máy hộ tống của cậu xé toạc phòng tuyến Legion. Do không biết sợ hãi vì vốn chẳng phải sinh vật sống, lũ Legion xông lên bảo vệ con Löwe giá trị hơn và chắn ngang đường Milan. Một con Grauwolf trèo lên nóc con Löwe mà Rito đang nhắm tới. Vung dao cao tần, nó chĩa mũi nhọn tới trước hòng chặn đứng đường lao của Milan…"
     },
     {
       "type": "narration",
-      "text": "Thấy vậy, Rito bắn thẳng một mũi neo dây xuống ngay bên dưới mình."
+      "text": "Thấy vậy, Rito bắn thẳng một mũi móc neo dây cáp xuống ngay bên dưới mình."
     },
     {
       "type": "dialogue",
@@ -617,7 +617,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Thu dây cáp lại, cậu đổi hướng lao thẳng xuống, tiếp đất gọn ghẽ. Đồng thời, cậu kéo giật mũi neo theo, quật thẳng lên đầu con Grauwolf một cú dồn trọn động năng từ cú rơi. Phần hàm của nó đập mạnh xuống nóc tháp pháo con Löwe, và Rito kết liễu gọn con Grauwolf bằng cách bắn thẳng vào bệ phóng tên lửa trên lưng nó. Những viên đạn vạch đường—vốn dùng để xác nhận quỹ đạo—gây ra vụ nổ dây chuyền bên trong bệ phóng, nhấn chìm cả Grauwolf lẫn Löwe trong một vụ nổ dữ dội."
+      "text": "Thu dây cáp lại, cậu đổi hướng lao thẳng xuống, tiếp đất gọn ghẽ. Đồng thời, cậu kéo giật móc neo theo, quật thẳng lên đầu con Grauwolf một cú dồn trọn động năng từ cú rơi. Phần hàm của nó đập mạnh xuống nóc tháp pháo con Löwe, và Rito kết liễu gọn con Grauwolf bằng cách bắn thẳng vào bệ phóng tên lửa trên lưng nó. Những viên đạn vạch đường—vốn dùng để xác nhận quỹ đạo—gây ra vụ nổ dây chuyền bên trong bệ phóng, nhấn chìm cả Grauwolf lẫn Löwe trong một vụ nổ dữ dội."
     },
     {
       "type": "narration",
@@ -649,7 +649,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Rito vốn liều lĩnh bốc đồng chẳng có gì lạ, nhưng mấy pha biểu diễn vừa rồi lại ở một đẳng cấp hoàn toàn khác. Công suất bộ truyền động và bộ nguồn của Reginleif rất cao so với trọng lượng máy, đó là thứ cho phép nó thực hiện những động tác ấy. Nhưng chiếc Hualien của Michihi lại mang cấu hình hỏa lực chế áp trang bị pháo tự động 40 mm. Nghĩ đến đó, cô chẳng mặn mà gì chuyện bắt chước mấy màn nhào lộn kia."
+      "text": "Rito vốn liều lĩnh bốc đồng chẳng có gì lạ, nhưng mấy pha biểu diễn vừa rồi lại ở một đẳng cấp hoàn toàn khác. Công suất cụm truyền động và bộ nguồn của Reginleif rất cao so với trọng lượng máy, đó là thứ cho phép nó thực hiện những động tác ấy. Nhưng chiếc Hualien của Michihi lại mang cấu hình hỏa lực chế áp trang bị pháo tự động 40 mm. Nghĩ đến đó, cô chẳng mặn mà gì chuyện bắt chước mấy màn nhào lộn kia."
     },
     {
       "type": "narration",
@@ -705,7 +705,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Tiếng pháo lựu ầm ì vang vọng từng đợt từ đường chân trời mờ mịt tro bụi nơi tuyến đầu của Legion. Đó là màn hỏa lực của tiểu đoàn pháo binh do Lena trực tiếp chỉ huy từ phía sau. Đứng ở hậu tuyến đại quân lữ đoàn, họ nã đạn dữ dội vào đầu quân thù. Đơn vị Alkonost đã tiến lên trinh sát trước, và dựa vào dữ liệu họ gửi về, tiểu đoàn pháo binh trút xuống một cơn mưa lửa thép. Giữa những loạt đạn, giọng nói của Lena vang đến tai các Xử lý giả như tiếng chuông bạc ngân nga qua mạng Cộng hưởng."
+      "text": "Tiếng lựu pháo ầm ì vang vọng từng đợt từ đường chân trời mờ mịt tro bụi nơi tuyến đầu của Legion. Đó là màn hỏa lực của tiểu đoàn pháo binh do Lena trực tiếp chỉ huy từ phía sau. Đứng ở hậu tuyến đại quân lữ đoàn, họ nã đạn dữ dội vào đầu quân thù. Đơn vị Alkonost đã tiến lên trinh sát trước, và dựa vào dữ liệu họ gửi về, tiểu đoàn pháo binh trút xuống một cơn mưa lửa thép. Giữa những loạt đạn, giọng nói của Lena vang đến tai các Processor như tiếng chuông bạc ngân nga qua mạng Cộng hưởng."
     },
     {
       "type": "radio",
@@ -713,7 +713,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Bức màn tro che khuất tia laser đo khoảng cách lẫn cảm biến quang học của cả nhân loại lẫn Legion. Khoảnh khắc ngay sau đó, tiếng gầm của súng máy hạng nặng 12,8 mm, pháo tự động 40 mm, bệ phóng tên lửa đa nòng và pháo nòng trơn 88 mm lấp đầy không gian, xé toạc bức màn tro bằng lửa, khói và sóng xung kích."
+      "text": "Bức màn tro che khuất tia laser đo khoảng cách lẫn cảm biến quang học của cả nhân loại lẫn Legion. Khoảnh khắc ngay sau đó, tiếng gầm của súng máy hạng nặng 12,7 mm, pháo tự động 40 mm, bệ phóng tên lửa đa nòng và pháo nòng trơn 88 mm lấp đầy không gian, xé toạc bức màn tro bằng lửa, khói và sóng xung kích."
     },
     {
       "type": "narration",
@@ -745,7 +745,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Có lẽ ngay từ đầu Shin và những đồng đội khác trong Lữ đoàn Biệt kích đã không cần đến nó. Sau rốt, quyết định mang theo Trauerschwan được đưa ra sau khi Kurena và Sư đoàn Thiết giáp số 1 nhận lệnh tới Thánh Quốc—khi Halcyon được phát hiện tại đó, và người ta kết luận nó có thể liên quan đến Noctiluca."
+      "text": "Có lẽ ngay từ đầu Shin và những đồng đội khác trong Lữ đoàn Biệt kích đã không cần đến nó. Dẫu sao thì, quyết định mang theo Trauerschwan được đưa ra sau khi Kurena và Sư đoàn Thiết giáp số 1 nhận lệnh tới Thánh Quốc—khi Halcyon được phát hiện tại đó, và người ta kết luận nó có thể liên quan đến Noctiluca."
     },
     {
       "type": "narration",
@@ -781,7 +781,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trước hết, một chiếc Feldreß không có cửa đấu súng trực diện với một khẩu pháo khổng lồ có tầm bắn tới bốn trăm ki-lô-mét. Ngay khoảnh khắc khẩu pháo điện từ khai hỏa, họ coi như đã thua. Vậy nên việc đầu tiên là *không cho nó bắn*. Họ phải vượt qua tầm bắn bốn trăm ki-lô-mét đó trước khi khẩu pháo kịp nhắm bắn họ."
+      "text": "Trước hết, một chiếc Feldreß không có cửa đấu súng trực diện với một khẩu pháo khổng lồ có tầm bắn tới bốn trăm kilômét. Ngay khoảnh khắc khẩu pháo điện từ khai hỏa, họ coi như đã thua. Vậy nên việc đầu tiên là *không cho nó bắn*. Họ phải vượt qua tầm bắn bốn trăm kilômét đó trước khi khẩu pháo kịp nhắm bắn họ."
     },
     {
       "type": "narration",
@@ -797,11 +797,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Cuối cùng bọn mình lại phải dùng một khẩu pháo điện từ khác để ưu tiên tiêu diệt nó. Nhưng nói thật, bọn tôi vẫn thích đục thủng giáp nó rồi xông vào quậy tung bên trong hơn. Dù sao bên mình cũng có Nouzen mà. Cậu ta cứ thế vung dao tần số cao mở đường vào là xong.”"
+      "text": "“Cuối cùng bọn mình lại phải dùng một khẩu pháo điện từ khác để ưu tiên tiêu diệt nó. Nhưng nói thật, bọn tôi vẫn thích đục thủng giáp nó rồi xông vào quậy tung bên trong hơn. Dù sao bên mình cũng có Nouzen mà. Cậu ta cứ thế vung dao cao tần mở đường vào là xong.”"
     },
     {
       "type": "narration",
-      "text": "Khi Sư đoàn Thiết giáp số 1 tổ chức họp bàn cách đối phó với Halcyon, Claude mở lời trước. Cậu ta là đội trưởng Trung đội 4 của đội Spearhead. Một cậu trai có ngoại hình rất dễ nhận diện với mái tóc đỏ thẫm và đôi mắt trắng bạc sắc bén ẩn sau cặp kính."
+      "text": "Khi Sư đoàn Thiết giáp số 1 tổ chức họp bàn cách đối phó với Halcyon, Claude mở lời trước. Cậu ta là đội trưởng Trung đội 4 của đội Spearhead—một cậu trai có ngoại hình rất dễ nhận diện với mái tóc đỏ thẫm và đôi mắt trắng bạc sắc bén ẩn sau cặp kính."
     },
     {
       "type": "narration",
@@ -821,7 +821,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Nếu dễ thế thì tên này đã chẳng phải người duy nhất đủ điên để xài cặp dao đó. Trong suốt bảy năm ở Khu Tám Sáu, trong số tất cả mọi người, chỉ có mình cậu ta gắn thứ đó lên máy, biết không hả?” Tohru, người đang tạm thay Theo giữ chức đội trưởng Trung đội 3, lên tiếng."
+      "text": "“Nếu dễ thế thì tên này đã chẳng phải người duy nhất đủ điên để xài cặp dao đó. Trong suốt bảy năm ở Khu 86, trong số tất cả mọi người, chỉ có mình cậu ta gắn thứ đó lên máy, biết không hả?” Tohru, người đang tạm thay Theo giữ chức đội trưởng Trung đội 3, lên tiếng."
     },
     {
       "type": "narration",
@@ -941,7 +941,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Nhà tôi hồi xưa gần biển, nên hay nấu món cá lắm. Món tủ của ông nội tôi đấy. À, ông tôi làm nghề đánh cá mà. Nhà có công thức gia truyền nấu món đó… Tôi chẳng thiết tha gì chuyện quay lại Cộng hòa đâu, nhưng nhớ lại món đó cũng hơi nhớ nhà thật.”"
+      "text": "“Nhà tôi hồi xưa gần biển, nên hay nấu món cá lắm. Món tủ của ông nội tôi đấy. À, ông tôi làm nghề đánh cá mà. Nhà có công thức gia truyền cho món đó… Tôi chẳng thiết tha gì chuyện quay lại Cộng hòa đâu, nhưng nhớ lại món đó cũng hơi nhớ nhà thật.”"
     },
     {
       "type": "narration",
@@ -1033,7 +1033,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Với chị gái cô cũng vậy. Khi lũ lợn trắng kéo tới bắt chị ra chiến trường, Kurena hoàn toàn có thể cào cấu, chống trả. Nhưng cô chỉ im lặng và chẳng làm gì cả. Cô không hề phản kháng. Cô cứ thế để mặc chúng lôi chị đi."
+      "text": "Với chị gái cô cũng vậy. Khi lũ lợn trắng kéo tới bắt chị ra chiến trường, Kurena hoàn toàn có thể cào cấu, chống trả. Nhưng cô chỉ im lặng và chẳng làm gì cả. Cô không hề phản kháng, cứ thế để mặc chúng lôi chị đi."
     },
     {
       "type": "thought",
@@ -1077,15 +1077,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Kurena đã có biểu hiện kỳ lạ ngay từ lúc giọng nói của “Shana” vang lên. Điều đó khiến Lena, người đang chỉ huy lữ đoàn từ trung tâm tác chiến quân đoàn, không khỏi lo lắng."
+      "text": "Kurena đã có biểu hiện kỳ lạ ngay từ lúc giọng nói của “Shana” vang lên. Điều đó khiến Lena—người đang chỉ huy lữ đoàn từ trung tâm tác chiến quân đoàn—không khỏi lo lắng."
     },
     {
       "type": "narration",
-      "text": "Cộng hưởng Tri giác chia sẻ những gì họ nghe thấy bằng cách kết nối ý thức với nhau, nên Lena có thể cảm nhận được những xúc cảm y như khi nói chuyện trực tiếp mặt đối mặt. Và Kurena đang kết nối với cô qua Para-RAID, rõ ràng đang ở trong trạng thái bất ổn. Cô bé sợ hãi, rối bời và dao động. Cô bé đang tìm kiếm ai đó để bấu víu khi thu mình lại trong nỗi sợ bị bỏ rơi."
+      "text": "Cộng hưởng Tri giác chia sẻ những gì họ nghe thấy bằng cách kết nối ý thức với nhau, nên Lena có thể cảm nhận được những xúc cảm y như khi nói chuyện trực tiếp mặt đối mặt. Và Kurena đang kết nối với cô qua Para-RAID, rõ ràng đang ở trong trạng thái bất ổn. Cô gái trẻ sợ hãi, rối bời và dao động, cố tìm kiếm ai đó để bấu víu khi thu mình lại trong nỗi sợ bị bỏ rơi."
     },
     {
       "type": "narration",
-      "text": "Shin dường như cũng nhận ra điều đó. Cậu không rảnh để nói với cô lời nào, nhưng Lena có thể cảm nhận được cậu như đang lén liếc nhìn cô bé. Shin đang ở giữa chiến trường, chẳng thể nào trò chuyện lúc này được. Nếu vậy thì…"
+      "text": "Shin dường như cũng nhận ra điều đó. Cậu không rảnh để nói với Kurena lời nào, nhưng Lena có thể cảm nhận được cậu như đang lén dõi theo cô. Shin đang ở giữa chiến trường, chẳng thể nào trò chuyện lúc này được. Nếu vậy thì…"
     },
     {
       "type": "narration",
@@ -1113,7 +1113,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Binh lính, cũng giống như vũ khí, chỉ có giá trị khi vận hành trơn tru mỗi lúc cần dùng. Huống hồ họ đang phải sử dụng một thứ vũ khí thử nghiệm vốn chẳng được đánh giá cao về độ tin cậy. Gilwiese thậm chí đã yêu cầu Shin và Lena loại Kurena khỏi chiến dịch. Nhưng người thẳng thừng bác bỏ đề nghị đó…"
+      "text": "Binh lính, cũng giống như vũ khí, chỉ có giá trị khi vận hành trơn tru mỗi lúc cần dùng. Huống hồ họ đang phải sử dụng một thứ vũ khí thử nghiệm chưa hề được kiểm chứng độ tin cậy. Gilwiese thậm chí đã yêu cầu Shin và Lena loại Kurena khỏi chiến dịch. Nhưng người thẳng thừng bác bỏ đề nghị đó…"
     },
     {
       "type": "dialogue",
@@ -1125,7 +1125,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lữ đoàn Biệt kích Tám Sáu. Đơn vị tập hợp những kẻ bị Cộng hòa ruồng bỏ, dân Tám Sáu. Khi nghe tin đơn vị ấy do một kẻ mang họ “Nouzen” lai tạp chỉ huy, Gilwiese bỗng cảm thấy một sự đồng cảm kỳ lạ với cậu trai này. Anh thậm chí còn chưa từng gặp mặt cậu, thứ cảm xúc ấy hoàn toàn chỉ từ một phía. Nhưng anh vẫn cảm thấy như vậy."
+      "text": "Lữ đoàn Biệt kích Tám Sáu. Đơn vị tập hợp những kẻ bị Cộng hòa ruồng bỏ—dân Khu 86. Khi nghe tin đơn vị ấy do một kẻ mang họ “Nouzen” lai tạp chỉ huy, Gilwiese bỗng cảm thấy một sự đồng cảm kỳ lạ với cậu trai này. Anh thậm chí còn chưa từng gặp mặt cậu; thứ cảm xúc ấy hoàn toàn chỉ từ một phía. Nhưng anh vẫn cảm thấy như vậy."
     },
     {
       "type": "narration",
@@ -1149,7 +1149,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Họ đang ở trong một phòng họp hình bát giác màu xám ngọc trai tại một căn cứ tiền tiêu của Thánh Quốc. Những ống dẫn màu trắng sữa tỏa ra ánh sáng lấp lánh phủ kín các bức tường. Shin đứng ở phía bên kia căn phòng mang thiết kế xa lạ ấy, nhìn thẳng vào Gilwiese khi lên tiếng."
+      "text": "Họ đang ở trong một phòng họp hình bát giác màu xám ngọc trai tại một căn cứ tiền tiêu của Thánh Quốc. Những ống dẫn màu trắng sữa tỏa ánh sáng dịu nhẹ dọc theo các bức tường. Shin đứng ở phía bên kia căn phòng mang thiết kế xa lạ ấy, nhìn thẳng vào Gilwiese khi lên tiếng."
     },
     {
       "type": "dialogue",
@@ -1169,7 +1169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhưng họ đã không làm thế. Và chẳng phải vì Shin không nhận ra điều đó. Nếu không đủ sắc sảo, cậu đã chẳng thể sống sót qua những trận chiến với Legion, và đám lính Tám Sáu dày dạn kia cũng chẳng đời nào nghe lệnh cậu. Vậy nên, lý do duy nhất khiến cậu không nhắc tới chuyện ấy là vì cậu cho rằng làm thế thật hèn hạ. Tiêu chuẩn—hay có lẽ là lòng tự tôn—mà cậu tự đặt ra cho bản thân không cho phép cậu hành xử đê tiện như vậy."
+      "text": "Nhưng họ đã không làm thế. Và chẳng phải vì Shin không nhận ra điều đó. Nếu không đủ sắc sảo, cậu đã chẳng thể sống sót qua những trận chiến với Legion, và đám lính Khu 86 dày dạn kia cũng chẳng đời nào nghe lệnh cậu. Vậy nên, lý do duy nhất khiến cậu không nhắc tới chuyện ấy là vì cậu cho rằng làm thế thật hèn hạ. Tiêu chuẩn—hay có lẽ là lòng tự tôn—mà cậu tự đặt ra cho bản thân không cho phép cậu hành xử đê tiện như vậy."
     },
     {
       "type": "narration",
@@ -1177,11 +1177,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Dòng máu lai giữa Onyx và Pyrope—một sự kết hợp bị khinh miệt kịch liệt trong Đế quốc. Diện mạo của Shin lại mang đậm nét quý tộc Đế quốc, điều hẳn đã khiến cậu bị kỳ thị nặng nề ngay cả trong cộng đồng dân Khu 86. Trong khi đó, Cộng hòa—quê hương của cậu—lại ghê tởm cậu như một vết nhơ bẩn thỉu của lũ Tám Sáu."
+      "text": "Dòng máu lai giữa Onyx và Pyrope—một sự kết hợp bị khinh miệt kịch liệt trong Đế quốc. Diện mạo của Shin lại mang đậm nét quý tộc Đế quốc, điều hẳn đã khiến cậu bị kỳ thị nặng nề ngay cả trong cộng đồng dân Khu 86. Trong khi đó, Cộng hòa—quê hương của cậu—lại ghê tởm cậu như một vết nhơ bẩn thỉu của lũ Eighty-Six."
     },
     {
       "type": "narration",
-      "text": "Vậy mà cậu thiếu niên mang nửa dòng máu quý tộc Đế quốc, cậu lính Tám Sáu này, lại chẳng hề tỏ ra chút oán hận nào khi nhìn thẳng vào Gilwiese."
+      "text": "Vậy mà cậu thiếu niên mang nửa dòng máu quý tộc Đế quốc, cậu lính Khu 86 này, lại chẳng hề tỏ ra chút oán hận nào khi nhìn thẳng vào Gilwiese."
     },
     {
       "type": "dialogue",
@@ -1193,7 +1193,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lena cũng có mặt trong cuộc trò chuyện, nhưng cô vẫn giữ im lặng. Điều đó, tự thân nó, cũng là một sự bày tỏ lòng tin. Dành cho cả Shin, lẫn Kurena người không có mặt ở đó. Cả Lena và Shin đều tin rằng Kurena sẽ chuộc lại lỗi lầm—dù cô bé đã mắc phải một sai lầm nghiêm trọng trong chiến dịch trước và làm sứt mẻ niềm tin họ dành cho cô."
+      "text": "Lena cũng có mặt trong cuộc trò chuyện, nhưng cô vẫn giữ im lặng. Điều đó, tự thân nó, cũng là một sự bày tỏ lòng tin—dành cho cả Shin, lẫn Kurena người không có mặt ở đó. Cả Lena và Shin đều tin rằng Kurena sẽ chuộc lại lỗi lầm, dù cô đã mắc phải một sai lầm nghiêm trọng trong chiến dịch trước và làm sứt mẻ niềm tin họ dành cho cô."
     },
     {
       "type": "narration",
@@ -1213,7 +1213,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Gilwiese tiếp tục nói, nhớ lại nỗi cô độc và chút hổ thẹn anh từng cảm thấy lúc ấy. Kurena ở đầu dây bên kia dường như đang kinh hãi tột độ. Ánh mắt của cô bé lại mang nét quen thuộc hơn nhiều so với Shin, dẫu cậu mang màu mắt giống hệt anh."
+      "text": "Gilwiese tiếp tục nói, nhớ lại nỗi cô độc và chút hổ thẹn anh từng cảm thấy lúc ấy. Kurena ở đầu dây bên kia dường như đang kinh hãi tột độ. Ánh mắt của cô lại mang nét quen thuộc hơn nhiều so với Shin, dẫu cậu mang màu mắt giống hệt anh."
     },
     {
       "type": "dialogue",
@@ -1221,11 +1221,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô bé có đôi mắt của một đứa trẻ bị đánh đập tàn nhẫn đến mức ý chí phản kháng bị bẻ gãy hoàn toàn. Của một sinh linh non nớt đã khắc sâu sự bất lực vào tận đáy tâm can. Anh biết rõ ánh nhìn ấy. Anh đã thấy nó hết lần này đến lần khác trong những hành lang khép kín của dinh thự nhà Brantolote."
+      "text": "Cô có đôi mắt của một đứa trẻ bị đánh đập tàn nhẫn đến mức ý chí phản kháng bị bẻ gãy hoàn toàn—của một sinh linh non nớt đã khắc sâu sự bất lực vào tận đáy tâm can. Anh biết rõ ánh nhìn ấy. Anh đã thấy nó hết lần này đến lần khác trong những hành lang khép kín của dinh thự nhà Brantolote."
     },
     {
       "type": "narration",
-      "text": "Cô bé như một tấm gương phản chiếu anh. Một tấm gương mà anh căm ghét—vì nó soi rọi những điều anh không muốn nhìn thấy."
+      "text": "Cô như một tấm gương phản chiếu anh. Một tấm gương mà anh căm ghét—vì nó soi rọi những điều anh không muốn nhìn thấy."
     },
     {
       "type": "dialogue",
@@ -1265,7 +1265,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vô thức, cái tên Shin và những lời nói ấy khiến một luồng rùng mình chạy dọc sống lưng Kurena. Cô nhận ra cậu chưa từng từ bỏ mình. Không chỉ vậy. Cậu thậm chí không hề có ý định bỏ rơi cô ngay cả khi cô thất bại. Chỉ riêng điều đó đã đủ làm cô chấn động, nhưng vẫn chưa dừng lại ở đó."
+      "text": "Vô thức, cái tên Shin và những lời nói ấy khiến một luồng rùng mình chạy dọc sống lưng Kurena. Cô nhận ra cậu chưa từng từ bỏ mình. Không chỉ vậy, cậu thậm chí không hề có ý định bỏ rơi cô ngay cả khi cô thất bại. Chỉ riêng điều đó đã đủ làm cô chấn động, nhưng vẫn chưa dừng ở đó."
     },
     {
       "type": "narration",
@@ -1321,7 +1321,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trong một thoáng thật dài, Shin im lặng. Như thể đang cân nhắc xem có nên chia sẻ nỗi niềm chôn giấu bao lâu nay với cô bé nhỏ nhắn đang đứng trước mặt hay không. Nhưng rồi cậu lên tiếng:"
+      "text": "Trong một thoáng thật dài, Shin im lặng, như thể đang cân nhắc xem có nên chia sẻ nỗi niềm chôn giấu bao lâu nay với cô gái nhỏ đang đứng trước mặt hay không. Nhưng rồi cậu lên tiếng:"
     },
     {
       "type": "dialogue",
@@ -1397,7 +1397,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Người từng nói với cô câu đó là Trung úy Esther của Liên hợp Hải quốc. Cô là người đã sống bằng cách bám víu lấy lòng kiêu hãnh—giống hệt như họ—để rồi cuối cùng bị tước đoạt mất cả thứ đó. Và cô đã đúng; mối quan hệ giữa Kurena và Shin chưa từng thay đổi. Shin không hề quay lưng lại với cô. Trước chiến dịch, cậu cũng đã nói vậy, bằng ánh mắt đầy lo âu. Cậu bảo cậu sẽ không bỏ rơi cô. Rằng cô không việc gì phải gánh vác gánh nặng ấy nếu nó biến thành lời nguyền."
+      "text": "Người từng nói với cô câu đó là Trung úy Esther của Các Quốc gia Hạm đội. Cô là người đã sống bằng cách bám víu lấy lòng kiêu hãnh—giống hệt như họ—để rồi cuối cùng bị tước đoạt mất cả thứ đó. Và cô đã đúng; mối quan hệ giữa Kurena và Shin chưa từng thay đổi. Shin không hề quay lưng lại với cô. Trước chiến dịch, cậu cũng đã nói vậy, bằng ánh mắt đầy lo âu. Cậu bảo cậu sẽ không bỏ rơi cô, rằng cô không việc gì phải gánh vác gánh nặng ấy nếu nó biến thành lời nguyền."
     },
     {
       "type": "narration",
@@ -1505,7 +1505,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Các Processor khác đồng loạt ồ lên vỡ lẽ. Họ có sẵn một thứ vũ khí như vậy. Một thứ vũ khí có thể đánh trúng cùng một điểm với độ chính xác tuyệt đối, mà chẳng gây hại gì cho Processor."
+      "text": "Các Processor khác đồng loạt ồ lên vỡ lẽ. Họ có sẵn một thứ vũ khí như vậy—một thứ vũ khí có thể đánh trúng cùng một điểm với độ chính xác tuyệt đối, mà chẳng gây hại gì cho Processor."
     },
     {
       "type": "narration",
@@ -1513,7 +1513,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Búa đóng cọc!”"
+      "text": "“Cọc đóng xuyên giáp điện từ!”"
     },
     {
       "type": "scene-break",
@@ -1533,11 +1533,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khoảnh khắc tiếp theo, những bóng trắng nhợt bất ngờ xuất hiện trên nóc các tòa cao ốc lân cận, chĩa nòng nhắm thẳng vào dàn pháo phòng không từ điểm mù như thể giễu cợt ý đồ sử dụng chúng của đối phương. Sau khi ẩn nấp tại vị trí Halcyon không thể quan sát, nhóm Reginleif này đã bắn móc dây cáp lên gần sân thượng rồi thu dây lại, vẽ thành một đường vòng cung để leo lên đỉnh. Đó chính là các trung đội Quarrel và Archer được trang bị cấu hình Lựu pháo hỗ trợ hỏa lực."
+      "text": "Khoảnh khắc tiếp theo, những bóng trắng nhợt bất ngờ xuất hiện trên nóc các tòa cao ốc lân cận, chĩa nòng nhắm thẳng vào dàn pháo phòng không từ điểm mù như thể giễu cợt ý đồ sử dụng chúng của đối phương. Sau khi ẩn nấp tại vị trí Halcyon không thể quan sát, nhóm Reginleif này đã bắn móc neo dây cáp lên gần sân thượng rồi thu dây lại, vẽ thành một đường vòng cung để leo lên đỉnh. Đó chính là các trung đội Quarrel và Archer được trang bị cấu hình lựu pháo hỗ trợ hỏa lực."
     },
     {
       "type": "narration",
-      "text": "Reginleif vốn được thiết kế để tác chiến trên chiến trường Liên bang, ở những địa hình rừng rậm hoặc đô thị. Hầu hết các vũ khí cơ động khác đều chật vật trên mặt đất đô thị. Lớp giáp dày cùng tháp pháo hạng nặng cỡ nòng lớn khiến chúng xoay trở vô cùng khó khăn. Trái lại, Reginleif lại cực kỳ xuất sắc trong tác chiến không gian ba chiều khi tận dụng các tòa nhà cao tầng làm điểm tựa."
+      "text": "Reginleif vốn được thiết kế để tác chiến trên chiến trường Liên bang, ở những địa hình rừng rậm hoặc đô thị. Hầu hết các vũ khí cơ động khác đều chật vật trên mặt đất đô thị; lớp giáp dày cùng tháp pháo hạng nặng cỡ nòng lớn khiến chúng xoay trở vô cùng khó khăn. Trái lại, Reginleif lại cực kỳ xuất sắc trong tác chiến không gian ba chiều khi tận dụng các tòa nhà cao tầng làm điểm tựa."
     },
     {
       "type": "narration",
@@ -1549,7 +1549,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Bọn tao cố tình bò rạp dưới đất để dụ mắt mày nhìn xuống đấy. Nằm trong kế hoạch cả rồi, và mày đã cắn câu trọn vẹn!”"
+      "text": "“Bọn tao cố tình bò rạp dưới đất để dụ mày nhìn xuống đấy. Nằm trong tính toán cả rồi, và mày đã cắn câu ngon ơ!”"
     },
     {
       "type": "narration",
@@ -1557,7 +1557,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Năm phi đội đang lao tới tận dụng thời cơ sự chú ý của Halcyon bị phân tán, lập tức đổi loại đạn và đồng loạt khai hỏa. Cơn mưa đạn nổ mạnh chui tọt vào khe hở 800 mm giữa một cặp thanh ray rồi kích nổ theo kíp hẹn giờ. Đây chính là chiến thuật mà Theo từng dùng trong trận đánh Noctiluca để ngăn nó bắn. Hồi đó, một viên đạn HEAT đã *tình cờ* phát nổ khi chạm vào thanh ray. Nhưng lần này, các phi đội chủ động dùng đạn nổ mạnh có bán kính sát thương lớn hơn cùng kíp nổ hẹn giờ để kích nổ ngay bên trong nòng pháo. Bằng cách ngắm thẳng vào giữa hai thanh ray ở cự ly gần, họ đã tái hiện lại kết quả tương tự."
+      "text": "Năm phi đội đang lao tới tận dụng thời cơ sự chú ý của Halcyon bị phân tán, lập tức đổi loại đạn và đồng loạt khai hỏa. Cơn mưa đạn nổ mạnh chui tọt vào khe hở 800 mm giữa một cặp thanh ray rồi kích nổ theo kíp hẹn giờ. Đây chính là chiến thuật mà Theo từng dùng trong trận đánh Noctiluca để ngăn nó bắn. Hồi đó, một viên đạn HEAT đã *tình cờ* phát nổ khi chạm vào thanh ray. Nhưng lần này, các phi đội chủ động dùng đạn nổ mạnh lắp kíp nổ hẹn giờ để kích nổ ngay bên trong nòng pháo. Bằng cách ngắm thẳng vào giữa hai thanh ray ở cự ly gần, họ đã tái hiện lại kết quả tương tự."
     },
     {
       "type": "narration",
@@ -1569,7 +1569,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Họ đã lao thẳng vào điểm mù của pháo điện từ. Với nòng pháo dài tới ba mươi mét, chúng hoàn toàn không thể bắn ở cự ly này. Bắn móc dây cáp để thoăn thoắt leo lên các tòa nhà bên cạnh rồi đạp mạnh vào sườn Halcyon, những bóng hình trắng ngà nhanh chóng áp sát năm tháp pháo. Khi kẻ địch khổng lồ giậm chân rung chuyển dữ dội hòng hất văng họ xuống, họ kích hoạt ba trong số bốn búa đóng cọc, găm phập vào lớp giáp của Halcyon để bám chặt lấy."
+      "text": "Họ đã lao thẳng vào điểm mù của pháo điện từ. Với nòng pháo dài tới ba mươi mét, chúng hoàn toàn không thể bắn ở cự ly này. Bắn móc neo dây cáp để thoăn thoắt leo lên các tòa nhà bên cạnh rồi đạp mạnh vào sườn Halcyon, những bóng hình trắng ngà nhanh chóng áp sát năm tháp pháo. Khi kẻ địch khổng lồ giậm chân rung chuyển dữ dội hòng hất văng họ xuống, họ kích hoạt ba trong số bốn cọc đóng xuyên giáp điện từ, găm phập vào lớp giáp của Halcyon để bám chặt lấy."
     },
     {
       "type": "narration",
@@ -1589,7 +1589,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Họ chuyển đổi lựa chọn vũ khí sang trang bị chính ở chân phải trước: khẩu súng đóng cọc xuyên giáp 57 mm. Trong bốn chiếc búa đóng cọc ở cả bốn chân, họ đã cố tình giữ lại một chiếc chưa dùng khi leo lên."
+      "text": "Họ chuyển đổi lựa chọn vũ khí sang trang bị chính ở chân phải trước: cọc đóng xuyên giáp điện từ 57 mm. Trong bốn chiếc cọc đóng xuyên giáp ở cả bốn chân, họ đã cố tình giữ lại một chiếc chưa dùng khi leo lên."
     },
     {
       "type": "narration",
@@ -1597,15 +1597,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khai hỏa. Búa đóng cọc ở chân phải trước kích hoạt. Và ngay khoảnh khắc búa đóng cọc phóng ra, *lưỡi dao cao tần* được gắn cố định ở mặt ngoài hộp súng đóng cọc, chĩa xuống dưới, lập tức bị bu-lông nổ bắn văng khỏi giá. Nó trượt theo một dây dẫn nối liền với vỏ bọc. Đầu lưỡi dao lướt thẳng xuống bề mặt giáp tháp pháo."
+      "text": "Khai hỏa. Cọc đóng xuyên giáp ở chân phải trước kích hoạt. Và ngay khoảnh khắc thanh cọc phóng ra, *lưỡi dao cao tần* gắn cố định ở mặt ngoài hộp phóng cọc, chĩa xuống dưới, lập tức bị bu-lông nổ bắn văng khỏi giá. Nó trượt theo một dây dẫn nối liền với vỏ bọc; đầu lưỡi dao lướt thẳng xuống bề mặt giáp tháp pháo."
     },
     {
       "type": "narration",
-      "text": "Lưỡi dao cao tần đỏ rực lún ngập vào lớp giáp dày như cắt qua nước. Nó xẻ toạc đường vào trong, và chẳng cần chờ xác nhận thiệt hại, đám Reginleif vứt bỏ luôn cả lưỡi dao lẫn búa đóng cọc. Đúng khoảnh khắc những cỗ Reginleif bật nhảy ra xa, đám dây cáp từ sau màn chắn vụ nổ phóng vút tới, quất mạnh vào tháp pháo. Ngay cả dưới sức va đập ấy, những lưỡi dao đã găm quá sâu nên không thể bị đánh bật ra."
+      "text": "Lưỡi dao cao tần đỏ rực lún ngập vào lớp giáp dày như cắt qua nước. Nó xẻ toạc đường vào trong, và chẳng cần chờ xác nhận thiệt hại, đám Reginleif vứt bỏ luôn cả lưỡi dao lẫn thanh cọc. Đúng khoảnh khắc những cỗ Reginleif bật nhảy ra xa, đám dây cáp từ sau màn chắn vụ nổ phóng vút tới, quất mạnh vào tháp pháo. Ngay cả dưới sức va đập ấy, những lưỡi dao đã găm quá sâu nên không thể bị đánh bật ra."
     },
     {
       "type": "narration",
-      "text": "Trong khi đó, bản thân các búa đóng cọc bị bung ra như thể bị hất văng, và vì không còn gì giữ cố định, các thanh cọc bị bẻ ngoặt sang một bên. Trông chẳng khác nào loại lao pilum mà binh lính của một đế chế cổ đại từng dùng để vô hiệu hóa khiên của quân địch. Các thanh cọc uốn cong hệt như ngọn lao pilum, dồn áp lực lên phần chuôi đang giữ lưỡi dao cao tần và ép nó lún sâu hơn nữa vào lớp giáp tháp pháo… Dẫu vậy, đây lại là hiệu ứng ngoài dự kiến của các Processor."
+      "text": "Trong khi đó, bản thân các thanh cọc bị bung ra như thể bị hất văng, và vì không còn gì giữ cố định, chúng bị bẻ ngoặt sang một bên. Trông chẳng khác nào loại lao pilum mà binh lính của một đế chế cổ đại từng dùng để vô hiệu hóa khiên của quân địch. Các thanh cọc uốn cong hệt như ngọn lao pilum, dồn áp lực lên phần chuôi đang giữ lưỡi dao cao tần và ép nó lún sâu hơn nữa vào lớp giáp tháp pháo… Dẫu vậy, đây lại là hiệu ứng ngoài dự kiến của các Processor."
     },
     {
       "type": "dialogue",
@@ -1621,7 +1621,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một lần nữa, các cỗ Reginleif lại khóa chặt nòng pháo 88 mm vào các tháp pháo. Tất cả bọn họ, từ những người vừa bật nhảy ra xa, những người dùng móc dây cáp leo lên thân Halcyon, cho đến những người bám trụ dưới mặt đất làm nhiệm vụ yểm trợ."
+      "text": "Một lần nữa, các cỗ Reginleif lại khóa chặt nòng pháo 88 mm vào các tháp pháo. Tất cả bọn họ—từ những người vừa bật nhảy ra xa, những người dùng móc neo dây cáp leo lên thân Halcyon, cho đến những người bám trụ dưới mặt đất làm nhiệm vụ yểm trợ."
     },
     {
       "type": "narration",
@@ -1633,15 +1633,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vung lưỡi dao cao tần gắn trên tay kẹp, cậu chém phập vào lớp mai dày cộp của con quái vật. Khoảnh khắc tiếp theo, cỗ Anna Maria của Olivia cũng leo lên, giáng ngọn thương cao tần xuống hai vết nứt vừa được khắc trên giáp Halcyon với độ chính xác chết người. Để chắc ăn kế hoạch thành công mỹ mãn, Shin thu một chiếc cọc ở chân trước lại rồi đâm xuống lần nữa, kích hoạt búa."
+      "text": "Vung dao cao tần gắn trên tay kẹp, cậu chém phập vào lớp mai dày cộp của con quái vật. Khoảnh khắc tiếp theo, cỗ Anna Maria của Olivia cũng leo lên, giáng ngọn thương cao tần xuống hai vết nứt vừa được khắc trên giáp Halcyon với độ chính xác chết người. Để chắc ăn kế hoạch thành công mỹ mãn, Shin thu một chiếc cọc đóng xuyên giáp ở chân trước lại rồi đâm xuống lần nữa, kích hoạt phóng cọc."
     },
     {
       "type": "narration",
-      "text": "Lớp giáp biến dạng thành hình tam giác méo mó rồi sụp hẳn vào trong. Ngay khi hai cỗ máy của họ bật nhảy ra nhường chỗ, Wehrwolf của Raiden và Bandersnatch của Claude lập tức nã pháo tự động vào cái lỗ. Những viên đạn vạch đường vốn dùng để xác nhận quỹ đạo đạn để lại vệt sáng rực khi xé gió lao đi, thoáng rọi sáng khoảng không tối tăm bên trong cấu trúc nội tại của Halcyon."
+      "text": "Lớp giáp biến dạng thành hình tam giác méo mó rồi sụp hẳn vào trong. Ngay khi hai cỗ máy của họ bật nhảy ra nhường chỗ, Wehrwolf của Raiden và Bandersnatch của Claude lập tức nã pháo tự động vào cái lỗ. Những viên đạn vạch đường—vốn dùng để xác nhận quỹ đạo đạn—để lại vệt sáng rực khi xé gió lao đi, thoáng rọi sáng khoảng không tối tăm bên trong cấu trúc nội tại của Halcyon."
     },
     {
       "type": "narration",
-      "text": "Ngay bên dưới năm khẩu pháo điện từ sừng sững một khối kiến trúc trông như tòa tháp khổng lồ. Đó là kho đạn, giống hệt thứ mà khẩu pháo 40 cm của Stella Maris từng sử dụng. Đi kèm với nó là một lò tái chế cỡ lớn, chuyên nuốt chửng xác máy móc và mảnh vỡ để tái sử dụng. Bên trong còn có bể nuôi cấy chứa đầy chất lỏng màu bạc—Vi máy Lỏng—cùng một bồn chứa dự trữ."
+      "text": "Ngay bên dưới năm khẩu pháo điện từ sừng sững một khối kiến trúc trông như tòa tháp khổng lồ. Đó là kho đạn, giống hệt thứ mà khẩu pháo 40 cm của Stella Maris từng sử dụng. Đi kèm với nó là một lò tái chế cỡ lớn, chuyên nuốt chửng xác máy móc và mảnh vỡ để tái sử dụng. Bên trong còn có bể nuôi cấy chứa đầy chất lỏng màu bạc—Vi máy lỏng—cùng một bồn chứa dự trữ."
     },
     {
       "type": "narration",
@@ -1657,7 +1657,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khác với Weisel vốn ẩn sâu trong lãnh thổ Legion và không được chế tạo để chiến đấu, Halcyon là một đơn vị Legion sinh ra cho chiến tranh. Và với kích thước đồ sộ như vậy, việc phân tách bộ xử lý trung tâm giúp tăng cường khả năng dự phòng. Halcyon có khả năng tự sản xuất Vi máy Lỏng, nên ngay cả khi bộ xử lý trung tâm chịu tổn thương, nó vẫn có thể tự sửa chữa ngay tại chỗ. Hơn nữa, pháo tăng và Lựu pháo của Reginleif tương đối yếu, nên dù về lý thuyết chúng có thể phá hủy mạng lưới thần kinh kia, việc thực hiện trên thực tế sẽ vô cùng gian nan."
+      "text": "Khác với Weisel vốn ẩn sâu trong lãnh thổ Legion và không được chế tạo để chiến đấu, Halcyon là một đơn vị Legion sinh ra cho chiến tranh. Và với kích thước đồ sộ như vậy, việc phân tách bộ xử lý trung tâm giúp tăng cường khả năng dự phòng. Halcyon có khả năng tự sản xuất Vi máy lỏng, nên ngay cả khi bộ xử lý trung tâm chịu tổn thương, nó vẫn có thể tự sửa chữa ngay tại chỗ. Hơn nữa, pháo tăng và lựu pháo của Reginleif tương đối yếu, nên dù về lý thuyết chúng có thể phá hủy mạng lưới thần kinh kia, việc thực hiện trên thực tế sẽ vô cùng gian nan."
     },
     {
       "type": "narration",
@@ -1673,11 +1673,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Để chuẩn bị cho màn dội bom vào các khẩu pháo điện từ, các Reginleif đã chuyển sang đạn nổ lõm HEAT. Luồng kim loại nhiệt độ cao phụt thẳng không thương tiếc vào những vết cào do dao đóng cọc để lại, thiêu đốt đám Vi máy Lỏng cấu thành nên lõi điều khiển của các tháp pháo khổng lồ."
+      "text": "Để chuẩn bị cho màn dội bom vào các khẩu pháo điện từ, các Reginleif đã chuyển sang đạn nổ lõm HEAT. Luồng kim loại nhiệt độ cao phụt thẳng không thương tiếc vào những vết rạch do dao cao tần để lại, thiêu đốt đám Vi máy lỏng cấu thành nên lõi điều khiển của các tháp pháo khổng lồ."
     },
     {
       "type": "narration",
-      "text": "Shiden trông thấy những cánh bướm kim loại bay vút lên từ một trong các khẩu pháo, khẩu Johanna. Cô từng thấy cảnh này rồi, ngay cả trong trận đánh Noctiluca; đó là cảnh tượng lõi điều khiển tháo chạy hòng thoát khỏi ngọn lửa hủy diệt. Đám Vi máy Lỏng đã hóa thành một đàn bướm bạc vô số kể."
+      "text": "Shiden trông thấy những cánh bướm kim loại bay vút lên từ một trong các khẩu pháo, khẩu Johanna. Cô từng thấy cảnh này rồi, ngay cả trong trận đánh Noctiluca; đó là cảnh tượng lõi điều khiển tháo chạy hòng thoát khỏi ngọn lửa hủy diệt. Đám Vi máy lỏng đã hóa thành một đàn bướm bạc vô số kể."
     },
     {
       "type": "narration",
@@ -1725,7 +1725,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khi Cyclops rơi xuống, Shiden nhìn về phía trước và nhận ra danh tính kẻ vừa bắn viên đạn HEAT kia. Cỗ máy duy nhất mang lớp giáp màu nâu trong đơn vị không vận, mang dáng dấp loài thú bốn chân—một cỗ Stollenwurm. Anna Maria của Olivia. Nhờ năng lực nhìn trước tương lai trong thoáng chốc, cậu ta đã lường trước được tình cảnh hiểm nghèo của Shiden."
+      "text": "Khi Cyclops rơi xuống, Shiden nhìn về phía trước và nhận ra danh tính kẻ vừa bắn viên đạn HEAT kia. Cỗ máy duy nhất mang lớp giáp màu nâu trong đơn vị không vận, mang dáng dấp loài thú bốn chân—một cỗ Mk. 6 Stollenwurm. Anna Maria của Olivia. Nhờ năng lực nhìn trước tương lai trong thoáng chốc, cậu ta đã lường trước được tình cảnh hiểm nghèo của Shiden."
     },
     {
       "type": "narration",
@@ -1801,7 +1801,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Chẳng bao lâu sau, nhiệt độ cực cao của ngọn lửa đã vượt quá ngưỡng chịu đựng của các bộ tản nhiệt khổng lồ trên Halcyon. Ngay cả hai mươi cánh tản nhiệt của các khẩu pháo điện từ cũng không kịp thoát nhiệt. Toàn bộ các bộ phận của Halcyon, từ các khối năng lượng nhiệt độ cao, tới các khẩu pháo điện từ cùng hệ thống nạp đạn, và cuối cùng là cả các lõi điều khiển phân tán bên trong đều bắt đầu quá nhiệt."
+      "text": "Chẳng bao lâu sau, nhiệt độ cực cao của ngọn lửa đã vượt quá ngưỡng chịu đựng của các bộ tản nhiệt khổng lồ trên Halcyon. Ngay cả hai mươi cánh tản nhiệt của các khẩu pháo điện từ cũng không kịp thoát nhiệt. Toàn bộ các bộ phận của Halcyon—từ các khối năng lượng nhiệt độ cao, tới các khẩu pháo điện từ cùng hệ thống nạp đạn, và cuối cùng là cả các lõi điều khiển phân tán bên trong—đều bắt đầu quá nhiệt."
     },
     {
       "type": "narration",
@@ -1837,7 +1837,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhiều người Tám Sáu khác cũng chung cảnh ngộ ấy. Nhưng Shiden vẫn luôn nghĩ bằng cách nào đó rồi mình cũng sẽ xoay xở được thôi. Chỉ cần cô còn có Shana và các thành viên phi đội Brísingamen, những người đã cùng cô đi qua Khu 86 và hơn thế nữa, cô sẽ tìm ra cách để bước tiếp."
+      "text": "Nhiều người Khu 86 khác cũng chung cảnh ngộ ấy. Nhưng Shiden vẫn luôn nghĩ bằng cách nào đó rồi mình cũng sẽ xoay xở được thôi. Chỉ cần cô còn có Shana và các thành viên phi đội Brísingamen—những người đã cùng cô đi qua Khu 86 và hơn thế nữa—cô sẽ tìm ra cách để bước tiếp."
     },
     {
       "type": "narration",
@@ -1849,11 +1849,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Giọng Shin văng vẳng trong ký ức cô. Cậu đã nói câu đó tại căn cứ màu xám ngọc trai xa lạ của Thánh Quốc. Một nơi dù là cơ sở quân sự nhưng lại mang thứ mùi vô trùng, như thể cự tuyệt mùi hôi hám kim loại bẩn thỉu của quân đội. Khoảnh khắc ấy, Tử Thần thực sự đã nhìn thấu tâm can Shiden, cũng như thứ ước muốn bệnh hoạn mà cô luôn che giấu."
+      "text": "Giọng Shin văng vẳng trong ký ức cô. Cậu đã nói câu đó tại căn cứ màu xám ngọc trai xa lạ của Thánh Quốc—một nơi dù là cơ sở quân sự nhưng lại mang thứ mùi vô trùng, như thể cự tuyệt mùi hôi hám kim loại bẩn thỉu của quân đội. Khoảnh khắc ấy, Tử Thần thực sự đã nhìn thấu tâm can Shiden, cũng như thứ ước muốn bệnh hoạn mà cô luôn che giấu."
     },
     {
       "type": "narration",
-      "text": "Cậu là kẻ từng ôm ấp chính khát khao đó. Kẻ từng đánh mất mục đích sống chỉ để thỏa mãn thứ ước muốn kia. Vậy nên khi thấy Shiden cũng khao khát sự hủy diệt giống hệt mình… cậu thấy bực bội. Bực đến mức muốn lôi xềnh xệch cô ra khỏi bờ vực cái chết, mặc cho cô có giãy giụa gào thét suốt dọc đường."
+      "text": "Cậu là kẻ từng ôm ấp chính khát khao đó, kẻ từng đánh mất mục đích sống chỉ để thỏa mãn thứ ước muốn kia. Vậy nên khi thấy Shiden cũng khao khát sự hủy diệt giống hệt mình… cậu thấy bực bội. Bực đến mức muốn lôi xềnh xệch cô ra khỏi bờ vực cái chết, mặc cho cô có giãy giụa gào thét suốt dọc đường."
     },
     {
       "type": "thought",
@@ -1869,7 +1869,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Và thế là cô hỏi. Hỏi một người đang ở ngay bên cạnh nhưng không phải dân Tám Sáu. Một người lớn tuổi hơn, người sẽ không cười nhạo hay tỏ ra lúng túng mà sẽ trả lời câu hỏi của cô."
+      "text": "Và thế là cô hỏi. Hỏi một người đang ở ngay bên cạnh nhưng không phải dân Khu 86—một người lớn tuổi hơn, người sẽ không cười nhạo hay tỏ ra lúng túng mà sẽ trả lời câu hỏi của cô."
     },
     {
       "type": "dialogue",
@@ -1881,7 +1881,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đó là một cuộc Cộng hưởng Para-RAID cá nhân, điều vốn bị coi là không phù hợp ngay giữa chiến dịch. Nhưng thay vì quở trách cô, Olivia chỉ khẽ nhíu mày. Cái cách cô gái bộc trực này cất tiếng hỏi, như thể đang khẩn cầu sự giúp đỡ từ cậu, khiến Olivia nhận ra cô thực chất vẫn chỉ là một thiếu nữ mới lớn."
+      "text": "Đó là một kết nối Cộng hưởng riêng tư qua Para-RAID, điều vốn bị coi là không phù hợp ngay giữa chiến dịch. Nhưng thay vì quở trách cô, Olivia chỉ khẽ nhíu mày. Cái cách cô gái bộc trực này cất tiếng hỏi, như thể đang khẩn cầu sự giúp đỡ từ cậu, khiến Olivia nhận ra cô thực chất vẫn chỉ là một thiếu nữ mới lớn."
     },
     {
       "type": "radio",
@@ -1933,7 +1933,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi cần phải dâng hoa và khóc cho cô ấy cho tử tế đàng hoàng, vào mỗi dịp sinh nhật và mỗi ngày giỗ. Hằng năm, cho tới khi tôi nhắm mắt xuôi tay… Vậy nên tôi chưa thể chết được. Chưa thể, cho tới khi tôi làm được điều đó.”"
+      "text": "“Tôi cần phải dâng hoa và khóc cho cô ấy cho tử tế đàng hoàng, vào mỗi dịp sinh nhật lẫn ngày giỗ của cô. Hằng năm, cho tới khi tôi nhắm mắt xuôi tay… Vậy nên tôi chưa thể chết được. Chưa thể, cho tới khi tôi làm được điều đó.”"
     },
     {
       "type": "narration",
@@ -1961,7 +1961,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Chỉ bấy nhiêu liệu có đủ không? Shin cũng chẳng thể tha thứ cho bản thân chỉ với từng ấy, và đó là lý do cậu từng đứng chết trân tại chỗ khi cô trông thấy cậu trên chiến trường một năm trước. Khi cậu từng ước mình có thể tan biến vào chính chiến trường đã nuốt chửng người mà cậu hằng trân quý."
+      "text": "Chỉ bấy nhiêu liệu có đủ không? Shin cũng chẳng thể tha thứ cho bản thân chỉ với từng ấy, và đó là lý do cậu từng đứng chết trân tại chỗ khi cô trông thấy cậu trên chiến trường một năm trước—khi cậu từng ước mình có thể tan biến vào chính chiến trường đã nuốt chửng người mà cậu hằng trân quý."
     },
     {
       "type": "image",
@@ -2011,7 +2011,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đây là giai đoạn đầu tiên trong kế hoạch tiêu diệt Halcyon của họ. Nhiệm vụ của đơn vị không vận. Bẻ gãy đôi chân của Halcyon và nghiền nát nanh vuốt của nó—những khẩu pháo điện từ—trước khi lá bài tẩy của nhân loại, Trauerschwan, kịp vào vị trí khai hỏa."
+      "text": "Đây là giai đoạn đầu tiên trong kế hoạch tiêu diệt Halcyon của họ. Nhiệm vụ của đơn vị không vận: bẻ gãy đôi chân của Halcyon và nghiền nát nanh vuốt của nó—những khẩu pháo điện từ—trước khi lá bài tẩy của nhân loại, Trauerschwan, kịp vào vị trí khai hỏa."
     },
     {
       "type": "narration",

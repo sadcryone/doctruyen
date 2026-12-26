@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Với hàng loạt chân dài lênh khênh, nó lội qua từng con sóng vỗ bờ và những bãi đá cuội lởm chởm ven biển, nhưng lỗ thủng hoác nơi mạn sườn đã làm sứt mẻ vẻ uy nghi áp đảo ấy. Hai tháp pháo 800 mm bị thổi bay nòng, còn hai cặp cánh bạc cũng cháy sém tả tơi."
+      "text": "Với hàng loạt chân dài lênh khênh, nó lội qua từng con sóng vỗ bờ và những bãi đá cuội lởm chởm ven biển, nhưng lỗ thủng hoác nơi mạn sườn đã làm sứt mẻ vẻ uy nghi áp đảo ấy. Hai tháp pháo 800mm bị thổi bay nòng, còn hai cặp cánh bạc cũng cháy sém tả tơi."
     },
     {
       "type": "paragraph",
@@ -25,7 +25,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Nó bước những bước xiêu vẹo trên mặt đất, để lại những dấu chân lệch lạc phía sau, trước khi đôi chân cuối cùng khuỵu xuống, khiến cả thân xác đổ rầm sang một bên."
+      "text": "Nó bước từng bước xiêu vẹo trên mặt đất, để lại hàng dấu chân lệch lạc phía sau, rồi đôi chân cuối cùng cũng khuỵu xuống, khiến cả thân xác đồ sộ đổ rầm sang một bên."
     },
     {
       "type": "telepathy",
@@ -53,7 +53,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Ngay sau đó, một câu hỏi truyền tới qua làn sóng vô tuyến bằng thứ ngôn ngữ máy móc của Legion. Đó là bức điện đã được mã hóa nhiều tầng lớp—thứ thông điệp mà nhân loại chẳng bao giờ chạm tới được. Phía bên kia bức màn tro bụi, một bóng đen khổng lồ cỡ cả một tòa thành thị khẽ lay động, to lớn đến mức biến cả chiến hạm đổ bộ cao ba trăm mét thành kẻ tí hon. Và bóng đen ấy cũng khẽ cựa mình cùng tiếng lạo xạo rợn người tựa tiếng xương khô va chạm đặc trưng của Legion."
+      "text": "Ngay sau đó, một câu hỏi truyền tới qua sóng vô tuyến bằng thứ ngôn ngữ máy móc của Legion. Đó là bức điện đã được mã hóa nhiều tầng lớp—thứ thông điệp mà nhân loại chẳng bao giờ chạm tới được. Phía bên kia màn tro bụi, một bóng đen khổng lồ lớn ngang cả một đô thị khẽ lay động, đồ sộ đến mức biến chiến hạm đổ bộ cao ba trăm mét kia thành kẻ tí hon. Bóng đen ấy cựa mình, phát ra tiếng lạo xạo rợn người tựa xương khô va chạm đặc trưng của Legion."
     },
     {
       "type": "telepathy",

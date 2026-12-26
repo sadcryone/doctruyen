@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Lần này, chúng ta bước vào phần truyện về Thánh Quốc. Như các bạn hẳn cũng đoán ra, tộc Teshat bắt nguồn từ cùng một nguồn cảm hứng với các Eighty-Six. Ban đầu tôi định viết họ vào một bộ tiểu thuyết khác cơ, nhưng cuối cùng lại lôi tuột vào *86* luôn."
+      "text": "Lần này, chúng ta bước vào phần truyện về Thánh Quốc. Như các bạn hẳn cũng đoán ra, tầng lớp Teshat bắt nguồn từ cùng một nguồn cảm hứng với các Eighty-Six. Ban đầu tôi định viết họ vào một bộ tiểu thuyết khác cơ, nhưng cuối cùng lại lôi tuột vào *86* luôn."
     },
     {
       "type": "paragraph",
@@ -93,7 +93,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Gửi tới Đạo diễn Ishii. Cách anh khắc họa Kurena dễ thương quá mức cho phép luôn. Gần như tôi viết cả Tập 9 này vì ghen tị với độ đáng yêu mà anh thổi hồn cho cô bé đấy!"
+      "text": "Gửi tới Đạo diễn Ishii. Cách anh khắc họa Kurena dễ thương quá mức cho phép luôn. Gần như tôi viết cả Tập 9 này vì ghen tị với độ đáng yêu mà anh thổi hồn cho cô nàng đấy!"
     },
     {
       "type": "paragraph",

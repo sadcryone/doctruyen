@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Chẳng còn thấy bóng dáng Ký hiệu Cá nhân Laughing Fox đâu nữa."
+      "text": "Chẳng còn thấy bóng dáng Dấu ấn Cá nhân Laughing Fox đâu nữa."
     },
     {
       "type": "thought",
@@ -33,7 +33,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Có lẽ nhờ vậy mà nhà chứa này không hề vương mùi bụi bặm hay mùi kim loại khét lẹt thường thấy, trái lại còn toát lên bầu không khí thanh khiết, trang nghiêm như một thánh đường. Nơi đây chẳng mang lấy một chút hơi hướng của căn cứ quân sự. Từ tường, sàn nhà cho đến trần vòm đều được chế tác từ vật liệu màu xám ngọc trai có độ bóng ánh lên dìu dịu."
+      "text": "Có lẽ nhờ vậy mà nhà chứa này không hề vương mùi bụi bặm hay mùi kim loại khét lẹt thường thấy, trái lại còn toát lên bầu không khí thanh khiết, trang nghiêm như một thánh đường. Nơi đây chẳng hề có chút hơi hướng nào của một căn cứ quân sự. Từ tường, sàn nhà cho đến trần vòm đều được chế tác từ vật liệu màu xám ngọc trai có độ bóng ánh lên dìu dịu."
     },
     {
       "type": "narration",
@@ -57,7 +57,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khắp chiều dài và chiều rộng của mái vòm hình elip được trang trí bằng những đường nét tựa như gân lá bằng bạc, còn phần trần làm từ kính mờ. Sàn và tường đánh bóng loáng như gương, phủ sắc xám ngọc trai lấp lánh tựa dải cầu vồng vỡ vụn."
+      "text": "Khắp mái vòm hình elip được trang trí bằng những đường nét ánh bạc tựa gân lá, còn phần trần làm từ kính mờ. Sàn và tường đánh bóng loáng như gương, phủ sắc xám ngọc trai lấp lánh tựa dải cầu vồng vỡ vụn."
     },
     {
       "type": "narration",
@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đành rằng cấp bậc của cô không cao bằng Vika, người nắm quyền chỉ huy toàn bộ lục quân mẫu quốc—vốn gồm nhiều quân đoàn gộp lại. Nhưng Liên hiệp Quốc là một nền quân chủ chuyên chế nơi quốc vương nắm quyền tối cao trong quân đội, và Vika là hoàng tử. Việc hoàng tử được giao phó một phần binh quyền của đức vua là lẽ đương nhiên."
+      "text": "Đành rằng cấp bậc của cô không cao bằng Vika, người nắm quyền chỉ huy toàn bộ lục quân mẫu quốc—vốn gồm nhiều quân đoàn gộp lại. Nhưng Liên hiệp Vương quốc là một nền quân chủ chuyên chế nơi quốc vương nắm quyền tối cao trong quân đội, và Vika là hoàng tử. Việc hoàng tử được giao phó một phần binh quyền của đức vua là lẽ đương nhiên."
     },
     {
       "type": "dialogue",
@@ -213,7 +213,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Không giống Liên bang, Cộng hòa, Đồng minh và Liên hiệp Quốc vốn dùng chung một ngôn ngữ với các phương ngữ khác nhau, ngôn ngữ của Thánh Quốc và các nước cực tây mang đến cho người nói một ngữ điệu rất đặc thù. Vì thế, Shin và các sĩ quan Liên bang gặp không ít chật vật khi phát âm từ vựng của họ."
+      "text": "Không giống Liên bang, Cộng hòa, Đồng minh và Liên hiệp Vương quốc vốn dùng chung một ngôn ngữ với các phương ngữ khác nhau, ngôn ngữ của Thánh Quốc và các nước cực tây mang đến cho người nói một ngữ điệu rất đặc thù. Vì thế, Shin và các sĩ quan Liên bang gặp không ít chật vật khi phát âm từ vựng của họ."
     },
     {
       "type": "narration",
@@ -373,7 +373,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đó là hình ảnh chuẩn mực của sự tôn thờ; của lòng cuồng tín; của… đức tin."
+      "text": "Đó là hiện thân chuẩn mực của sự tôn thờ, của lòng cuồng tín… của đức tin."
     },
     {
       "type": "narration",
@@ -457,7 +457,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Cũng bởi họ biết rằng ai ai cũng yêu quý em đến thế. Sau cùng thì, bọn em đều đã mất đi gia đình của mình… Tất cả bọn em đều như vậy.”"
+      "text": "“Cũng bởi họ biết rằng ai ai cũng yêu quý em đến thế. Vả lại, bọn em đều đã mất đi gia đình của mình… Tất cả bọn em đều như vậy.”"
     },
     {
       "type": "scene-break",
@@ -529,7 +529,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Đúng là số ta bị nguyền phải kè kè bên một ông anh trai bảo bọc thái quá mà… Thôi được rồi. Xét cho cùng, ngươi cũng chẳng đời nào cho phép bản thân hành xử như lũ người Cộng hòa kia.”"
+      "text": "“Đúng là số ta bị nguyền phải kè kè bên một ông anh trai bảo bọc thái quá mà… Thôi được rồi. Vả lại, ngươi cũng chẳng đời nào cho phép bản thân hành xử như lũ người Cộng hòa kia.”"
     },
     {
       "type": "narration",
@@ -545,7 +545,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Thiết kế của con Halcyon lấy cảm hứng từ cả Weisel lẫn Noctiluca—và kích thước của nó cũng khổng lồ tương xứng. Khẩu pháo 88 mm của Reginleif chẳng thể hy vọng gây nổi thương tổn nào đáng kể cho nó. Thậm chí pháo 120 mm của Vánagandr hay pháo 125 mm của Barushka Matushka cũng không đủ hỏa lực để tiêu diệt nó."
+      "text": "Thiết kế của con Halcyon lấy cảm hứng từ cả Weisel lẫn Noctiluca—và kích thước của nó cũng khổng lồ tương xứng. Khẩu pháo 88 mm của Reginleif chẳng thể nào gây nổi thương tổn đáng kể cho nó. Thậm chí pháo 120 mm của Vánagandr hay pháo 125 mm của Barushka Matushka cũng không đủ hỏa lực để tiêu diệt nó."
     },
     {
       "type": "narration",
@@ -589,23 +589,23 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đó là chất giọng lanh lảnh… của một bé gái. Frederica vô thức đưa mắt nhìn về phía chủ nhân giọng nói—kẻ có chỏm tóc vừa lọt vào tầm mắt cô bé. Nhìn xuống thấp hơn một chút, cô bé chạm phải một đôi mắt vàng kim đang trừng trừng nhìn lại mình."
+      "text": "Đó là chất giọng lanh lảnh… nghe non nớt như trẻ con. Frederica vô thức đưa mắt nhìn về phía chủ nhân giọng nói—kẻ có chỏm tóc vừa lọt vào tầm mắt cô bé. Nhìn xuống thấp hơn một chút, cô bé chạm phải một đôi mắt vàng kim đang trừng trừng nhìn lại mình."
     },
     {
       "type": "narration",
-      "text": "Đó là một đứa trẻ chừng mười tuổi. Mái tóc màu đỏ thẫm gần như sắc hoa hồng của cô bé được cuộn thành hai bím tóc rủ xuống hai bên đầu hệt như đôi tai chó. Dẫu đang ở ngay sát tiền tuyến, cô bé vẫn diện một chiếc váy lụa đỏ tươi và đội vương miện nhỏ nạm đá quý đỏ."
+      "text": "Trông đối phương nhỏ thó như một đứa trẻ chừng mười tuổi. Mái tóc màu đỏ thẫm gần như sắc hoa hồng của cô nàng được cuộn thành hai bím tóc rủ xuống hai bên đầu hệt như đôi tai chó. Dẫu đang ở ngay sát tiền tuyến, cô nàng vẫn diện một chiếc váy lụa đỏ tươi và đội vương miện nhỏ nạm đá quý đỏ."
     },
     {
       "type": "narration",
-      "text": "Nói ngắn gọn thì đó là một cô bé *đỏ rực từ đầu tới chân*."
+      "text": "Nói ngắn gọn thì đó là một thiếu nữ *đỏ rực từ đầu tới chân*."
     },
     {
       "type": "narration",
-      "text": "Shin không quen mặt cô bé này, nhưng cậu cũng đã quen với việc nhìn thấy những trường hợp tương tự trong chuyến viễn chinh này; đó là một Linh vật. Nhằm bảo đảm tiêu diệt được con Halcyon và thu thập thông tin tình báo cần thiết, Sư đoàn Thiết giáp số 1 của Shin được tăng viện thêm một đơn vị khác từ Liên bang."
+      "text": "Shin không quen mặt cô nàng này, nhưng cậu cũng đã quen với việc nhìn thấy những trường hợp tương tự trong chuyến viễn chinh này; đó là một Linh vật. Nhằm bảo đảm tiêu diệt được con Halcyon và thu thập thông tin tình báo cần thiết, Sư đoàn Thiết giáp số 1 của Shin được tăng viện thêm một đơn vị khác từ Liên bang."
     },
     {
       "type": "narration",
-      "text": "Chính Shin cũng bước chân ra chiến trường vào tầm tuổi cô bé này hiện giờ, và cậu cũng đã quen mắt với sự hiện diện của Frederica tại đây. Thế nhưng giữa những Linh vật của quân đội Liên bang, các Sirin của Liên hiệp Quốc, cùng cô tư lệnh quân đoàn nhỏ tuổi của Thánh Quốc, cảnh tượng những bé gái xuất hiện trên chiến trường đang trở nên quá đỗi bình thường. Dù phải mất nhiều thời gian hơn người khác để nhận ra, tình cảnh trớ trêu ấy vẫn hiện rõ mồn một ngay trước mắt cậu."
+      "text": "Chính Shin cũng bước chân ra chiến trường vào tầm tuổi cô gái trẻ này hiện giờ, và cậu cũng đã quen mắt với sự hiện diện của Frederica tại đây. Thế nhưng giữa những Linh vật của quân đội Liên bang, các Sirin của Liên hiệp Vương quốc, cùng cô tư lệnh quân đoàn nhỏ tuổi của Thánh Quốc, cảnh tượng những thiếu nữ và bé gái xuất hiện trên chiến trường đang trở nên quá đỗi bình thường. Dù phải mất nhiều thời gian hơn người khác để nhận ra, tình cảnh trớ trêu ấy vẫn hiện rõ mồn một ngay trước mắt cậu."
     },
     {
       "type": "dialogue",
@@ -613,11 +613,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Á…!” Cô bé Linh vật thốt lên đầy sửng sốt, ngây ngô hết chỗ nói đến bất ngờ."
+      "text": "“Á…!” Nàng Linh vật thốt lên đầy sửng sốt, vẻ ngây ngô đến ngỡ ngàng."
     },
     {
       "type": "narration",
-      "text": "Frederica liền phá lên cười ha hả chẳng chút giữ kẽ (hẳn là để trả đũa câu móc mỉa ban nãy của đối phương), khiến cô bé kia trừng mắt nhìn lại, đuôi mắt xếch ngược lên đầy phẫn uất."
+      "text": "Frederica liền phá lên cười ha hả chẳng chút giữ kẽ (hẳn là để trả đũa câu móc mỉa ban nãy của đối phương), khiến thiếu nữ kia trừng mắt nhìn lại, đuôi mắt xếch ngược lên đầy phẫn uất."
     },
     {
       "type": "image",
@@ -739,7 +739,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Xét cho cùng thì họ là những đồng đội đã cùng nhau sống sót qua chiến trường Khu 86 mà.” Lena mỉm cười đáp, giọng thoáng chút tự hào. “Nhưng về câu hỏi của em… Chị xin lỗi, chị là sĩ quan của Cộng hòa nên không nắm rõ nội tình liên quan đến quân đội Liên bang.”"
+      "text": "“Dẫu sao thì họ là những đồng đội đã cùng nhau sống sót qua chiến trường Khu 86 mà.” Lena mỉm cười đáp, giọng thoáng chút tự hào. “Nhưng về câu hỏi của em… Chị xin lỗi, chị là sĩ quan của Cộng hòa nên không nắm rõ nội tình liên quan đến quân đội Liên bang.”"
     },
     {
       "type": "narration",
@@ -875,7 +875,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Màn cãi vã chí chóe của hai cô bé cứ kéo dài lê thê, khiến Shin khổ sở ra mặt."
+      "text": "Màn cãi vã chí chóe giữa Frederica và nàng Linh vật kia cứ kéo dài lê thê, khiến Shin khổ sở ra mặt."
     },
     {
       "type": "dialogue",
@@ -899,11 +899,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Quyết định chuyện này chẳng liên quan gì đến mình, Raiden chui tọt vào buồng lái chiếc Wehrwolf ngồi yên vị, bỏ mặc Shin kẹt cứng giữa làn đạn đấu khẩu của hai cô bé. Nói chính xác hơn là Frederica đã túm chặt lấy tay áo bộ đồ điều khiển của cậu, cắt đứt mọi đường tẩu thoát."
+      "text": "Quyết định chuyện này chẳng liên quan gì đến mình, Raiden chui tọt vào buồng lái chiếc Wehrwolf ngồi yên vị, bỏ mặc Shin kẹt cứng giữa làn đạn đấu khẩu của hai cô nàng. Nói chính xác hơn là Frederica đã túm chặt lấy tay áo bộ đồ điều khiển của cậu, cắt đứt mọi đường tẩu thoát."
     },
     {
       "type": "dialogue",
-      "text": "“Đủ rồi! Thật đáng xấu hổ!” Cô bé mặc váy dậm chân tức tối, gót giày cao gót gõ lộc cộc xuống sàn. “Núp sau lưng anh trai thế hả? Đồ hèn!”"
+      "text": "“Đủ rồi! Thật đáng xấu hổ!” Thiếu nữ mặc váy dậm chân tức tối, gót giày cao gót gõ lộc cộc xuống sàn. “Núp sau lưng anh trai thế hả? Đồ hèn!”"
     },
     {
       "type": "dialogue",
@@ -931,7 +931,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cả hai cô bé lập tức ngậm bồ hòn làm ngọt. Nhưng dù miệng đã im, cả hai vẫn lườm nhau tóe lửa đầy thù địch, chẳng khác nào hai con mèo con đang chực chờ khè nhau. Shin quay người về phía người vừa ngăn cô bé kia lại."
+      "text": "Cả hai lập tức ngậm bồ hòn làm ngọt. Nhưng dù miệng đã im, họ vẫn lườm nhau tóe lửa đầy thù địch, chẳng khác nào hai con mèo đang chực chờ khè nhau. Shin quay người về phía người vừa ngăn cô nàng kia lại."
     },
     {
       "type": "narration",
@@ -959,7 +959,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trông anh ta trẻ măng, độ chừng hai mươi tuổi. Anh ta có mái tóc đỏ rực cùng đôi mắt đỏ thẫm của tộc Pyrope, giống hệt Frederica và Shin. Cô bé mặc váy liền quay ngoắt lại, sụt sịt chạy ù tới ôm chầm lấy anh ta. Vì anh ta cao hơn cô bé rất nhiều nên phải ngồi xổm xuống mới đón được cái ôm ấy."
+      "text": "Trông anh ta trẻ măng, độ chừng hai mươi tuổi. Anh ta có mái tóc đỏ rực cùng đôi mắt đỏ thẫm của tộc Pyrope, giống hệt Frederica và Shin. Thiếu nữ mặc váy liền quay ngoắt lại, sụt sịt chạy ù tới ôm chầm lấy anh ta. Vì anh ta cao hơn cô khá nhiều nên phải khom người xuống mới đón được cái ôm ấy."
     },
     {
       "type": "dialogue",
@@ -971,7 +971,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô bé được gọi là “Công chúa” phồng má giận dỗi, nhưng anh ta chẳng hề nhượng bộ. Cuối cùng, cô bé đành miễn cưỡng nhún gấu váy hành lễ."
+      "text": "Thiếu nữ được gọi là “Công chúa” phồng má giận dỗi, nhưng anh ta chẳng hề nhượng bộ. Cuối cùng, cô đành miễn cưỡng nhún gấu váy hành lễ."
     },
     {
       "type": "dialogue",
@@ -979,7 +979,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô bé nhấn mạnh họ của Shin, *Nouzen*, bằng một ngữ điệu kỳ lạ. Nhà Brantolote là chủ nhân của Trung đoàn Myrmecoleo và là một gia tộc Pyrope từng đối đầu với nhà Nouzen—vốn là trụ cột của các gia tộc Onyx trong Đế quốc Giad xưa."
+      "text": "Cô nhấn mạnh họ của Shin, *Nouzen*, bằng một ngữ điệu kỳ lạ. Nhà Brantolote là chủ nhân của Trung đoàn Myrmecoleo và là một gia tộc Pyrope từng đối đầu với nhà Nouzen—vốn là trụ cột của các gia tộc Onyx trong Đế quốc Giad xưa."
     },
     {
       "type": "narration",
@@ -1195,7 +1195,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nó đáng lẽ phải là một khẩu pháo điện từ cỡ nòng lớn với tầm bắn xa đến vô lý, ngoại trừ việc nó vẫn chỉ là một nguyên mẫu đang trong giai đoạn phát triển. Sơ tốc đầu nòng đạt hai nghìn ba trăm mét mỗi giây của nó tuy đã vượt qua vận tốc tối đa của lựu pháo thông thường, nhưng vẫn còn kém xa con số tám nghìn mét mỗi giây của con Morpho."
+      "text": "Nó đáng lẽ phải là một khẩu pháo điện từ cỡ nòng lớn với tầm bắn xa đến vô lý, ngoại trừ việc nó vẫn chỉ là một nguyên mẫu đang trong giai đoạn phát triển. Sơ tốc đầu nòng hai nghìn ba trăm mét mỗi giây tuy đã vượt xa lựu pháo thông thường, nhưng vẫn còn kém quá xa con số tám nghìn mét mỗi giây của Morpho."
     },
     {
       "type": "narration",
@@ -1235,7 +1235,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhờ thế, một chiếc Vánagandr có thể chở theo Linh vật—người vốn chẳng thể lái hay bắn pháo—ra thẳng chiến trường bằng cách cho cô bé ngồi vào một trong hai ghế, nhưng..."
+      "text": "Nhờ thế, một chiếc Vánagandr có thể chở theo Linh vật—người vốn chẳng thể lái hay bắn pháo—ra thẳng chiến trường bằng cách cho nàng Linh vật ngồi vào một trong hai ghế, nhưng..."
     },
     {
       "type": "narration",
@@ -1259,7 +1259,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhưng rút cuộc việc đó chỉ càng đẩy họ vào thế trớ trêu của số phận. Việc cô bé hỏi câu đó chứng tỏ Frederica đã nhận ra cả rồi. Lúc Svenja tự giới thiệu, Shin đã không cho Frederica cơ hội xưng tên, và cuộc trò chuyện với Gilwiese cũng là để ngăn không cho cô bé chen lời vào."
+      "text": "Nhưng rút cuộc, sự tính toán ấy lại chẳng khác nào tự đẩy họ vào thế trớ trêu của số phận. Việc cô bé hỏi câu đó chứng tỏ Frederica đã nhận ra cả rồi. Lúc Svenja tự giới thiệu, Shin đã không cho Frederica cơ hội xưng tên, và cuộc trò chuyện với Gilwiese cũng là để ngăn không cho cô bé chen lời vào."
     },
     {
       "type": "dialogue",
@@ -1371,7 +1371,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Shiden đã từng nói với Shin câu ấy trước chiến dịch Núi Long Nha."
+      "text": "Shiden đã từng nói với Shin câu ấy trước chiến dịch Núi Răng Rồng."
     },
     {
       "type": "dialogue",
@@ -1419,7 +1419,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Shiden mở to mắt kinh ngạc. Nhiệm vụ Trinh sát Đặc biệt. Một chiến dịch có tỷ lệ sống sót bằng 0, do Cộng hòa ban hành để đảm bảo một Eighty-Six chắc chắn phải bỏ mạng. Một bản án tử hình trá hình bị ép xuống đầu Shin từ hai năm trước."
+      "text": "Shiden mở to mắt kinh ngạc. Nhiệm vụ Trinh sát Đặc biệt. Một chiến dịch có tỷ lệ sống sót bằng 0, do Cộng hòa ban hành để đảm bảo một Eighty-Six chắc chắn phải bỏ mạng. Một bản án tử hình trá hình đã giáng xuống đầu Shin từ hai năm trước."
     },
     {
       "type": "narration",
@@ -1491,7 +1491,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Sau khi mất đi phi đội của mình, chiếc Cyclops của Shiden hiện đang tháp tùng cùng phi đội Nordlicht. Cô thuộc nhóm đầu tiên xuất kích, đi cùng Shin và một nửa phi đội Spearhead. Nhận được cuộc gọi bất ngờ từ Shiden, Shin liếc nhìn Cyclops từ bên trong buồng lái của Undertaker. Cậu đang trong quá trình gắn Armée Furieuse vào chiến giáp của mình. Một thông báo bằng tiếng Liên bang rồi đến tiếng Thánh Quốc vang lên cho biết tiểu đoàn tiền phương sắp sửa xuất phát. Cửa sập nhà chứa mở ra, và các Processor xác nhận nắp buồng lái đã được đóng kín. Nhân viên không mặc đồ bảo hộ sơ tán vào các phòng an toàn."
+      "text": "Sau khi mất đi phi đội của mình, chiếc Cyclops của Shiden hiện đang tháp tùng cùng phi đội Nordlicht. Cô thuộc nhóm đầu tiên xuất kích, đi cùng Shin và một nửa phi đội Spearhead. Nhận được cuộc gọi bất ngờ từ Shiden, Shin liếc nhìn Cyclops từ bên trong buồng lái của Undertaker. Cậu đang cho lắp Armée Furieuse vào chiến giáp của mình. Một thông báo bằng tiếng Liên bang rồi đến tiếng Thánh Quốc vang lên cho biết tiểu đoàn tiền phương sắp sửa xuất phát. Cửa sập nhà chứa mở ra, và các Processor xác nhận nắp buồng lái đã được đóng kín. Nhân viên không mặc đồ bảo hộ sơ tán vào các phòng an toàn."
     },
     {
       "type": "radio",
@@ -1535,7 +1535,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Bởi vì cô đang rất hạnh phúc. Kurena vui sướng khi được giao phó trọng trách này."
+      "text": "Bởi vì cô đang hạnh phúc vô ngần. Kurena vui sướng khôn xiết khi được giao phó trọng trách này."
     },
     {
       "type": "scene-break",
@@ -1567,7 +1567,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khẩu pháo điện từ thử nghiệm, Trauerschwan. Toàn bộ thông số và những vấn đề chưa được giải quyết xoay quanh tính năng của nó đều đã được mổ xẻ trong cuộc họp tác chiến. Xét cho cùng, nó là mẫu thử nghiệm không dành cho thực chiến. Nó có thể khai hỏa, nhưng hệ thống điều khiển hỏa lực chưa hoàn chỉnh. Nó cũng thiếu hẳn hệ thống làm mát, thứ tối quan trọng để duy trì giao tranh kéo dài."
+      "text": "Khẩu pháo điện từ thử nghiệm, Trauerschwan. Toàn bộ thông số và những vấn đề chưa được giải quyết xoay quanh tính năng của nó đều đã được mổ xẻ trong cuộc họp tác chiến. Dẫu sao thì nó vẫn chỉ là mẫu thử nghiệm không dành cho thực chiến. Nó có thể khai hỏa, nhưng hệ thống điều khiển hỏa lực chưa hoàn chỉnh. Nó cũng thiếu hẳn hệ thống làm mát, thứ tối quan trọng để duy trì giao tranh kéo dài."
     },
     {
       "type": "narration",
@@ -1631,7 +1631,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Những lời ấy từng thốt ra từ môi Kurena ngay khi họ rút lui khỏi Liên Hiệp Quốc Các Quốc Gia Đảo. Cô đã nói ra khát khao sâu thẳm muốn được bám víu lấy cậu."
+      "text": "Những lời ấy từng thốt ra từ môi Kurena ngay khi họ rút lui khỏi Các Quốc gia Hạm đội. Cô đã nói ra khát khao sâu thẳm muốn được bám víu lấy cậu."
     },
     {
       "type": "dialogue",
@@ -1655,7 +1655,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhưng khi cô nói ra câu đó, nét mặt Shin bỗng chốc đượm vẻ đau đớn. Cô từng nói những lời tương tự với cậu lúc rời bỏ Liên Hiệp Quốc Các Quốc Gia Đảo, và khi ấy cậu cũng lộ ra vẻ mặt y hệt. Sau một thoáng trầm ngâm, chẳng rõ có nên nói thẳng suy nghĩ của mình lần này hay không, cậu hé môi."
+      "text": "Nhưng khi cô nói ra câu đó, nét mặt Shin bỗng chốc đượm vẻ đau đớn. Cô từng nói những lời tương tự với cậu lúc rời khỏi Các Quốc gia Hạm đội, và khi ấy cậu cũng lộ ra vẻ mặt y hệt. Sau một thoáng trầm ngâm, chẳng rõ có nên nói thẳng suy nghĩ của mình lần này hay không, cậu hé môi."
     },
     {
       "type": "dialogue",
@@ -1675,7 +1675,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt Shin dường như mang nhiều sức sống hơn hẳn hồi còn ở Khu 86 hay trên chiến trường Vương quốc Liên hiệp. Ở Vương quốc Liên hiệp, trông cậu cứ như bị nỗi bất an mong manh thúc ép phải bước đi trên dây, chênh vênh trên lưỡi dao. Còn ở Khu 86, đôi mắt đỏ rực như máu ấy lại lạnh lẽo hệt mặt biển đóng băng."
+      "text": "Đôi mắt Shin dường như mang nhiều sức sống hơn hẳn hồi còn ở Khu 86 hay trên chiến trường Liên hiệp Vương quốc. Ở Liên hiệp Vương quốc, trông cậu cứ như bị nỗi bất an mong manh thúc ép phải bước đi trên dây, chênh vênh trên lưỡi dao. Còn ở Khu 86, đôi mắt đỏ rực như máu ấy lại lạnh lẽo hệt mặt biển đóng băng."
     },
     {
       "type": "narration",
@@ -1711,7 +1711,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Các Eighty-Six từng chứng kiến cảnh tượng tương tự vài lần trước đây. Nó giống với cơ cấu từng dùng để phóng phương tiện lướt cánh hiệu ứng mặt đất của Liên bang là Nachzehrer trong chiến dịch truy kích Morpho, cũng như đơn vị hỗ trợ của Legion mà họ cướp được trong chiến dịch Vương quốc Liên hiệp là Zentaur. Và cuối cùng, một cơ cấu tương tự cũng được sử dụng trên máy phóng ở boong đáp của tàu Stella Maris để phóng phi cơ trên hạm."
+      "text": "Các Eighty-Six từng chứng kiến cảnh tượng tương tự vài lần trước đây. Nó giống với cơ cấu từng dùng để phóng phương tiện lướt cánh hiệu ứng mặt đất của Liên bang là Nachzehrer trong chiến dịch truy kích Morpho, cũng như đơn vị hỗ trợ của Legion mà họ cướp được trong chiến dịch Liên hiệp Vương quốc là Zentaur. Và cuối cùng, một cơ cấu tương tự cũng được sử dụng trên máy phóng ở boong đáp của tàu Stella Maris để phóng phi cơ trên hạm."
     },
     {
       "type": "radio",
@@ -1755,7 +1755,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Tại Vương quốc Liên hiệp thượng võ, võ nghệ là niềm kiêu hãnh của hoàng tộc, ngay cả các hoàng tử cũng tự mình lái Feldreß. Điều tương tự cũng đúng với nữ trung úy đại diện cho Vika trong nhiệm vụ này, Zashya. Nếu cần thiết, bảo vệ người thừa kế và lãnh thổ của chủ nhân là bổn phận của một tiểu thư quý tộc Roa Gracia. Việc học cách điều khiển Feldreß hay sử dụng súng ống như một người lính bình thường không hề bị coi là hổ thẹn, mà trái lại còn là một đức hạnh đáng ca ngợi."
+      "text": "Tại Liên hiệp Vương quốc thượng võ, võ nghệ là niềm kiêu hãnh của hoàng tộc, ngay cả các hoàng tử cũng tự mình lái Feldreß. Điều tương tự cũng đúng với nữ trung úy đại diện cho Vika trong nhiệm vụ này, Zashya. Nếu cần thiết, bảo vệ người thừa kế và lãnh thổ của chủ nhân là bổn phận của một tiểu thư quý tộc Roa Gracia. Việc học cách điều khiển Feldreß hay sử dụng súng ống như một người lính bình thường không hề bị coi là hổ thẹn, mà trái lại còn là một đức hạnh đáng ca ngợi."
     },
     {
       "type": "dialogue",
@@ -1815,11 +1815,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ngay cả khi cất lời, Anju vẫn hồi tưởng lại sáu tháng vừa qua. Về những ngày họ cùng nhau trải qua ở Lữ đoàn Biệt kích và vô số cuộc trò chuyện cô đã có với Dustin. Về người dân Liên Hiệp Quốc Các Quốc Gia Đảo bị buộc phải vứt bỏ lòng kiêu hãnh. Về Theo, người bị cắt đứt con đường hướng tới mục đích sống ngay giữa chừng."
+      "text": "Ngay cả khi cất lời, Anju vẫn hồi tưởng lại sáu tháng vừa qua. Về những ngày họ cùng nhau trải qua ở Lữ đoàn Biệt kích và vô số cuộc trò chuyện cô đã có với Dustin. Về người dân Các Quốc gia Hạm đội bị buộc phải vứt bỏ lòng kiêu hãnh. Về Theo, người bị cắt đứt con đường hướng tới mục đích sống ngay giữa chừng."
     },
     {
       "type": "narration",
-      "text": "Mới hôm kia thôi, cô vô tình đi ngang qua Shin và Kurena rồi nghe lỏm được cuộc trò chuyện của họ. Cô đã nghe thấy những gì Shin nói với Kurena lúc giao cho cô ấy trọng trách làm pháo thủ của Trauerschwan."
+      "text": "Mới hôm kia thôi, cô vô tình đi ngang qua Shin và Kurena rồi nghe lỏm được cuộc trò chuyện của họ. Cô đã nghe thấy những gì Shin nói với Kurena lúc giao cho Kurena trọng trách làm pháo thủ của Trauerschwan."
     },
     {
       "type": "narration",
@@ -2035,7 +2035,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Tôi vẫn chưa quên mệnh lệnh cô ban cho tôi hồi chúng ta trở về từ Liên Hiệp Quốc Các Quốc Gia Đảo đâu, Lena… Có muốn quên chắc cũng chẳng quên nổi.”"
+      "text": "“Tôi vẫn chưa quên mệnh lệnh cô ban cho tôi hồi chúng ta trở về từ Các Quốc gia Hạm đội đâu, Lena… Có muốn quên chắc cũng chẳng quên nổi.”"
     },
     {
       "type": "dialogue",
@@ -2067,7 +2067,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Ồ, vậy là cô tự biết mình đã làm chuyện đáng bị trả thù rồi sao. Tôi cứ thắc mắc mãi không biết mình có được phép giận dỗi vụ cô bỏ lửng tôi suốt một tháng trước khi đi Liên Hiệp Quốc Các Quốc Gia Đảo không đấy.”"
+      "text": "“Ồ, vậy là cô tự biết mình đã làm chuyện đáng bị trả thù rồi sao. Tôi cứ thắc mắc mãi không biết mình có được phép giận dỗi vụ cô bỏ lửng tôi suốt một tháng trước khi sang Các Quốc gia Hạm đội không đấy.”"
     },
     {
       "type": "dialogue",
@@ -2163,7 +2163,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một bàn trượt giống như bàn đạp xuất phát kéo theo những chiếc Reginleif lao vút dọc đường ray. Cảm giác bị phóng đi được tạo ra bởi gia tốc khủng khiếp từ máy phóng điện từ. Shin từng trải nghiệm cảm giác này trong buồng mô phỏng và lúc phóng chiếc Nachzehrer, nhưng cậu vẫn không tài nào quen nổi. Chỉ trong chớp mắt, bàn trượt đã lao từ đầu này sang đầu kia của đường ray. Rồi nó khựng lại ở cuối đường ray với một tiếng nổ lớn, và chốt khóa được tháo mở."
+      "text": "Một bàn trượt tựa bàn đạp xuất phát kéo theo những chiếc Reginleif lao vút dọc đường ray. Gia tốc khủng khiếp từ máy phóng điện từ tạo nên lực đẩy choáng ngợp. Shin từng trải nghiệm cảm giác này trong buồng mô phỏng và lúc phóng chiếc Nachzehrer, nhưng cậu vẫn không tài nào quen nổi. Chỉ trong chớp mắt, bàn trượt đã lao từ đầu này sang đầu kia của đường ray. Rồi nó khựng lại ở cuối đường ray với một tiếng nổ lớn, và chốt khóa được tháo mở."
     },
     {
       "type": "narration",
@@ -2195,7 +2195,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đạt đủ lực đẩy, Áo Choàng của Frigga lao vút lên tầng mây. Đúng với danh xưng tấm áo choàng, nó được phủ kín bởi những vảy bạc mỏng manh kích cỡ bằng lông chim, liên tục lấp lánh làm chệch hướng ánh sáng và sóng vô tuyến."
+      "text": "Đạt đủ lực đẩy, Áo Choàng của Frigga lao vút lên tầng mây. Đúng với danh xưng tấm áo choàng, nó phủ kín những vảy bạc mỏng manh cỡ lông chim, liên tục lấp lánh làm chệch hướng ánh sáng và sóng vô tuyến."
     },
     {
       "type": "narration",
@@ -2219,7 +2219,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lắc đầu một cái, Gilwiese điều khiển chiếc Vánagandr của mình đứng dậy. Đó là một cỗ máy được phủ lớp sơn màu đỏ chu sa đặc trưng của Trung đoàn Myrmecoleo, khác hẳn màu kim loại thường thấy của Liên bang. Ký hiệu Cá nhân bên hông nó là hình một con rùa biển mang đầu bê—mật danh: Mock Turtle."
+      "text": "Lắc đầu một cái, Gilwiese điều khiển chiếc Vánagandr của mình đứng dậy. Đó là một cỗ máy được phủ lớp sơn màu đỏ chu sa đặc trưng của Trung đoàn Myrmecoleo, khác hẳn màu kim loại thường thấy của Liên bang. Dấu ấn Cá nhân bên hông nó là hình một con rùa biển mang đầu bê—mật danh: Mock Turtle."
     },
     {
       "type": "dialogue",
@@ -2227,7 +2227,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Những vảy bạc phủ trên Áo Choàng của Frigga và lớp vỏ ngoài của Juggernaut thực chất chính là cánh của lũ Eintagsfliege. Nói chính xác hơn, chúng là đồ nhân tạo được mô phỏng theo lũ côn trùng ấy. Lữ đoàn Biệt kích trước đây từng đột kích và chiếm được nhiều căn cứ sản xuất của Legion. Một trong số đó là căn cứ Núi Long Nha, nơi họ bắt giữ được Zelene. Trong thời gian đó, họ cũng thu thập được một số mẫu vật, để rồi dùng chúng chế tạo ra thiết bị này."
+      "text": "Những vảy bạc phủ trên Áo Choàng của Frigga và lớp vỏ ngoài của Juggernaut thực chất chính là cánh của lũ Eintagsfliege. Nói chính xác hơn, chúng là đồ nhân tạo được mô phỏng theo lũ côn trùng ấy. Lữ đoàn Biệt kích trước đây từng đột kích và chiếm được nhiều căn cứ sản xuất của Legion. Một trong số đó là căn cứ Núi Răng Rồng, nơi họ bắt giữ được Zelene. Trong thời gian đó, họ cũng thu thập được một số mẫu vật, để rồi dùng chúng chế tạo ra thiết bị này."
     },
     {
       "type": "narration",
@@ -2279,7 +2279,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nó xuất phát từ một cuộc tập kích đường không sử dụng một dạng cơ chế gây nhiễu điện từ nào đó để đánh lừa radar."
+      "text": "Hẳn đây là một cuộc tập kích đường không có sử dụng cơ chế gây nhiễu điện từ để đánh lừa radar."
     },
     {
       "type": "narration",

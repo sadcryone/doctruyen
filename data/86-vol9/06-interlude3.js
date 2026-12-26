@@ -9,7 +9,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Bệnh viện quân y tại thủ đô Sankt Jeder của Liên bang nằm cách căn cứ Rüstkammer một quãng khá xa. Ấy thế mà Annette vẫn ló đầu vào phòng bệnh, khiến Theo cùng mấy cậu nhóc Eighty-Six đang điều trị ở đó đồng loạt chớp mắt ngạc nhiên."
+      "text": "Bệnh viện quân y tại thủ đô Sankt Jeder của Liên bang nằm cách căn cứ Rüstkammer một quãng khá xa. Ấy thế mà Annette vẫn ló đầu vào phòng bệnh, khiến Theo cùng mấy cậu bạn Eighty-Six đang điều trị ở đó đồng loạt chớp mắt ngạc nhiên."
     },
     {
       "type": "narration",
@@ -117,7 +117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "*Cô nàng Alba này tên thật là gì ấy nhỉ?* Theo tự hỏi. Cô là bạn của Lena và là người quen cũ của Shin, nhưng trước nay Theo chưa từng nói chuyện với cô nhiều. Họ chỉ trao đổi vài câu hồi chiến dịch ở Vương quốc Liên hiệp và đôi ba lần tình cờ chạm mặt. Dẫu vậy, cứ gọi cô là “Thiếu tá Penrose” thì nghe xa cách và cứng nhắc quá."
+      "text": "*Cô nàng Alba này tên thật là gì ấy nhỉ?* Theo tự hỏi. Cô là bạn của Lena và là người quen cũ của Shin, nhưng trước nay Theo chưa từng nói chuyện với cô nhiều. Họ chỉ trao đổi vài câu hồi chiến dịch ở Liên hiệp Vương quốc và đôi ba lần tình cờ chạm mặt. Dẫu vậy, cứ gọi cô là “Thiếu tá Penrose” thì nghe xa cách và cứng nhắc quá."
     },
     {
       "type": "dialogue",
@@ -153,7 +153,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Mấy cậu con trai khác trong phòng bắt đầu bật một bộ phim lên chiếc ti-vi lớn. Họ đủ ý tứ để đeo tai nghe không dây thưởng thức âm thanh. Vì Theo không đeo tai nghe nên với cậu, bộ phim chỉ là những thước hình câm lặng. Mấy cậu bạn kia đều dán mắt vào màn hình, chẳng ai để ý sang phía hai người."
+      "text": "Mấy cậu con trai khác trong phòng bắt đầu bật một bộ phim lên chiếc ti-vi lớn. Họ cũng ý tứ đeo tai nghe không dây cả. Vì Theo không đeo tai nghe nên với cậu, bộ phim chỉ là những thước hình câm lặng. Mấy cậu bạn kia đều dán mắt vào màn hình, chẳng ai để ý sang phía hai người."
     },
     {
       "type": "dialogue",
@@ -181,7 +181,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nghe những lời ấy, Theo khẽ nhếch môi cười mỉa. Không phải cô không muốn chết vì vẫn còn những việc muốn làm. Mà chính vì cô vẫn còn sống, nên cô mới muốn làm một điều gì đó. Có lẽ cuộc đời suy cho cùng chỉ là việc lặp đi lặp lại quá trình ấy mãi mãi mà thôi."
+      "text": "Nghe những lời ấy, Theo khẽ nhếch môi cười mỉa. Không phải cô không muốn chết vì vẫn còn những việc muốn làm. Mà chính vì cô vẫn còn sống, nên cô mới muốn làm một điều gì đó. Có lẽ cuộc đời, nói cho cùng, chỉ là vòng lặp bất tận của những điều giản đơn như thế."
     },
     {
       "type": "narration",
@@ -201,7 +201,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đã bốn tháng trôi qua kể từ ngày Dustin và Anju bị kẹt lại Vương quốc Liên hiệp, nhưng mới chỉ một tháng kể từ đêm vũ hội. Không hiểu anh chàng Dustin đó còn định chần chừ chờ đợi cái gì nữa."
+      "text": "Đã bốn tháng trôi qua kể từ ngày Dustin và Anju bị kẹt lại Liên hiệp Vương quốc, nhưng mới chỉ một tháng kể từ đêm vũ hội. Không hiểu anh chàng Dustin đó còn định chần chừ chờ đợi cái gì nữa."
     },
     {
       "type": "dialogue",

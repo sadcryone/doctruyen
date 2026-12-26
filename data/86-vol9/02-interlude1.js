@@ -121,7 +121,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Phönix dồn toàn lực vào tốc độ đến mức vứt bỏ cả vũ khí đạn thật lẫn giáp nặng, một khiếm khuyết chí mạng dưới góc nhìn của Richard. Chiến tranh hiện đại là cuộc chơi của những khẩu pháo có tầm bắn hiệu quả từ vài chục cho tới cả trăm ki-lô-mét."
+      "text": "Phönix dồn toàn lực vào tốc độ đến mức vứt bỏ cả vũ khí đạn thật lẫn giáp nặng, một khiếm khuyết chí mạng dưới góc nhìn của Richard. Chiến tranh hiện đại là cuộc chơi của những khẩu pháo có tầm bắn hiệu quả từ vài chục cho tới cả trăm kilômét."
     },
     {
       "type": "narration",
@@ -137,7 +137,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Trước hết, bản thân con Noctiluca đã là một ý tưởng kỳ quặc rồi. Chắc hẳn chúng định tung nó ra để đối phó với Các Quốc gia Hạm đội hoặc trong cuộc chiến với Vương quốc Liên hiệp. Nhưng đối thủ đầu tiên đâu cần đến yếu tố bất ngờ mới đánh bại được. Chỉ riêng lực lượng hiện có của Legion cũng đủ bóp nghẹt họ cho đến khi diệt vong rồi.”"
+      "text": "“Trước hết, bản thân con Noctiluca đã là một ý tưởng kỳ quặc rồi. Chắc hẳn chúng định tung nó ra để đối phó với Các Quốc gia Hạm đội hoặc trong cuộc chiến với Liên hiệp Vương quốc. Nhưng đối thủ đầu tiên đâu cần đến yếu tố bất ngờ mới đánh bại được. Chỉ riêng lực lượng hiện có của Legion cũng đủ bóp nghẹt họ cho đến khi diệt vong rồi.”"
     },
     {
       "type": "narration",
@@ -145,11 +145,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Mà Vương quốc Liên hiệp cũng chẳng phải đối thủ hợp lý nốt. Đó là một quốc gia phương bắc, khí hậu quá lạnh giá, dân số lại tương đối ít ỏi. Quan trọng nhất là địa hình bên đó đầy rẫy vách đá dựng đứng, thứ mà Noctiluca gần như không thể vượt qua. Nghĩa là nếu Legion mang Noctiluca tới đó, nó cũng chỉ chôn chân ở những chiến trường mà mình chẳng phát huy được tác dụng gì.”"
+      "text": "“Mà Liên hiệp Vương quốc cũng chẳng phải đối thủ hợp lý nốt. Đó là một quốc gia phương bắc, khí hậu quá lạnh giá, dân số lại tương đối ít ỏi. Quan trọng nhất là địa hình bên đó đầy rẫy vách đá dựng đứng, thứ mà Noctiluca gần như không thể vượt qua. Nghĩa là nếu Legion mang Noctiluca tới đó, nó cũng chỉ chôn chân ở những chiến trường mà mình chẳng phát huy được tác dụng gì.”"
     },
     {
       "type": "dialogue",
-      "text": "“Nhưng sự thật vẫn là nó sở hữu hỏa lực ở mức chúng ta không thể làm ngơ. Mùi nghi binh nồng nặc lắm. Có lẽ phải mặc định rằng chúng đang toan tính nước cờ nào đó. Cơ mà dù là mồi nhử lộ liễu đến đâu, ta vẫn phải ra tay xử lý. Nghĩ mà phát bực,” Willem tiếp lời, giọng điệu rõ ràng đầy bực bội."
+      "text": "“Nhưng sự thật vẫn là nó sở hữu hỏa lực ở mức chúng ta không thể làm ngơ. Mùi nghi binh nồng nặc lắm. Có lẽ phải mặc định rằng chúng đang toan tính nước cờ nào đó. Cơ mà dù là mồi nhử lộ liễu đến đâu, ta vẫn phải ra tay xử lý. Nghĩ mà phát bực,” Willem tiếp lời, giọng lộ rõ vẻ cáu kỉnh."
     },
     {
       "type": "narration",
@@ -165,7 +165,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Chúng ta chưa có đủ thông tin để lập giả thuyết đâu, thưa ngài. Ngoại trừ… À, tôi nghĩ chúng cực kỳ coi trọng việc dựng lên một căn cứ thật khó bị phát hiện. Ta vẫn luôn giám sát chặt chẽ lãnh thổ trên bộ của chúng. Nhưng vì trước nay chúng chưa từng phát triển đơn vị hải quân nào được ghi nhận, cộng thêm việc chưa từng có trận đánh nào của Legion diễn ra dưới lòng biển, nên ta chẳng bao giờ nghĩ đến chuyện đi tìm chúng ngoài đại dương cả.”"
+      "text": "“Chúng ta chưa có đủ thông tin để lập giả thuyết đâu, thưa ngài. Ngoại trừ… À, tôi nghĩ chúng cực kỳ coi trọng việc dựng lên một căn cứ thật khó bị phát hiện. Ta vẫn luôn giám sát chặt chẽ lãnh thổ trên bộ của chúng. Nhưng vì trước nay chưa từng có ghi nhận nào về việc chúng phát triển đơn vị hải quân, lại thêm việc Legion chưa từng giao chiến dưới lòng biển, nên ta chẳng bao giờ nghĩ đến chuyện tìm kiếm chúng ngoài đại dương cả.”"
     },
     {
       "type": "narration",
@@ -225,7 +225,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Nữ Đại Công tước Brantolote tự coi mình là nữ hoàng của triều đại mới, và quả thực, ả chẳng màng đến chuyện dân đen sống chết ra sao. Đó là lý do chúng điều cái trung đoàn Myrmecoleo kia ra trận.”"
+      "text": "“Nữ Đại công tước Brantolote tự coi mình là nữ hoàng của triều đại mới, và quả thực, ả chẳng màng đến chuyện dân đen sống chết ra sao. Đó là lý do chúng điều cái trung đoàn Myrmecoleo kia ra trận.”"
     },
     {
       "type": "narration",
@@ -245,7 +245,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Đám Pyrope cũng có mưu đồ riêng, giống hệt phe ta thôi. Dẫu sao Sư đoàn Thiết giáp số 1 có Đại úy Nouzen. Cậu ta được Tổng thống lâm thời Ernst Zimmerman bảo trợ. Và quan trọng hơn cả, cậu ta mang họ Nouzen.”"
+      "text": "“Đám Pyrope cũng có mưu đồ riêng, giống hệt phe ta thôi. Dẫu sao Sư đoàn Thiết giáp số 1 có Đại úy Nouzen. Cậu ta được Tổng thống lâm thời Ernst Zimmermann bảo trợ. Và quan trọng hơn cả, cậu ta mang họ Nouzen.”"
     },
     {
       "type": "narration",
@@ -253,7 +253,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Và còn có thế lực Onyx lớn mạnh nhất—cái tên sau chiến tranh rất có thể sẽ đụng độ trực diện với gia tộc Brantolote cùng các gia tộc Pyrope dưới trướng ả trong cuộc đua đưa Nữ Đại Công tước lên ngôi."
+      "text": "Và còn có thế lực Onyx lớn mạnh nhất—cái tên sau chiến tranh rất có thể sẽ đụng độ trực diện với gia tộc Brantolote cùng các gia tộc Pyrope dưới trướng ả trong cuộc đua đưa Nữ Đại công tước lên ngôi."
     },
     {
       "type": "narration",

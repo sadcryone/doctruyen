@@ -61,15 +61,15 @@ window.NOVEL_LIBRARY.registerBookMeta("86-vol9", {
     { pair: "Shiden và Shana", rule: "Dùng “tao – mày” trong hồi ức để giữ giọng đối đáp của hai người. Shiden gọi Shin là “Tử thần Nhỏ”." },
     { pair: "Frederica", rule: "Thường xưng “ta”, gọi Shin là “ngươi” hoặc “Shinei” và gọi Lena là “Vladilena”." },
     { pair: "Hilnå và Lena", rule: "Dùng quân hàm khi gặp chính thức. Hilnå gọi “chị Lena” khi hai người làm quen. Khi đối đầu, họ xưng “tôi – cô”." },
-    { pair: "Gilwiese và Svenja", rule: "Svenja gọi Gilwiese là “anh”. Gilwiese gọi cô bé là “Công chúa” và xưng “anh” khi dỗ dành." }
+    { pair: "Gilwiese và Svenja", rule: "Svenja gọi Gilwiese là “Huynh trưởng”. Gilwiese gọi thiếu nữ là “Công chúa” và xưng “anh” khi dỗ dành." }
   ],
   terms: [
-    { term: "Thánh Quốc Noiryanaruse", meaning: "Quốc gia thần quyền ở cực tây lục địa, phía tây Liên Hiệp Vương Quốc Roa Gracia. Noirya là quốc giáo." },
+    { term: "Thánh Quốc Noiryanaruse", meaning: "Quốc gia thần quyền ở cực tây lục địa, phía tây Liên hiệp Vương quốc Roa Gracia. Noirya là quốc giáo." },
     { term: "Shiga Toura và I Thafaca", meaning: "Phiên hiệu Quân đoàn 3 và Quân đoàn 2 của Thánh Quốc, lần lượt do Himmelnåde Rèze và Totoka chỉ huy." },
     { term: "Teshat", meaning: "Các chiến binh của Thánh Quốc, được gọi là những ngọn giáo của thần linh trong giáo lý Noirya." },
     { term: "Fah-Maras và Lyano-Shu", meaning: "Fah-Maras là Feldreß Mẫu 5 chính quy của Thánh Quốc. Lyano-Shu là đơn vị phụ trợ Mẫu 7 đi cùng." },
-    { term: "Hải Quốc", meaning: "Cách gọi các Quốc gia Hạm đội (Regicide Fleet Countries) trong Tập 9." },
-    { term: "Noctiluca", meaning: "Pháo thuyền Điện từ khổng lồ của Legion, được cho là đã chạy về phía tây sau trận đánh ở các Hải Quốc." },
+    { term: "Các Quốc gia Hạm đội", meaning: "Liên minh các quốc gia hàng hải ở phương bắc (Regicide Fleet Countries)." },
+    { term: "Noctiluca", meaning: "Pháo thuyền Điện từ khổng lồ của Legion, được cho là đã chạy về phía tây sau trận đánh ở Các Quốc gia Hạm đội." },
     { term: "Halcyon và Jiryal Cuckoo", meaning: "Định danh của Liên bang và Thánh Quốc cho cùng một mẫu Nhà máy Tiến công Legion." },
     { term: "Trauerschwan", meaning: "Pháo điện từ nguyên mẫu của Liên bang Giad, còn gọi là Thiên Nga Đen Tử Thần." },
     { term: "Armée Furieuse và Áo Choàng của Frigga", meaning: "Máy phóng và bộ trang bị trên không mà các Reginleif dùng trong chiến dịch tại Thánh Quốc." },

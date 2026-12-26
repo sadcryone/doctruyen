@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Họ đang ở cực bắc của mặt trận phía tây Liên bang, dưới chân một ngọn núi thuộc dãy Xác Rồng—nơi từng là biên giới giữa Đế chế cũ và Liên hiệp Vương quốc. Đây là khu vực tác chiến được chỉ định cho Sư đoàn Thiết giáp số 2 thuộc Lữ đoàn Biệt kích."
+      "text": "Họ đang ở cực bắc của mặt trận phía tây Liên bang, dưới chân một ngọn núi thuộc dãy Xác Rồng—nơi từng là biên giới giữa Đế quốc cũ và Liên hiệp Vương quốc. Đây là khu vực tác chiến được chỉ định cho Sư đoàn Thiết giáp số 2 thuộc Lữ đoàn Biệt kích."
     },
     {
       "type": "narration",
@@ -161,7 +161,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khác với chiến dịch ở Liên minh Hải quốc khi họ bị dồn vào chân tường, đối sách mà họ tự tay vạch ra lần này đã phát huy tác dụng và mang lại kết quả. Điều đó càng khiến họ cảm thấy tự hào hơn bội phần."
+      "text": "Khác với chiến dịch ở Các Quốc gia Hạm đội khi họ bị dồn vào chân tường, đối sách mà họ tự tay vạch ra lần này đã phát huy tác dụng và mang lại kết quả. Điều đó càng khiến họ cảm thấy tự hào hơn bội phần."
     },
     {
       "type": "narration",
@@ -233,7 +233,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Bloody Reina. Các Eighty-Six. Các vị có nguyện quy hàng sang đất nước chúng tôi không?”"
+      "text": "“Bloody Regina. Các Eighty-Six. Các vị có nguyện quy hàng sang đất nước chúng tôi không?”"
     },
     {
       "type": "dialogue",
@@ -253,7 +253,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Tiếng gầm vang dội của đại bác cỡ nòng lớn rền vang từ phía trước. Gồng mình chịu đựng gia tốc cực lớn từ pha cơ động né tránh, Rito nheo đôi mắt màu mã não nhìn chằm chằm vào màn hình quang học. Một viên đạn khí động học vừa sượt sát qua mạn chiếc Milan. Một đám mây tro bụi khổng lồ bốc lên từ vị trí khai hỏa."
+      "text": "Tiếng gầm chấn động của đại bác cỡ nòng lớn dội tới từ phía trước. Gồng mình chịu đựng gia tốc cực lớn từ pha cơ động né tránh, Rito nheo đôi mắt màu mã não nhìn chằm chằm vào màn hình quang học. Một viên đạn khí động học vừa sượt sát qua mạn chiếc Milan. Một đám mây tro bụi khổng lồ bốc lên từ vị trí khai hỏa."
     },
     {
       "type": "narration",
@@ -349,11 +349,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Và rồi Hilnå dõi theo Lena, người đang đứng chết lặng, bằng đôi mắt vô cảm. Cô ta đảo mắt nhìn sang các sĩ quan Liên bang trong bộ quân phục đen ánh kim, khi biểu cảm trên mặt họ chuyển dần từ nghi ngờ sang cảnh giác rồi hoảng hốt, đoạn lặp lại câu hỏi."
+      "text": "Hilnå dõi theo Lena—lúc này đang đứng chết lặng—bằng đôi mắt vô cảm. Cô ta đảo mắt nhìn sang các sĩ quan Liên bang trong bộ quân phục đen ánh kim, khi biểu cảm trên mặt họ chuyển dần từ nghi ngờ sang cảnh giác rồi hoảng hốt, đoạn lặp lại câu hỏi."
     },
     {
       "type": "dialogue",
-      "text": "“Các vị có nguyện quy hàng sang đất nước chúng tôi không? Các Eighty-Six, Bloody Reina, cùng đông đảo các sĩ quan tham mưu. Hãy dâng hiến chiến công và những kỳ tích anh hùng—chính bản thân các vị—làm lễ vật cho chúng tôi.”"
+      "text": "“Các vị có nguyện quy hàng sang đất nước chúng tôi không? Các Eighty-Six, Bloody Regina, cùng đông đảo các sĩ quan tham mưu. Hãy dâng hiến chiến công và những kỳ tích anh hùng—chính bản thân các vị—làm lễ vật cho chúng tôi.”"
     },
     {
       "type": "image",
@@ -368,7 +368,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Về mặt hệ thống chỉ huy, Tiểu đoàn 3 không có quan hệ cấp bậc trực tiếp với Lữ đoàn Biệt kích, nên chẳng có lý do gì Shin lại kết nối vô tuyến với Hilnå. Thế nhưng giọng của Hilnå vẫn truyền tới tai cậu, vang vọng một cách rõ mồn một."
+      "text": "Về mặt hệ thống chỉ huy, Tiểu đoàn 3 không có quan hệ cấp bậc trực tiếp với Lữ đoàn Biệt kích, nên chẳng có lý do gì Shin lại kết nối vô tuyến với Hilnå. Thế nhưng giọng của Hilnå vẫn truyền tới tai cậu, vang vọng rõ mồn một."
     },
     {
       "type": "narration",
@@ -376,7 +376,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Các vị có nguyện quy hàng sang đất nước chúng tôi không? Các Eighty-Six, Bloody Reina, cùng đông đảo các sĩ quan tham mưu. Hãy dâng hiến chiến công và những kỳ tích anh hùng—chính bản thân các vị—làm lễ vật cho chúng tôi.”"
+      "text": "“Các vị có nguyện quy hàng sang đất nước chúng tôi không? Các Eighty-Six, Bloody Regina, cùng đông đảo các sĩ quan tham mưu. Hãy dâng hiến chiến công và những kỳ tích anh hùng—chính bản thân các vị—làm lễ vật cho chúng tôi.”"
     },
     {
       "type": "dialogue",
@@ -396,7 +396,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Chúng muốn cướp đoạt thông tin mà Lữ đoàn Biệt kích nắm giữ. Hoặc có lẽ chúng muốn thâu tóm các Eighty-Six làm binh lính—hệt như những gì tàn dư Cộng hòa, đám Bạch Trư, từng làm."
+      "text": "Chúng muốn cướp đoạt thông tin mà Lữ đoàn Biệt kích nắm giữ. Hoặc có lẽ chúng muốn thâu tóm các Eighty-Six làm binh lính—hệt như những gì tàn dư Cộng hòa, lũ lợn trắng ấy, từng làm."
     },
     {
       "type": "narration",
@@ -464,7 +464,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Anh thấy thật đáng ghen tị. Nhưng khi lời nói vừa thoát khỏi môi, tiếng gầm của khối động cơ chiếc Vánagandr đã nhấn chìm chúng đi, không thể lọt tới tai Svenja."
+      "text": "Anh thấy thật đáng ghen tị. Nhưng lời nói vừa thoát khỏi môi, tiếng gầm từ khối động cơ chiếc Vánagandr đã nuốt chửng chúng đi, không thể lọt tới tai Svenja."
     },
     {
       "type": "radio",
@@ -668,7 +668,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Rõ; đó là đối sách phòng khi chúng ta hết tên lửa đúng không? Em sẽ làm xong ngay.”"
+      "text": "“Rõ; đó là đối sách phòng khi chúng ta hết tên lửa đúng không? Tôi sẽ làm xong ngay.”"
     },
     {
       "type": "dialogue",
@@ -680,7 +680,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cậu biết đây là một câu hỏi nhẫn tâm. Cô ấy đã hạ quyết tâm tự tay đưa bạn mình về nơi an nghỉ và thậm chí đã làm được rồi, thế mà Shana lại sống dậy như thể trêu ngươi cô. Yêu cầu Shiden phải xuống tay thêm lần nữa thực sự quá tàn nhẫn."
+      "text": "Cậu biết đây là một câu hỏi nhẫn tâm. Shiden đã hạ quyết tâm tự tay đưa bạn mình về nơi an nghỉ và thậm chí đã làm được rồi, thế mà Shana lại sống dậy như thể trêu ngươi cô. Yêu cầu Shiden phải xuống tay thêm lần nữa thực sự quá tàn nhẫn."
     },
     {
       "type": "narration",
@@ -744,7 +744,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Viên sĩ quan hậu cần lách qua cánh cửa, che chắn cho Lena. Các sĩ quan kiểm soát, tham mưu cùng cô nàng Sirin giả dạng cũng nối gót theo sau. May mắn thay, dọc hành lang dài không có bóng dáng binh sĩ Thánh Quốc nào. Họ cắm đầu chạy dọc hành lang, nhưng đây vẫn là con đường đầy hiểm họa: một đường thẳng tắp không có bất kỳ vật gì để ẩn nấp."
+      "text": "Viên sĩ quan hậu cần lách qua cánh cửa, che chắn cho Lena. Các sĩ quan kiểm soát, tham mưu cùng nàng Sirin giả dạng cũng nối gót theo sau. May mắn thay, dọc hành lang dài không có bóng dáng binh sĩ Thánh Quốc nào. Họ cắm đầu chạy dọc hành lang, nhưng đây vẫn là con đường đầy hiểm họa: một đường thẳng tắp không có bất kỳ vật gì để ẩn nấp."
     },
     {
       "type": "narration",
@@ -784,7 +784,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khi rẽ qua một khúc ngoặt, họ nép vào bức tường làm chỗ che chắn và dừng lại chốc lát. Cô Sirin xin phép rồi xắn ống quần quân phục đang che phủ đầu gối thon thả lên. Hóa ra có một đường rạch được thiết kế sẵn trên lớp da nhân tạo của cô."
+      "text": "Khi rẽ qua một khúc ngoặt, họ nép vào bức tường làm chỗ che chắn và dừng lại chốc lát. Nàng Sirin xin phép rồi xắn ống quần quân phục đang che phủ đầu gối thon thả lên. Hóa ra có một đường rạch được thiết kế sẵn trên lớp da nhân tạo của cô."
     },
     {
       "type": "narration",
@@ -868,7 +868,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Giáp của Reginleif tuy mỏng nhưng vẫn làm bật ra được đạn 12,7 mm, song việc bị bắn trúng đã kích hoạt hệ thống cảnh báo. Chắc hẳn là súng đo tầm bắn tới. Vì tro bụi cản trở tia laser ngắm bắn, loại súng này được dùng chuyên biệt để hiệu chỉnh đường ngắm trên chiến trường khu vực trắng."
+      "text": "Giáp của Reginleif tuy mỏng nhưng vẫn làm bật ra được đạn 12,7 mm, song việc bị bắn trúng đã kích hoạt hệ thống cảnh báo. Chắc hẳn là súng đo tầm bắn tới. Vì tro bụi cản trở tia laser ngắm bắn, loại súng này được dùng chuyên biệt để hiệu chỉnh đường ngắm trên chiến trường Vùng Trắng."
     },
     {
       "type": "narration",
@@ -916,11 +916,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Đám người Đế chế đúng là lúc nào cũng cuồng chiến như thế…”"
+      "text": "“Đám người Đế quốc đúng là lúc nào cũng cuồng chiến như thế…”"
     },
     {
       "type": "narration",
-      "text": "Chỉ có duy nhất một *binh sĩ Liên bang* phản kháng lại những kẻ trong căn cứ, để rồi cuối cùng tự sát cùng khối nổ. Cô ta giấu trên người một loại thiết bị nổ công phá cao, bên trong nhồi cả bi sắt để làm mảnh văng. Bức tường màu xám ngọc trai vô trùng giờ đây loang lổ vết máu, mùi tanh nồng nặc át cả hương trầm hương thoang thoảng của trung tâm chỉ huy."
+      "text": "Chỉ có duy nhất một *binh sĩ Liên bang* phản kháng lại những kẻ trong căn cứ, để rồi cuối cùng tự sát cùng khối nổ. Cô ta giấu trên người một loại thiết bị nổ công phá cao, bên trong nhồi cả bi sắt để làm mảnh văng. Bức tường màu xám ngọc trai vô trùng giờ đây loang lổ vết máu, mùi tanh nồng nặc át cả làn trầm hương thoang thoảng của trung tâm chỉ huy."
     },
     {
       "type": "narration",
@@ -1012,7 +1012,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Dẫu đã hét hết hơi không chút kiêng nể, giọng Frederica xét cho cùng vẫn là giọng một cô bé mới chớm tuổi thiếu niên. Ấy thế mà vẫn thừa sức khiến Svenja giật bắn mình co rúm lại, tiếng rên rỉ lọt rõ qua vô tuyến. Khi Frederica khẽ nhướng mày, đầu dây bên kia lập tức chuyển sang giọng Gilwiese."
+      "text": "Dẫu đã hét hết hơi không chút kiêng nể, giọng Frederica rốt cuộc vẫn là giọng một cô bé mới chớm tuổi thiếu niên. Ấy thế mà vẫn thừa sức khiến Svenja giật bắn mình co rúm lại, tiếng rên rỉ lọt rõ qua vô tuyến. Khi Frederica khẽ nhướng mày, đầu dây bên kia lập tức chuyển sang giọng Gilwiese."
     },
     {
       "type": "radio",
@@ -1048,7 +1048,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Huống hồ lúc này, cô bé đang co ro run rẩy thành một cục. Gilwiese cất giọng điềm tĩnh đầy lưu tâm."
+      "text": "Huống hồ lúc này, thiếu nữ đang co ro run rẩy thành một cục. Gilwiese cất giọng điềm tĩnh đầy lưu tâm."
     },
     {
       "type": "dialogue",
@@ -1056,11 +1056,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“V-vâng…,” cô bé lắp bắp, rụt rè ngẩng đầu lên."
+      "text": "“V-vâng…,” Svenja lắp bắp, rụt rè ngẩng đầu lên."
     },
     {
       "type": "paragraph",
-      "text": "Dấu vết nước mắt và nỗi hoảng loạn vẫn hằn rõ trong đôi mắt vàng kim của cô bé."
+      "text": "Dấu vết nước mắt và nỗi hoảng loạn vẫn hằn rõ trong đôi mắt vàng kim của thiếu nữ."
     },
     {
       "type": "paragraph",
@@ -1564,7 +1564,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "thought",
-      "text": "Không thể nào. Không đời nào. Chính đám Eighty-Six lại tự miệng nói ra câu đó ư? Không… Suy cho cùng thì."
+      "text": "Không thể nào. Không đời nào. Chính đám Eighty-Six lại tự miệng nói ra câu đó ư? Không… Quả nhiên là vậy."
     },
     {
       "type": "paragraph",
@@ -1604,7 +1604,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Và ngay cả khi mọi người tự hào vì chiến đấu đến hơi thở cuối cùng, điều đó không có nghĩa mục đích sống *duy nhất* của các cậu là chiến đấu. Các cậu không phải máy bay không người lái, không phải vũ khí. Và đừng để thứ ngôn từ nhảm nhí kia làm lung lạc! Tuy nhiên, chúng ta sẽ hoàn thành chiến dịch này. Chúng ta sẽ tiêu diệt con Halcyon!”"
+      "text": "“Và ngay cả khi mọi người tự hào vì chiến đấu đến hơi thở cuối cùng, điều đó không có nghĩa mục đích sống *duy nhất* của các cậu là chiến đấu. Các cậu không phải cỗ máy không người lái, không phải vũ khí. Và đừng để thứ ngôn từ nhảm nhí kia làm lung lạc! Tuy nhiên, chúng ta sẽ hoàn thành chiến dịch này. Chúng ta sẽ tiêu diệt con Halcyon!”"
     },
     {
       "type": "paragraph",
@@ -1616,7 +1616,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Nhưng vừa dứt lời, cô chợt nhận ra kế hoạch này có một điểm sai sai chí mạng. Chọc thủng vòng phong tỏa. Một cuộc bao vây khép kín hoàn toàn."
+      "text": "Nhưng vừa dứt lời, cô chợt nhận ra kế hoạch này có một điểm vô lý chí mạng. Chọc thủng vòng phong tỏa. Một cuộc bao vây khép kín hoàn toàn."
     },
     {
       "type": "thought",
@@ -1672,7 +1672,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Họ đâu có chiến đấu để *chấm dứt chiến tranh*. Đâu phải Eighty-Six nào cũng nghĩ giống Shin. Lena nói thế chẳng qua vì lúc nào cô ta cũng kè kè bên cạnh Shin. *Cậu ấy* muốn chấm dứt chiến tranh, nên Lena chỉ nhìn vào mỗi cậu ấy mà thôi."
+      "text": "Họ đâu có chiến đấu để *chấm dứt chiến tranh*. Đâu phải Eighty-Six nào cũng nghĩ giống Shin. Lena nói thế chẳng qua vì lúc nào cô ta cũng kè kè bên cạnh Shin. Chỉ vì *cậu* muốn chấm dứt chiến tranh mà Lena cứ thế hướng ánh nhìn về mỗi mình cậu mà thôi."
     },
     {
       "type": "paragraph",

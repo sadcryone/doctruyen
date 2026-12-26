@@ -77,7 +77,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt màu xanh lục bảo của ông sâu thẳm và khó dò tựa đại dương phương nam. Theo không còn nhớ nổi gương mặt cha mình, nhưng chắc hẳn mắt ông ấy cũng mang màu sắc tương tự."
+      "text": "Đôi mắt màu xanh lục bảo của ông sâu thẳm và khó dò tựa đại dương phương nam. Theo không còn nhớ nổi gương mặt cha mình, nhưng hẳn đôi mắt cha cũng mang màu sắc tương tự."
     },
     {
       "type": "dialogue",
@@ -93,7 +93,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Những hư hại mà Noctiluca gây ra tuy chưa đủ để biến con tàu khổng lồ ấy thành đống sắt vụn hoàn toàn, nhưng Các Quốc gia Hạm đội lại chẳng đủ nguồn lực để sửa chữa nó. Đúng như những gì Lữ đoàn Biệt kích từng được thông báo trong chiến dịch, họ không còn khả năng tái thiết Hạm đội Cô nhi nữa. Họ đang phải gom góp từng chút vật liệu ít ỏi còn sót lại, cất giữ cho viễn cảnh tái thiết hạm đội sau chiến tranh. Nhưng liệu họ có thể tự nhủ như thế đến bao giờ? Ngay cả khi chiến tranh kết thúc, có khi phải mất hàng thế kỷ nữa mới khôi phục lại được vinh quang thuở trước của hạm đội."
+      "text": "Những hư hại mà Noctiluca gây ra tuy chưa đủ để biến con tàu khổng lồ ấy thành đống sắt vụn hoàn toàn, nhưng Các Quốc gia Hạm đội lại chẳng đủ nguồn lực để sửa chữa nó. Đúng như những gì Lữ đoàn Biệt kích từng được thông báo trong chiến dịch, họ không còn khả năng tái thiết Hạm đội Mồ Côi nữa. Họ đang phải gom góp từng chút vật liệu ít ỏi còn sót lại, cất giữ cho viễn cảnh tái thiết hạm đội sau chiến tranh. Nhưng liệu họ có thể tự nhủ như thế đến bao giờ? Ngay cả khi chiến tranh kết thúc, có khi phải mất hàng thế kỷ nữa mới khôi phục lại được vinh quang thuở trước của hạm đội."
     },
     {
       "type": "narration",
@@ -121,7 +121,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Nhóc sẽ tìm thấy thôi. Mà cũng chẳng việc gì phải vội vàng. Tôi đã mất hàng năm trời tìm kiếm và phiêu bạt mới ngộ ra được đấy. Thế nên… lúc nào thấy lạc lối, lúc nào không biết phải đi đâu về đâu, thì cứ tìm tôi, tôi sẽ lắng nghe nhóc, nhóc con ạ. Suy cho cùng thì chúng ta cũng là họ hàng mà. Dù cái mối dây liên hệ đó đã cách nhau cả ngàn năm rồi.”"
+      "text": "“Nhóc sẽ tìm thấy thôi. Mà cũng chẳng việc gì phải vội vàng. Tôi đã mất hàng năm trời tìm kiếm và phiêu bạt mới ngộ ra được đấy. Thế nên… lúc nào thấy lạc lối, lúc nào không biết phải đi đâu về đâu, thì cứ tìm tôi, tôi sẽ lắng nghe nhóc, nhóc con ạ. Dẫu sao thì chúng ta cũng là họ hàng mà. Dù cái mối dây liên hệ đó đã cách nhau cả ngàn năm rồi.”"
     },
     {
       "type": "narration",

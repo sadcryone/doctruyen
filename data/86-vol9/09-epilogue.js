@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Gilwiese (được mô tả là một quý tộc trẻ trung thành với nữ đại công tước) và Svenja (bị báo chí lờ tịt cái tuổi lên mười để ca ngợi thành “tuyệt thế giai nhân”) thu hút sự chú ý rầm rộ của giới truyền thông. Chương trình thời sự nhìn qua cứ ngỡ tờ báo lá cải. Lena chỉ biết nở nụ cười dở khóc dở cười trước tình huống ấy."
+      "text": "Gilwiese (được mô tả là một quý tộc trẻ trung thành với nữ đại công tước) và Svenja (bị báo chí lờ tịt cái tuổi thiếu niên còn non nớt để ca ngợi thành “tuyệt thế giai nhân”) thu hút sự chú ý rầm rộ của giới truyền thông. Chương trình thời sự nhìn qua cứ ngỡ tờ báo lá cải. Lena chỉ biết nở nụ cười dở khóc dở cười trước tình huống ấy."
     },
     {
       "type": "paragraph",
@@ -25,7 +25,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi đoán Nữ Đại Công tước Brantolote đã giật dây chuyện này đấy. Dẫu sao đó cũng là lý do trung đoàn kia tồn tại mà.”"
+      "text": "“Tôi đoán Nữ Đại công tước Brantolote đã giật dây chuyện này đấy. Dẫu sao đó cũng là lý do trung đoàn kia tồn tại mà.”"
     },
     {
       "type": "dialogue",
