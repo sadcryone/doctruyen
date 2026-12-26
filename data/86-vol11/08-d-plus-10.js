@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Hỗ trợ di tản cho chính những kẻ đã bức hại mình—nước Cộng hòa. Dù nhận lệnh chiến đấu để bảo vệ công dân Cộng hòa, những người lính trẻ măng này chẳng hề để lộ chút khó chịu hay bận tâm nào trên gương mặt. Trái lại, họ vẫn trò chuyện rôm rả, lấy chính điều đó làm cớ để đùa cợt và cười lớn khi nhắc về nhiệm vụ cứu trợ trước mắt."
+      "text": "Hỗ trợ di tản cho chính những kẻ đã bức hại mình—nước Cộng hòa. Dù nhận lệnh chiến đấu để bảo vệ công dân Cộng hòa, những người lính trẻ măng này chẳng hề lộ chút khó chịu hay bận tâm nào. Trái lại, họ vẫn trò chuyện rôm rả, lấy chính điều đó làm cớ để đùa cợt và cười vang khi nhắc về nhiệm vụ cứu trợ trước mắt."
     },
     {
       "type": "dialogue",
@@ -77,15 +77,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Hiện thân sống động của sắc đỏ—đứng đó với mái tóc đỏ như máu, chiếc váy đỏ thẫm, chiếc vương miện hồng ngọc và điểm xuyết bằng tấm áo choàng đỏ tươi—hay nói cách khác, linh vật của Trung đoàn Tự do Myrmecoleo thuộc Đại Công quốc Brantolote, Svenja Brantolote, cất tiếng gọi cậu với vẻ phấn khích sôi nổi."
+      "text": "Hiện thân sống động của sắc đỏ—mái tóc đỏ như máu, chiếc váy đỏ thẫm, vương miện hồng ngọc điểm xuyết tấm áo choàng đỏ tươi—hay nói cách khác, linh vật của Trung đoàn Tự do Myrmecoleo thuộc Đại Công quốc Brantolote, Svenja Brantolote, cất tiếng gọi cậu đầy phấn khích."
     },
     {
       "type": "narration",
-      "text": "Ngoảnh mặt làm ngơ cô bé, Shin hướng sự chú ý về phía chỉ huy Trung đoàn Tự do Myrmecoleo, Thiếu tá Gilweise Günter. Shin không hề thiếu ngủ, nhưng bây giờ vẫn còn là sáng sớm. Nếu là Frederica thì cậu còn xử lý được, nhưng cậu chẳng còn tâm trí đâu mà đối phó với một đứa trẻ nói năng the thé."
+      "text": "Ngoảnh mặt làm ngơ thiếu nữ kia, Shin hướng sự chú ý về phía chỉ huy Trung đoàn Tự do Myrmecoleo, Thiếu tá Gilweise Günter. Shin không hề thiếu ngủ, nhưng bây giờ vẫn còn sáng sớm. Nếu là Frederica thì cậu còn xử lý được, chứ cậu chẳng hơi đâu đối phó với một cô tiểu thư ăn nói the thé thế này."
     },
     {
       "type": "dialogue",
-      "text": "“Tôi nghe nói dù là đơn vị tập kích, Trung đoàn Tự do của anh cũng bị điều ra đóng giữ tuyến đầu sao?” cậu hỏi, giơ một tay lên đẩy đầu cô bé lại khi cô nhóc cứ sấn sổ lao vào mình, la hét om sòm."
+      "text": "“Tôi nghe nói dù là đơn vị tập kích, Trung đoàn Tự do của anh cũng bị điều ra đóng giữ tuyến đầu sao?” cậu hỏi, giơ một tay ấn đầu cô lại khi cô cứ sấn sổ lao vào, la hét om sòm."
     },
     {
       "type": "narration",
@@ -97,11 +97,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Hai người họ hiện đang đứng tại chiến tuyến mới nhất của mặt trận phía tây, phòng tuyến thứ ba thuộc tuyến Saentis–Historics. Nơi đây vốn đã có sẵn các lô cốt, chướng ngại vật chống tăng bằng bê tông (răng rồng) và bệ pháo chống tăng. Khi chiến tuyến phải lùi lại, những công sự này được gia cố thêm bằng một bãi mìn rải dày đặc được thiết lập vội vã."
+      "text": "Hai người họ hiện đang đứng tại chiến tuyến mới nhất của mặt trận phía tây, phòng tuyến thứ ba thuộc tuyến Saentis–Historics. Nơi đây vốn đã có sẵn lô cốt, chướng ngại vật chống tăng bằng bê tông—tức răng rồng—cùng bệ pháo chống tăng. Khi chiến tuyến phải lùi lại, các công sự này được gia cố thêm bằng một bãi mìn rải dày đặc thiết lập vội vã."
     },
     {
       "type": "narration",
-      "text": "Ngoài ra, họ còn mang tới các giàn giáo sắt để chế thành chướng ngại vật chống tăng cùng một hàng pháo chống tăng. Nhiều lô cốt bê tông cốt thép khác cũng đang được gấp rút xây dựng. Họ đang cố thiết lập những công sự tối thiểu cần thiết cho một phòng tuyến dự bị nhanh nhất có thể. Công việc ấy đang diễn ra rầm rộ dọc khắp tuyến Saentis–Historics."
+      "text": "Ngoài ra, họ còn chở tới các giàn giáo sắt để dựng thành chướng ngại vật chống tăng cùng một hàng pháo chống tăng. Nhiều lô cốt bê tông cốt thép khác cũng đang được gấp rút xây dựng. Họ đang cố thiết lập những công sự tối thiểu cho một phòng tuyến dự bị nhanh nhất có thể, và công việc ấy đang diễn ra rầm rộ dọc khắp tuyến Saentis–Historics."
     },
     {
       "type": "narration",
@@ -117,7 +117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin và đồng đội cũng cảm thấy mình đã thất bại trong việc ngăn chặn thảm họa này kịp lúc. Dẫu sao thì, họ đã nhìn thấy một tháp Pháo Điện Từ Gia Tốc trước cả Svenja và Gilweise hơn một tháng trời. Trong Chiến dịch Ngọn Tháp Ảo Ảnh—và ngay trong lần xuất quân đầu tiên của Lữ đoàn Biệt kích ở Chiến dịch Mê Cung Ngầm Charité. Giá như họ đoán trước được tên lửa vệ tinh, giá như họ nhìn thấy đại họa này ập đến ngay từ lúc đó…"
+      "text": "Shin và đồng đội cũng cảm thấy mình đã thất bại trong việc ngăn chặn thảm họa này kịp lúc. Chính họ cũng đã nhìn thấy một tháp Pháo Điện Từ Gia Tốc trước cả Svenja và Gilweise hơn một tháng trời—trong Chiến dịch Tháp Ảo Ảnh, và ngay trong lần xuất quân đầu tiên của Lữ đoàn Biệt kích ở Chiến dịch Mê Cung Ngầm Charité. Giá như họ đoán trước được tên lửa vệ tinh, giá như họ nhìn thấy đại họa này ập đến ngay từ lúc đó…"
     },
     {
       "type": "narration",
@@ -205,7 +205,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Gilweise nhún vai. Chuyện của cô bé chỉ có thế thôi sao? Hơn nữa, việc cô bé quên hỏi cũng chẳng liên quan gì; nếu cô bé mà hỏi bằng cái giọng đó thì Shin cũng chẳng thèm trả lời đâu."
+      "text": "Gilweise nhún vai. Chuyện của Công chúa chỉ có thế thôi sao? Hơn nữa, việc cô quên hỏi cũng chẳng liên quan gì; nếu cô mà hỏi bằng cái giọng đó thì Shin cũng chẳng thèm trả lời đâu."
     },
     {
       "type": "dialogue",
@@ -245,7 +245,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Bức tường Gran Mur dần hiện ra trong tầm mắt. Khi Undertaker và các cỗ Reginleif phóng như bay dưới ánh nắng buổi sớm mùa thu, đoàn tàu đầu tiên từ Liên bang hướng về Cộng hòa lao vút qua."
+      "text": "Bức tường Gran Mur dần hiện ra trong tầm mắt. Khi Undertaker và các cỗ Reginleif phóng như bay dưới ánh nắng sớm mùa thu, đoàn tàu đầu tiên từ Liên bang hướng về Cộng hòa lao vút qua."
     },
     {
       "type": "scene-break",
@@ -261,7 +261,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Trên cương vị tư lệnh lực lượng viễn chinh cứu viện, Thiếu tướng Richard Altner đang ở sở chỉ huy đặt tại Điểm Sacra, bên trong nhà ga đường sắt cao tốc cũ của thành phố Ilex thuộc Khu Tám Mươi Ba. Để bảo đảm họ có thể được bảo vệ bởi lực lượng tối thiểu còn lại ở Cộng hòa, toàn bộ dân số Cộng hòa đã được di dời về Khu Tám Mươi Ba cùng ba khu lân cận tùy theo khung giờ khởi hành."
+      "text": "Trên cương vị tư lệnh lực lượng viễn chinh cứu viện, Thiếu tướng Richard Altner đang ở sở chỉ huy đặt tại Điểm Sacra, bên trong nhà ga đường sắt cao tốc cũ của thành phố Ilex thuộc Khu Tám Mươi Ba. Để bảo đảm lực lượng tối thiểu còn lại ở Cộng hòa có thể bảo vệ họ, toàn bộ dân số Cộng hòa đã được di dời về Khu Tám Mươi Ba cùng ba khu lân cận tùy theo khung giờ khởi hành."
     },
     {
       "type": "narration",
@@ -321,7 +321,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Dưới sự hướng dẫn của quân cảnh Liên bang, binh lính và sĩ quan quân đội chen chúc nhét mình vào tàu, tràn vào các toa như một cơn lũ. Ở sân ga đối diện—nơi dùng để xuống tàu tại Cộng hòa—một đoàn tàu khác vừa tới, trống rỗng sau khi đã trả dân tị nạn ở nước bạn. Nó đang chờ chuyển ghi. Tự mình kéo theo vài chục toa tàu, chẳng bao lâu nữa đoàn tàu này sẽ chở đi không biết bao nhiêu dân tị nạn."
+      "text": "Dưới sự hướng dẫn của quân cảnh Liên bang, binh lính và sĩ quan chen chúc nhét mình vào tàu, tràn vào các toa như một cơn lũ. Ở sân ga đối diện—nơi dùng để xuống tàu tại Cộng hòa—một đoàn tàu khác vừa tới, trống rỗng sau khi đã trả dân tị nạn ở nước bạn, đang chờ chuyển ghi. Tự mình kéo theo vài chục toa xe, chẳng bao lâu nữa đoàn tàu này sẽ chở đi không biết bao nhiêu dân tị nạn."
     },
     {
       "type": "narration",
@@ -329,11 +329,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Dưới sự canh gác của binh lính Cộng hòa—hẳn là các sĩ quan cấp úy sẽ di tản vào các chuyến buổi chiều và buổi tối—họ băng qua quảng trường trống trải rồi lặng lẽ tiến vào nhà ga."
+      "text": "Dưới sự canh gác của binh lính Cộng hòa—hẳn là các sĩ quan cấp úy sẽ di tản vào các chuyến chiều và tối—họ băng qua quảng trường trống trải rồi lặng lẽ tiến vào nhà ga."
     },
     {
       "type": "narration",
-      "text": "Họ bỏ mặc những công dân mà mình có trách nhiệm bảo vệ ở lại phía sau, chẳng buồn liếc mắt lấy một cái về phía những cuộc cãi vã đang nổ ra giữa dân thường bị bỏ rơi với đám lính canh gác."
+      "text": "Họ bỏ mặc những công dân mà mình có trách nhiệm bảo vệ ở lại phía sau, chẳng buồn liếc mắt lấy một cái về phía những cuộc cãi vã đang nổ ra giữa thường dân bị bỏ rơi với đám lính canh gác."
     },
     {
       "type": "narration",
@@ -389,7 +389,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nghe những lời này, Shin cảm thấy chán nản đến tột cùng. Cậu thấy ghê tởm—không phải ghê tởm bọn họ, mà là ghê tởm chính bản thân mình. Sao trước đây cậu có thể khăng khăng rằng thế giới và loài người chẳng hề tươi đẹp được chứ? Cậu cứ ngỡ mình đã nhìn thấu mọi dáng vẻ xấu xí của con người rồi, thế mà vẫn còn quá nhiều sự xấu xa bị giấu kín trước mắt cậu."
+      "text": "Nghe những lời này, Shin cảm thấy chán nản đến tột cùng. Cậu thấy ghê tởm—không phải ghê tởm bọn họ, mà là ghê tởm chính bản thân mình. Sao trước đây cậu có thể khăng khăng rằng thế giới và loài người chẳng hề tươi đẹp được chứ? Cậu cứ ngỡ mình đã nhìn thấu mọi dáng vẻ xấu xí của con người rồi, thế mà vẫn còn quá nhiều sự dơ bẩn bị giấu kín trước mắt cậu."
     },
     {
       "type": "narration",
@@ -489,7 +489,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Quảng trường chỉ có duy nhất một lối vào, và hai bên cổng chất thành những gò túi hành lý cao ngất. Một sĩ quan trẻ đứng ở đó bị người gác cổng thẳng tay ném cuốn album dày cộp anh ta mang theo vào đống đồ bỏ đi, thế là anh ta nổi điên gào thét vào mặt người kia."
+      "text": "Quảng trường chỉ có duy nhất một lối vào, hai bên cổng chất thành những gò túi hành lý cao ngất. Một sĩ quan trẻ đứng ở đó bị người gác cổng thẳng tay ném cuốn album dày cộp anh ta mang theo vào đống đồ bỏ đi, thế là anh ta nổi điên gào thét vào mặt người kia."
     },
     {
       "type": "narration",
@@ -545,7 +545,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Họ túm cổ xô xát và chửi rủa lẫn nhau. Thường dân tóc bạc cãi vã với binh lính mang cùng màu tóc màu mắt với mình. Sự xấu xí của tất cả những chuyện đó khiến lòng Tohru dâng lên một cảm xúc đắng ngắt. Trước khi chiến dịch bắt đầu, Kurena đã nói rằng các Eighty-Six không đáng phải chịu đựng cảnh này."
+      "text": "Họ túm cổ xô xát và chửi rủa lẫn nhau. Thường dân tóc bạc cãi vã với binh lính mang cùng màu tóc màu mắt với mình. Sự xấu xí của tất cả những chuyện đó khiến lòng Tohru dâng lên vị đắng chát. Trước khi chiến dịch bắt đầu, Kurena đã nói rằng các Eighty-Six không đáng phải chịu đựng cảnh này."
     },
     {
       "type": "narration",
@@ -661,7 +661,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Thứ khoái cảm đen tối của kẻ mạnh khi thống trị những kẻ xung quanh mình."
+      "text": "Thứ khoái cảm đen tối của kẻ mạnh khi thống trị những kẻ xung quanh."
     },
     {
       "type": "dialogue",
@@ -725,7 +725,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nhưng cậu không muốn tự tay đẩy họ vào số phận đó. Dẫu sao thì…"
+      "text": "Nhưng cậu không muốn tự tay đẩy họ vào số phận đó. Vả lại…"
     },
     {
       "type": "dialogue",
@@ -865,7 +865,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Những đoàn tàu xuôi ngược từ Liên bang và về Liên bang nối đuôi nhau chạy qua. Từng hàng phương tiện sơn màu kim loại đen—xe tải vận tải cùng những cỗ Vánagandr hộ tống chúng—lăn bánh dọc theo hai bên tuyến đường sắt cao tốc. Chúng hiên ngang tiến bước dưới ánh mặt trời đang nghiêng bóng, bảo vệ những chiếc xe tải chở đầy trang thiết bị và vật tư quý giá cần đưa về Liên bang."
+      "text": "Những đoàn tàu xuôi ngược từ Liên bang về Cộng hòa rồi quay đầu trở lại nối đuôi nhau chạy qua. Từng hàng phương tiện sơn màu kim loại đen—xe tải vận tải cùng những cỗ Vánagandr hộ tống—lăn bánh dọc theo hai bên tuyến đường sắt cao tốc. Chúng hiên ngang tiến bước dưới ánh mặt trời đang nghiêng bóng, bảo vệ những chiếc xe tải chở đầy trang thiết bị và vật tư quý giá cần đưa về Liên bang."
     },
     {
       "type": "narration",
@@ -993,7 +993,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cậu đã chế giễu anh ấy, mà chẳng hề hay biết rằng anh ấy đang đi tìm người em trai đã trở thành Eighty-Six của mình. Đang tìm kiếm Claude."
+      "text": "Cậu đã chế giễu anh trai, mà chẳng hề hay biết rằng anh đang đi tìm người em trai đã trở thành Eighty-Six của mình. Đang tìm kiếm Claude."
     },
     {
       "type": "dialogue",
@@ -1073,7 +1073,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ai đó nắm lấy cánh tay cậu, nhẹ nhàng kéo cậu ra khỏi hàng người tị nạn. Ngước mắt lên, cậu trông thấy một chàng lính trẻ của Liên bang trong bộ quân phục màu xanh thép. Anh có mái tóc vàng nâu nhạt cùng đôi mắt màu ngọc bích, trông lớn hơn cậu vài tuổi."
+      "text": "Ai đó nắm lấy cánh tay cậu, nhẹ nhàng kéo cậu ra khỏi hàng người tị nạn. Ngước mắt lên, cậu trông thấy một chàng lính trẻ Liên bang trong bộ quân phục màu xanh thép. Anh có mái tóc vàng nâu nhạt cùng đôi mắt màu ngọc bích, trông lớn hơn cậu vài tuổi."
     },
     {
       "type": "narration",
@@ -1143,7 +1143,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Trách nhiệm của cô trên cương vị chỉ huy là bảo đảm hàng nghìn cỗ Reginleif trải rộng dọc theo tuyến đường dài bốn trăm kilômét có thể rút lui một cách trật tự, đúng thời điểm và theo đúng trình tự."
+      "text": "Trách nhiệm của cô trên cương vị chỉ huy là bảo đảm hàng nghìn cỗ Reginleif trải rộng dọc theo tuyến đường dài bốn trăm kilômét có thể rút lui trật tự, đúng thời điểm và theo đúng trình tự."
     },
     {
       "type": "narration",
@@ -1291,7 +1291,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Đậu phụ với súp miso là cái quái gì thế này?”"
+      "text": "“Đậu phụ nấu súp miso là cái quái gì thế này?”"
     },
     {
       "type": "dialogue",
@@ -1459,7 +1459,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Dĩ nhiên, có những người vẫn chạy mà vẫn chết như thường. Cuộc đại tấn công vốn dĩ là như thế. Cái chết đến một cách bừa bãi và công bằng khi chọn nạn nhân. Suy nghĩ hay hành động của một người trong đời chẳng tạo ra mấy khác biệt."
+      "text": "Dĩ nhiên, có những người vẫn chạy mà vẫn chết như thường. Cuộc đại tấn công vốn dĩ là như thế. Cái chết ập xuống bừa bãi mà cũng thật công bằng khi chọn nạn nhân. Suy nghĩ hay hành động của một người trong đời chẳng tạo ra mấy khác biệt."
     },
     {
       "type": "narration",
@@ -1603,7 +1603,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Vậy nên chúng ta hãy đi ngắm vùng biển phương nam đi. Hãy đi xem tảo phát sáng thắp sáng mặt biển ở Các Quốc Gia Hạm Đội. Và cả bụi kim cương cùng cực quang ở Liên hiệp Vương quốc nữa.”"
+      "text": "“Vậy nên chúng ta hãy đi ngắm vùng biển phương nam đi. Hãy đi xem tảo phát sáng thắp sáng mặt biển ở Các Quốc gia Hạm đội. Và cả bụi kim cương cùng cực quang ở Liên hiệp Vương quốc nữa.”"
     },
     {
       "type": "narration",
@@ -1771,7 +1771,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "thought",
-      "text": "Dẫu sao thì, chúng ta chưa từng cứu được họ."
+      "text": "Bởi lẽ, bọn mình chưa từng cứu nổi những con người ấy."
     },
     {
       "type": "narration",
@@ -1783,7 +1783,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cậu từng thấy những đứa trẻ còn nhỏ hơn cả cô bé bị lính gác bắt cóc để đem bán vào trong bức tường kiếm tiền tiêu vặt. Ngay cả khi cuối cùng bị đẩy ra chiến trường, một nữ đồng đội trong phi đội của cậu cũng lọt vào mắt xanh của đám lính. Tin đồn bảo rằng cô ấy đã bị bán cho một gã nhà giàu nào đó ở Khu Một."
+      "text": "Cậu từng thấy những đứa trẻ còn nhỏ hơn cả cô bé bị lính gác bắt cóc để đem bán vào trong bức tường kiếm tiền tiêu vặt. Ngay cả khi cuối cùng bị đẩy ra chiến trường, một nữ đồng đội trong phi đội của cậu cũng lọt vào mắt xanh của đám lính. Tin đồn bảo rằng cô gái đó đã bị bán cho một gã nhà giàu nào đó ở Khu Một."
     },
     {
       "type": "narration",
@@ -1867,11 +1867,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vì lẽ đó, điều tất yếu xảy ra là dù vẫn chưa sánh ngang được với Morpho, nó vẫn là một tháp pháo khổng lồ có khả năng phóng những viên đạn cực lớn ở vận tốc cực cao—đồng nghĩa kích thước của nó đồ sộ đến mức việc di chuyển giữa các vị trí trở thành vấn đề nan giải. Và vì đây là vũ khí của Liên bang đặt ưu tiên bảo vệ lãnh thổ lên hàng đầu, giải pháp được đề xuất cho bài toán ấy là tận dụng mạng lưới đường sắt trải rộng khắp đất nước. Dẫu sao thì, đường sắt ngay từ đầu đã được xây dựng để vận chuyển khối lượng lớn."
+      "text": "Vì lẽ đó, điều tất yếu xảy ra là dù vẫn chưa sánh ngang được với Morpho, nó vẫn là một tháp pháo khổng lồ có khả năng phóng những viên đạn cực lớn ở vận tốc cực cao—đồng nghĩa kích thước của nó đồ sộ đến mức việc di chuyển giữa các vị trí trở thành vấn đề nan giải. Và vì đây là vũ khí của Liên bang đặt ưu tiên bảo vệ lãnh thổ lên hàng đầu, giải pháp được đề xuất cho bài toán ấy là tận dụng mạng lưới đường sắt trải rộng khắp đất nước. Vốn dĩ, đường sắt ngay từ đầu đã được xây dựng để vận chuyển khối lượng lớn."
     },
     {
       "type": "narration",
-      "text": "Và trớ trêu thay, Liên bang lại phát triển nguyên mẫu Trauerschwan của mình dưới dạng pháo đường sắt, giống hệt con Morpho mà nó được sinh ra để chống lại. Tuy nhiên, chiến trường đầu tiên của nó lại là Thần quốc xa xôi. Nó bị tung vào thực chiến sớm hơn dự kiến rất nhiều—và theo một cách chắc chắn là vô cùng liều lĩnh. Trong trận đánh đó, người ta đã lắp chân vào cho nó, buộc nó phải tự bước đi."
+      "text": "Và trớ trêu thay, Liên bang lại phát triển nguyên mẫu Trauerschwan của mình dưới dạng pháo đường sắt, giống hệt con Morpho mà nó được sinh ra để chống lại. Tuy nhiên, chiến trường đầu tiên của nó lại là Thánh Quốc xa xôi. Nó bị tung vào thực chiến sớm hơn dự kiến rất nhiều—và theo kiểu hết sức liều lĩnh. Trong trận đánh đó, người ta đã lắp chân vào cho nó, buộc nó phải tự bước đi."
     },
     {
       "type": "narration",
@@ -1907,7 +1907,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Với nòng pháo dài ba mươi mét đang khóa chặt vào tọa độ mục tiêu dự kiến, con Morpho thoáng bị phân tâm bởi cảnh báo từ radar của mình. Đây là một đơn vị Legion đạt được trí tuệ nhờ tích hợp mạng lưới thần kinh của một con người đã chết—một Kẻ Chăn Cừu, theo cách loài người gọi chúng. Cũng như nhiều Kẻ Chăn Cừu khác, trú ngụ bên trong nó là nhân cách của một con người đã bỏ mạng tại Khu 86, một đơn vị chỉ huy của đạo quân bóng ma này."
+      "text": "Với nòng pháo dài ba mươi mét đang khóa chặt vào tọa độ mục tiêu dự kiến, con Morpho thoáng bị phân tâm bởi cảnh báo từ radar của mình. Đây là một đơn vị Legion đạt được trí tuệ nhờ tích hợp mạng lưới thần kinh của một con người đã chết—một Shepherd, theo cách loài người gọi chúng. Cũng như nhiều Shepherd khác, trú ngụ bên trong nó là nhân cách của một con người đã bỏ mạng tại Khu 86, một đơn vị chỉ huy của đạo quân bóng ma này."
     },
     {
       "type": "narration",

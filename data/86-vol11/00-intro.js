@@ -46,7 +46,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
       "type": "image",
       "src": "images/86-vol11/chars_2.jpg",
       "caption": "Giới thiệu Nhân vật (Phần 2): Grethe, Annette, Shiden, Shana, Rito, Michihi, Dustin, Marcel, Yuuto, Olivia, Vika, Lerche",
-      "note": "Grethe — Đại tá chỉ huy Lữ đoàn Biệt kích Tám Sáu.\nAnnette — Bạn thuở nhỏ của Shin và trưởng bộ phận nghiên cứu Para-RAID.\nShiden — Đội trưởng đội hộ vệ riêng của Lena.\nShana — [ĐÃ HY SINH] Cựu đội phó của Shiden từ thời Khu 86.\nRito & Michihi — Các chiến binh Eighty-Six gia nhập Lữ đoàn Biệt kích.\nDustin — Cựu sinh viên Cộng hòa tình nguyện gia nhập Lữ đoàn Biệt kích.\nMarcel — Cựu phi công Feldreß chuyển sang làm nhân viên hỗ trợ trên xe chỉ huy của Lena.\nYuuto — [ĐỂ TRỐNG] Chiến binh Eighty-Six có năng lực chỉ huy xuất sắc.\nOlivia — Sĩ quan cố vấn từ Đồng minh Wald.\nVika & Lerche — Hoàng tử thứ năm của Roa Gracia và Sirin đầu tiên.",
+      "note": "Grethe — Đại tá chỉ huy Lữ đoàn Biệt kích Tám Sáu.\nAnnette — Bạn thuở nhỏ của Shin và trưởng bộ phận nghiên cứu Para-RAID.\nShiden — Đội trưởng đội hộ vệ riêng của Lena.\nShana — [ĐÃ HY SINH] Cựu đội phó của Shiden từ thời Khu 86.\nRito & Michihi — Các chiến binh Eighty-Six gia nhập Lữ đoàn Biệt kích.\nDustin — Cựu sinh viên Cộng hòa tình nguyện gia nhập Lữ đoàn Biệt kích.\nMarcel — Cựu Tác chiến viên Feldreß chuyển sang làm nhân viên hỗ trợ trên xe chỉ huy của Lena.\nYuuto — [ĐỂ TRỐNG] Chiến binh Eighty-Six có năng lực chỉ huy xuất sắc.\nOlivia — Sĩ quan cố vấn từ Đồng minh Wald.\nVika & Lerche — Hoàng tử thứ năm của Roa Gracia và Sirin đầu tiên.",
       "alt": "Giới thiệu nhân vật Tập 11 phần 2"
     }
   ]

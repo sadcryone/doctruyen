@@ -21,7 +21,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Phi đội Spearhead, bãi chôn thây cuối cùng ở mặt trận phía đông Khu 86, nơi sau khi mãn hạn sáu tháng phục vụ, các Processor luôn bị đẩy tới để nhận lấy cái chết. Cầu mong cho ít nhất những Processor cuối cùng của phi đội này có thể sống sót."
+      "text": "Phi đội Spearhead, bãi chôn thây cuối cùng ở mặt trận phía đông Khu 86, nơi các Processor mãn hạn sáu tháng phục vụ luôn bị đẩy tới để chịu chết. Cầu mong cho ít nhất những Processor cuối cùng của phi đội này có thể sống sót."
     },
     {
       "type": "thought",
@@ -37,11 +37,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nếu người vợ và cô con gái đã khuất của ông, chí ít không bị Legion cướp mất, thì chắc chắn họ đang chờ ông ở thế giới bên kia. Chỉ cần thế thôi là đủ rồi. Ông chẳng mong cầu gì hơn thế nữa."
+      "text": "Nếu người vợ và cô con gái đã khuất của ông chí ít không bị Legion cướp mất, thì chắc chắn họ đang chờ ông ở thế giới bên kia. Chỉ cần thế thôi là đủ rồi. Ông chẳng mong cầu gì hơn thế nữa."
     },
     {
       "type": "narration",
-      "text": "Nếu hai người phụ nữ ông yêu thương nhất không còn bị giam cầm nơi chiến trường, vậy thì khi ông bước sang bên kia… Nếu ông tự kết liễu mình trước khi lũ quái vật sắt vụn ghê tởm này cướp đi xác thân, ông sẽ lại được đoàn tụ cùng họ."
+      "text": "Nếu hai người phụ nữ ông yêu thương nhất không còn bị giam cầm nơi chiến trường, vậy thì khi ông bước sang bên kia… Nếu ông tự kết liễu mình trước khi lũ quái vật sắt vụn ghê tởm này cướp đi thân xác, ông sẽ lại được đoàn tụ cùng họ."
     },
     {
       "type": "narration",

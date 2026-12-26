@@ -5,7 +5,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
   "content": [
     {
       "type": "narration",
-      "text": "Lữ đoàn Biệt kích Tám Sáu hành quân dọc theo tuyến đường sắt cao tốc dài bốn trăm cây số kéo dài từ thành phố Berledephadel thuộc Liên bang đến nhà ga thành phố Ilex cũ, triển khai thành một đội hình phòng ngự mỏng và kéo dài. Họ di chuyển tựa một sợi chỉ căng dọc theo hai đường ray bắc và nam của tuyến đường sắt cao tốc, từ từ thu hồi ngược theo tuyến rút quân của Liên bang."
+      "text": "Lữ đoàn Biệt kích Tám Sáu hành quân dọc theo tuyến đường sắt cao tốc dài bốn trăm kilômét kéo dài từ thành phố Berledephadel thuộc Liên bang đến nhà ga thành phố Ilex cũ, triển khai thành một đội hình phòng ngự mỏng và kéo dài. Họ di chuyển tựa một sợi chỉ căng dọc theo hai đường ray bắc và nam của tuyến đường sắt cao tốc, từ từ thu hồi ngược theo tuyến rút quân của Liên bang."
     },
     {
       "type": "narration",
@@ -29,11 +29,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Để các cỗ máy bọc thép có thể di chuyển bất chấp trọng lượng khổng lồ hay thực hiện các động tác tác chiến, chúng cần được tiếp tế liên tục. Vì thế, từng đơn vị lần lượt rời khỏi phòng tuyến để nhận pin năng lượng và đạn dược từ các Scavenger, đồng thời cho các Processor chút thời gian tối thiểu để ăn uống và nghỉ ngơi. Trọng trách sắp xếp thứ tự rút khỏi tuyến cho từng đơn vị rơi vào tay Lena và các sĩ quan khác, sao cho không xảy ra bất kỳ sự chậm trễ hay lỗ hổng nào trên phòng tuyến. Để toàn bộ Lữ đoàn Biệt kích có thể vận hành tựa một sinh vật sống duy nhất trải dài suốt bốn trăm cây số."
+      "text": "Để các cỗ máy bọc thép có thể di chuyển bất chấp trọng lượng khổng lồ hay thực hiện các động tác tác chiến, chúng cần được tiếp tế liên tục. Vì thế, từng đơn vị lần lượt rời khỏi phòng tuyến để nhận pin năng lượng và đạn dược từ các Scavenger, đồng thời cho các Processor chút thời gian tối thiểu để ăn uống và nghỉ ngơi. Trọng trách sắp xếp thứ tự rút khỏi tuyến cho từng đơn vị rơi vào tay Lena và các sĩ quan khác, sao cho không xảy ra bất kỳ sự chậm trễ hay lỗ hổng nào trên phòng tuyến. Để toàn bộ Lữ đoàn Biệt kích có thể vận hành tựa một sinh vật sống duy nhất trải dài suốt bốn trăm kilômét."
     },
     {
       "type": "narration",
-      "text": "May mắn thay, lực lượng chủ lực của Legion vẫn đang bị cầm chân tại các phòng tuyến chính của Liên bang và Liên hiệp Vương quốc, đồng nghĩa với việc chúng chỉ có thể điều động rất ít đơn vị tới cản trở cuộc rút quân của Lữ đoàn Biệt kích. Và bởi Reginleif nhanh hơn hầu hết các chủng loại Legion ngoại trừ Grauwolf, họ đã cắt đuôi được phần lớn quân Legion quanh nước Cộng hòa."
+      "text": "May mắn thay, lực lượng chủ lực của Legion vẫn đang bị cầm chân tại các phòng tuyến chính của Liên bang và Liên hiệp Vương quốc, đồng nghĩa với việc chúng chỉ có thể điều động rất ít đơn vị tới cản trở cuộc rút quân của Lữ đoàn Biệt kích. Và vì Reginleif nhanh hơn hầu hết các chủng loại Legion ngoại trừ Grauwolf, họ đã cắt đuôi được phần lớn quân Legion quanh nước Cộng hòa."
     },
     {
       "type": "narration",
@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Bị phá hủy bởi pháo kích."
+      "text": "Thủ phạm chính là pháo kích."
     },
     {
       "type": "dialogue",
@@ -109,7 +109,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chỉ còn cách ranh giới lãnh thổ Legion đúng năm mươi cây số nữa thôi — gần đến mức sắp thoát ra ngoài tới nơi rồi. Xem ra việc tiến gần hơn về phía lãnh thổ Liên bang lại vô tình phản tác dụng với họ. Bởi Legion đang giao chiến với Liên bang, toàn bộ lực lượng của chúng đều tập trung dày đặc tại tiền tuyến, nơi đôi bên đang giằng co bất phân thắng bại."
+      "text": "Chỉ còn cách ranh giới lãnh thổ Legion đúng năm mươi kilômét nữa thôi — gần đến mức sắp thoát ra ngoài tới nơi rồi. Xem ra việc tiến gần hơn về phía lãnh thổ Liên bang lại vô tình phản tác dụng với họ. Bởi Legion đang giao chiến với Liên bang, toàn bộ lực lượng của chúng đều tập trung dày đặc tại tiền tuyến, nơi đôi bên đang giằng co bất phân thắng bại."
     },
     {
       "type": "narration",
@@ -125,11 +125,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Với tư cách chỉ huy chiến thuật kiêm đội trưởng, Suiu vô cùng cay cú vì đã để lọt đòn này, song đây không phải lỗi của Sư đoàn Thiết giáp số 4. Họ biết rõ kẻ địch có pháo binh và họ đang tiến vào một vùng nguy hiểm tiềm tàng. Nhưng lũ Skorpion vốn đang đấu pháo với pháo binh Liên bang ở cách đó bảy mươi cây số lại đột ngột đổi hướng nòng và trút một loạt đạn tập trung vào khu vực mà Sư đoàn Thiết giáp số 4 có nhiệm vụ bảo vệ. Thế nên các phi đội buộc phải tản ra để giảm thiểu thiệt hại."
+      "text": "Với tư cách chỉ huy chiến thuật kiêm đội trưởng, Suiu vô cùng cay cú vì đã để lọt đòn này, song đây không phải lỗi của Sư đoàn Thiết giáp số 4. Họ biết rõ kẻ địch có pháo binh và họ đang tiến vào một vùng nguy hiểm tiềm tàng. Nhưng lũ Skorpion vốn đang đấu pháo với pháo binh Liên bang ở cách đó bảy mươi kilômét lại đột ngột đổi hướng nòng và trút một loạt đạn tập trung vào khu vực mà Sư đoàn Thiết giáp số 4 có nhiệm vụ bảo vệ. Thế nên các phi đội buộc phải tản ra để giảm thiểu thiệt hại."
     },
     {
       "type": "narration",
-      "text": "Nhưng họ không chỉ bị kìm chân mà còn phải bảo vệ hàng chục cây số đường ray — thứ mục tiêu vừa dễ ngắm bắn lại vừa khó phòng thủ. Do đó, họ đã thất bại trong việc bảo vệ tuyến đường sắt cao tốc."
+      "text": "Nhưng họ không chỉ bị kìm chân mà còn phải bảo vệ hàng chục kilômét đường ray — thứ mục tiêu vừa dễ ngắm bắn lại vừa khó phòng thủ. Do đó, họ đã thất bại trong việc bảo vệ tuyến đường sắt cao tốc."
     },
     {
       "type": "narration",
@@ -141,7 +141,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Có lẽ chúng ta nên cho rằng chúng đã chờ sẵn chúng ta đi đến tận đây… Chúng bắn cả một loạt đạn từ cách xa bảy mươi cây số thẳng vào đường ray mà không cần bắn thử lấy một phát. Chúng bắn trúng đường ray không trượt phát nào suốt hàng chục cây số, nhưng đoàn tàu sơ tán lại chẳng hề hấn gì.”"
+      "text": "“Có lẽ chúng ta nên cho rằng chúng đã chờ sẵn chúng ta đi đến tận đây… Chúng bắn cả một loạt đạn từ cách xa bảy mươi kilômét thẳng vào đường ray mà không cần bắn thử lấy một phát. Chúng bắn trúng đường ray không trượt phát nào suốt hàng chục kilômét, nhưng đoàn tàu sơ tán lại chẳng hề hấn gì.”"
     },
     {
       "type": "dialogue",
@@ -153,7 +153,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chúng tấn công chính xác vào đường ray với sự tự tin tuyệt đối rằng mình không cần phải phá hủy đoàn tàu. Và chúng cũng chẳng cần bắn thử hiệu chỉnh — chúng đã thu thập dữ liệu xạ kích từ trước và sử dụng đạn tăng tầm đáy rỗng để kéo dài tầm bắn lên tới bảy mươi cây số."
+      "text": "Chúng tấn công chính xác vào đường ray với sự tự tin tuyệt đối rằng mình không cần phải phá hủy đoàn tàu. Và chúng cũng chẳng cần bắn thử hiệu chỉnh — chúng đã thu thập dữ liệu xạ kích từ trước và sử dụng đạn tăng tầm đáy rỗng để kéo dài tầm bắn lên tới bảy mươi kilômét."
     },
     {
       "type": "narration",
@@ -169,7 +169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Chúng chuẩn bị đạn tăng tầm đáy rỗng để kéo dài tầm bắn thêm ba mươi cây số nữa, và cứ thế nã pháo về phía Liên bang cho tới sát lúc quay nòng sang chúng ta để ta không phát hiện ra ý đồ tấn công. Chắc chắn chúng đã nhìn thấy đoàn tàu nhưng cố tình tránh nó ra. Nếu chúng cất công làm đến mức ấy chỉ để kìm chân thường dân Cộng hòa lại mà không giết họ—”"
+      "text": "“Chúng chuẩn bị đạn tăng tầm đáy rỗng để kéo dài tầm bắn thêm ba mươi kilômét nữa, và cứ thế nã pháo về phía Liên bang cho tới sát lúc quay nòng sang chúng ta để ta không phát hiện ra ý đồ tấn công. Chắc chắn chúng đã nhìn thấy đoàn tàu nhưng cố tình tránh nó ra. Nếu chúng cất công làm đến mức ấy chỉ để kìm chân thường dân Cộng hòa lại mà không giết họ—”"
     },
     {
       "type": "narration",
@@ -185,11 +185,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Tốc độ đi bộ trung bình rơi vào khoảng bốn cây số một giờ. Đối với binh sĩ đã qua huấn luyện thì mức đó có vẻ chậm, nhưng lịch sử chiến tranh lâu dài đã chứng minh đây là tốc độ hành quân hiệu quả nhất. Đi nhanh hơn sẽ khiến thể lực nhanh chóng suy kiệt, và rốt cuộc cả đội quân sẽ đi được quãng đường ngắn hơn về lâu dài. Tính ra mỗi ngày sẽ đi được chừng ba mươi cây số. Hành quân cấp tốc có thể đạt tới bốn mươi cây số mỗi ngày, nhưng đó đã là giới hạn tối đa mà binh lính có thể đi được trong một ngày."
+      "text": "Tốc độ đi bộ trung bình rơi vào khoảng bốn kilômét một giờ. Đối với binh sĩ đã qua huấn luyện thì mức đó có vẻ chậm, nhưng lịch sử chiến tranh lâu dài đã chứng minh đây là tốc độ hành quân hiệu quả nhất. Đi nhanh hơn sẽ khiến thể lực nhanh chóng suy kiệt, và rốt cuộc cả đội quân sẽ đi được quãng đường ngắn hơn về lâu dài. Tính ra mỗi ngày sẽ đi được chừng ba mươi kilômét. Hành quân cấp tốc có thể đạt tới bốn mươi kilômét mỗi ngày, nhưng đó đã là giới hạn tối đa mà binh lính có thể đi được trong một ngày."
     },
     {
       "type": "narration",
-      "text": "Binh lính phải mang vác hàng chục ký trang bị, và ngay cả những người lính được huấn luyện bài bản, kỷ luật cao cũng chỉ đi được bốn cây số mỗi giờ. Vậy nên những thường dân chẳng có chút kinh nghiệm hành quân nào, vốn quen đi lại bằng ô tô hoặc tàu hỏa, chắc chắn sẽ còn đi chậm hơn nữa."
+      "text": "Binh lính phải mang vác hàng chục kilôgam trang bị, và ngay cả những người lính được huấn luyện bài bản, kỷ luật cao cũng chỉ đi được bốn kilômét mỗi giờ. Vậy nên những thường dân chẳng có chút kinh nghiệm hành quân nào, vốn quen đi lại bằng ô tô hoặc tàu hỏa, chắc chắn sẽ còn đi chậm hơn nữa."
     },
     {
       "type": "narration",
@@ -201,7 +201,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Đang truy đuổi phía sau họ là các đơn vị Grauwolf, chủng loại chỉ đứng sau Phönix về tốc độ. Chúng có thể lao đi với vận tốc trên hai trăm cây số một giờ. Cứ tiếp diễn thế này, họ sẽ không đời nào chạy thoát. Legion sẽ sớm bắt kịp họ, và rồi cảnh tượng hoảng loạn cùng hỗn chiến kinh hoàng như ở nhà ga Ilex sẽ tái diễn."
+      "text": "Đang truy đuổi phía sau họ là các đơn vị Grauwolf, chủng loại chỉ đứng sau Phönix về tốc độ. Chúng có thể lao đi với vận tốc trên hai trăm kilômét một giờ. Cứ tiếp diễn thế này, họ sẽ không đời nào chạy thoát. Legion sẽ sớm bắt kịp họ, và rồi cảnh tượng hoảng loạn cùng hỗn chiến kinh hoàng như ở nhà ga Ilex sẽ tái diễn."
     },
     {
       "type": "narration",
@@ -469,7 +469,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cỗ máy của Grethe — chiếc Reginleif duy nhất được điều khiển trực tiếp bởi chính sĩ quan chỉ huy ngồi trong đó — sử dụng liên kết dữ liệu để chia sẻ thời gian dự kiến tới điểm hẹn. Lena khẽ gật đầu sau khi liếc nhìn cửa sổ phụ ba chiều vừa bật lên. Họ còn phải hành quân mười bảy cây số nữa. Thời gian dự kiến tới nơi là năm tiếng."
+      "text": "Cỗ máy của Grethe — chiếc Reginleif duy nhất được điều khiển trực tiếp bởi chính sĩ quan chỉ huy ngồi trong đó — sử dụng liên kết dữ liệu để chia sẻ thời gian dự kiến tới điểm hẹn. Lena khẽ gật đầu sau khi liếc nhìn cửa sổ phụ ba chiều vừa bật lên. Họ còn phải hành quân mười bảy kilômét nữa. Thời gian dự kiến tới nơi là năm tiếng."
     },
     {
       "type": "narration",
@@ -561,7 +561,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Ồ, vậy sao? Thôi được, tôi nhắc lại một lần nữa: Đừng có tách khỏi hàng. Suy cho cùng tôi là Eighty-Six, nên tôi chỉ làm đúng những gì bắt buộc phải làm thôi. Bất cứ ai bước ra khỏi hàng thì tự lo lấy thân đi.”"
+      "text": "“Ồ, vậy sao? Thôi được, tôi nhắc lại một lần nữa: Đừng có tách khỏi hàng. Dù sao tôi cũng là Eighty-Six, nên tôi chỉ làm đúng những gì bắt buộc phải làm thôi. Bất cứ ai bước ra khỏi hàng thì tự lo lấy thân đi.”"
     },
     {
       "type": "thought",
@@ -665,7 +665,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin cũng có thể suy đoán tình cảnh của đội đoạn hậu bằng cách tính ngược từ vị trí lực lượng truy kích Legion. Nhưng ngay lúc này, cậu phải vừa hành quân vừa duy trì cảnh giác trong phạm vi hàng trăm cây số xung quanh. Không thể ép cậu phải gánh thêm việc theo dõi tình hình đội đoạn hậu được nữa."
+      "text": "Shin cũng có thể suy đoán tình cảnh của đội đoạn hậu bằng cách tính ngược từ vị trí lực lượng truy kích Legion. Nhưng ngay lúc này, cậu phải vừa hành quân vừa duy trì cảnh giác trong phạm vi hàng trăm kilômét xung quanh. Không thể ép cậu phải gánh thêm việc theo dõi tình hình đội đoạn hậu được nữa."
     },
     {
       "type": "narration",
@@ -765,7 +765,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Người phụ nữ này đã tới giới hạn chịu đựng. Khuôn mặt cô nhăn nhó như một đứa trẻ đang gào khóc, chẳng buồn lau đi những dòng nước mắt lăn dài trên má."
+      "text": "Người phụ nữ này đã tới giới hạn chịu đựng. Khuôn mặt cô ta nhăn nhó như một đứa trẻ đang gào khóc, chẳng buồn lau đi những dòng nước mắt lăn dài trên má."
     },
     {
       "type": "dialogue",
@@ -781,11 +781,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Một giọng nói trẻ tuổi, giọng của một thiếu niên, vang lên từ loa ngoài. Khẩu pháo 88 mm của chiếc Reginleif, vốn được cài đặt đồng bộ theo tầm nhìn của phi công, chĩa thẳng về phía người phụ nữ."
-    },
-    {
-      "type": "dialogue",
-      "text": "“Nếu cô tách khỏi đoàn, chúng tôi sẽ không có thời gian đi tìm cô đâu.”"
+      "text": "Một giọng nói trẻ tuổi, giọng của một thiếu niên, vang lên từ loa ngoài. Khẩu pháo 88 mm của chiếc Reginleif — vốn đồng bộ theo tầm nhìn của phi công — chĩa thẳng về phía người phụ nữ."
     },
     {
       "type": "narration",
@@ -889,7 +885,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cỗ xe riêng của Nữ hoàng Nhuốm Máu trong chiến dịch này."
+      "text": "Cỗ xe riêng của Nữ Hoàng Đẫm Máu trong chiến dịch này."
     },
     {
       "type": "narration",
@@ -985,7 +981,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“…tôi là Nữ hoàng dẫn dắt các Eighty-Six, Bloody Reina. Một nữ hoàng cưỡi ngựa với các hiệp sĩ sẵn sàng nghe lệnh bên cạnh chẳng phải là chuyện đương nhiên sao?”"
+      "text": "“…tôi là Nữ hoàng dẫn dắt các Eighty-Six, Bloody Regina. Một nữ hoàng cưỡi ngựa với các hiệp sĩ sẵn sàng nghe lệnh bên cạnh chẳng phải là chuyện đương nhiên sao?”"
     },
     {
       "type": "dialogue",
@@ -1002,7 +998,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     {
       "type": "image",
       "src": "images/86-vol11/ch13_lena_rifle.jpg",
-      "caption": "Nữ hoàng Nhuốm Máu — Bloody Reina khoác súng trường đứng trên thân Undertaker, hiên ngang đối diện đám đông thường dân Cộng hòa.",
+      "caption": "Nữ Hoàng Đẫm Máu — Bloody Regina khoác súng trường đứng trên thân Undertaker, hiên ngang đối diện đám đông thường dân Cộng hòa.",
       "alt": "Lena cầm súng trường đứng trên Reginleif"
     },
     {
@@ -1239,7 +1235,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vào lúc họ vượt qua mốc sáu mươi cây số tính từ Liên bang — tuyến giai đoạn Aquarius — đám người tị nạn không còn thốt ra nổi một lời cay độc nào nữa. Họ lặng lẽ tiến bước dọc theo con đường mòn không dấu vết dường như kéo dài tới vô tận, thở hổn hển như thú hoang dưới ánh nắng sớm thiêu đốt không chút nương tay."
+      "text": "Vào lúc họ vượt qua mốc sáu mươi kilômét tính từ Liên bang — tuyến giai đoạn Aquarius — đám người tị nạn không còn thốt ra nổi một lời cay độc nào nữa. Họ lặng lẽ tiến bước dọc theo con đường mòn không dấu vết dường như kéo dài tới vô tận, thở hổn hển như thú hoang dưới ánh nắng sớm thiêu đốt không chút nương tay."
     },
     {
       "type": "narration",
@@ -1471,7 +1467,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Thiếu tướng Altner và binh sĩ của ông đã hoàn thành xuất sắc nhiệm vụ. Được các Valkyrie bảo vệ, đơn vị vận tải của ông đã vượt qua mốc ba mươi cây số tính từ biên giới Liên bang — tuyến giai đoạn Pisces. Tiếp đó họ băng qua phòng tuyến dày đặc do các đơn vị thiết giáp quân đội Liên bang tiếp quản và trấn giữ, cuối cùng đặt chân tới Điểm Zodiacs — lãnh thổ Liên bang."
+      "text": "Thiếu tướng Altner và binh sĩ của ông đã hoàn thành xuất sắc nhiệm vụ. Được các Valkyrie bảo vệ, đơn vị vận tải của ông đã vượt qua mốc ba mươi kilômét tính từ biên giới Liên bang — tuyến giai đoạn Pisces. Tiếp đó họ băng qua phòng tuyến dày đặc do các đơn vị thiết giáp quân đội Liên bang tiếp quản và trấn giữ, cuối cùng đặt chân tới Điểm Zodiacs — lãnh thổ Liên bang."
     },
     {
       "type": "narration",
@@ -1531,7 +1527,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Kẻ vừa hét lên là một thanh niên Alba đã rẽ đám đông đồng bào mình lao ra chửi rủa họ. Quân cảnh lập tức chạy tới khống chế gã trước khi gã kịp rời khỏi quảng trường, chứ đừng nói đến việc tiếp cận Shin. Bị khóa chặt hai cánh tay từ hai phía, gã vẫn cố rướn người về phía trước một cách khó nhọc."
+      "text": "Kẻ vừa hét lên là một thanh niên Alba đã rẽ đám đông đồng bào mình lao ra chửi rủa họ. Quân cảnh lập tức chạy tới khống chế gã trước khi gã kịp rời khỏi quảng trường, chứ đừng nói đến việc tiếp cận Shin. Bị khóa chặt hai cánh tay từ hai phía, gã vẫn gắng sức rướn người về phía trước."
     },
     {
       "type": "narration",
@@ -1547,7 +1543,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Liệu không một hành khách nào trên đó sống sót, hay chủ nhân mảnh vải này chỉ không may nằm trong số những người đã thiệt mạng? Shin không có cách nào biết được. Nhưng có lẽ cô ấy đã chết ngay trên đoàn tàu bốc cháy đó."
+      "text": "Liệu không một hành khách nào trên đó sống sót, hay chủ nhân mảnh vải này chỉ không may nằm trong số những người đã thiệt mạng? Shin không có cách nào biết được. Nhưng có lẽ cô gái ấy đã chết ngay trên đoàn tàu bốc cháy đó."
     },
     {
       "type": "narration",
@@ -1591,11 +1587,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Giá như mỗi người trong số họ ít nhất chịu thử tự bảo vệ lấy mình, thì Shin và các Eighty-Six đã không phải chứng kiến cái chết thảm khốc của biết bao người dân Cộng hòa. Họ đã không phải sống với nỗi day dứt vì không cứu nổi họ, phải bỏ mặc họ chết một cách kinh hoàng đến khó tin như thế. Tất cả những chuyện này vốn đều có thể tránh được."
+      "text": "Giá như mỗi người trong số họ ít nhất chịu thử tự bảo vệ lấy mình, thì Shin và các Eighty-Six đã không phải chứng kiến cái chết thảm khốc của biết bao người dân Cộng hòa. Họ đã không phải sống với nỗi day dứt vì không cứu nổi họ, phải bỏ mặc họ chết thảm khốc đến khó tin như thế. Tất cả những chuyện này vốn đều có thể tránh được."
     },
     {
       "type": "dialogue",
-      "text": "“Làm sao các người có thể sống cuộc đời của mình, mỗi ngày soi gương nhìn bản thân khi biết rõ mình bất lực đến mức chẳng tự bảo vệ nổi cái mạng hèn của chính mình chứ…!”"
+      "text": "“Làm sao các người có thể sống cuộc đời của mình, mỗi ngày soi gương nhìn bản thân khi biết rõ mình bất lực đến mức chẳng tự bảo vệ nổi chính mạng sống của mình chứ…!”"
     },
     {
       "type": "narration",
@@ -1739,7 +1735,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Và ngay cả những thường dân Cộng hòa thảm hại kia nữa. Cho đến tận lúc này, cậu vẫn chẳng mảy may bận tâm họ có diệt vong hay không. Ấy vậy mà, cậu vẫn không cho rằng họ đáng phải chết một cách ghê rợn đến thế, gào thét trong đau đớn và quằn quại. Liệu cậu có thể thay đổi điều đó không?"
+      "text": "Và ngay cả những thường dân Cộng hòa thảm hại kia nữa. Cho đến tận lúc này, cậu vẫn chẳng mảy may bận tâm họ có diệt vong hay không. Ấy vậy mà, cậu vẫn không cho rằng họ đáng phải chết thảm khốc đến thế, gào thét trong đau đớn và quằn quại. Liệu cậu có thể thay đổi điều đó không?"
     },
     {
       "type": "dialogue",

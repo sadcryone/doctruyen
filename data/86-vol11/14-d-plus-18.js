@@ -5,11 +5,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
   "content": [
     {
       "type": "narration",
-      "text": "Họ đã băng qua bốn trăm cây số lãnh thổ do Legion kiểm soát, mang theo cảm giác như mình chẳng đạt được gì cả mà còn phải chứng kiến biết bao cái chết thảm khốc. Hẳn là ai nấy đều đã kiệt sức rồi. Vừa trở về căn cứ, cuối cùng họ cũng cho phép bản thân thả lỏng và quay về phòng đánh một giấc."
+      "text": "Họ đã băng qua bốn trăm kilômét lãnh thổ do Legion kiểm soát, mang theo cảm giác như mình chẳng đạt được gì cả mà còn phải chứng kiến biết bao cái chết thảm khốc. Hẳn là ai nấy đều đã kiệt sức rồi. Vừa trở về căn cứ, cuối cùng họ cũng cho phép bản thân thả lỏng và quay về phòng đánh một giấc."
     },
     {
       "type": "narration",
-      "text": "Frederica đi một vòng kiểm tra tất cả bọn họ. Cô bé đứng bên ngoài từng cánh cửa, lắng tai nghe xem có ai đang rên rỉ vì ác mộng hay lặng lẽ rơi nước mắt hay không. Đối với phần lớn bọn họ, cô bé chỉ là một vị nữ hoàng mà họ bảo vệ dù cô chưa bao giờ tiết lộ thân phận thật sự của mình. Đây là điều tối thiểu cô có thể làm."
+      "text": "Frederica đi một vòng kiểm tra tất cả bọn họ. Cô bé đứng bên ngoài từng cánh cửa, lắng tai nghe xem có ai đang rên rỉ vì ác mộng hay lặng lẽ rơi nước mắt hay không. Đối với phần lớn bọn họ, cô bé chỉ là một vị nữ hoàng mà họ bảo vệ dù cô bé chưa bao giờ tiết lộ thân phận thật sự của mình. Đây là điều tối thiểu cô bé có thể làm."
     },
     {
       "type": "narration",
@@ -25,7 +25,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vika cất lời hướng về tấm lưng quay đi của cô bé. Phải, rất có thể cô bé này là con ngoài giá thú của một đại quý tộc nào đó. Và dẫu Đế quốc ghê tởm việc pha tạp huyết thống, có thể cô vẫn được hưởng một nền giáo dục xứng tầm với dòng máu hoàng tộc. Nhưng ngay cả như vậy, dẫu là thế đi nữa…"
+      "text": "Vika cất lời hướng về tấm lưng quay đi của cô bé. Phải, rất có thể cô bé này là con ngoài giá thú của một đại quý tộc nào đó. Và dẫu Đế quốc ghê tởm việc pha tạp huyết thống, có thể cô bé vẫn được hưởng một nền giáo dục xứng tầm với dòng máu hoàng tộc. Nhưng ngay cả như vậy, dẫu là thế đi nữa…"
     },
     {
       "type": "narration",

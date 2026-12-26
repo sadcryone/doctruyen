@@ -37,7 +37,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Những con người của chiến trường dành cả đời cho chiến tranh luôn bị tầng lớp thường dân sống trong cảnh hòa bình khinh miệt."
+      "text": "Những con người sống chết với chiến trường luôn bị giới thường dân yên bình khinh miệt."
     },
     {
       "type": "dialogue",
@@ -49,7 +49,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Phóng ánh nhìn màu vàng kim lạnh lẽo về phía thị trấn gần đó, Bernholdt nói tiếp."
+      "text": "Phóng ánh mắt vàng kim lạnh lẽo về phía thị trấn gần đó, Bernholdt nói tiếp."
     },
     {
       "type": "dialogue",
@@ -61,7 +61,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ba ngày đã trôi qua kể từ khi mọi chiến tuyến trong phạm vi sinh tồn của nhân loại bị oanh tạc bởi tên lửa vệ tinh. Và đúng như tất cả bọn họ đã dự đoán, Lữ đoàn Biệt kích Tám Sáu cuối cùng cũng nhận được lệnh xuất kích."
+      "text": "Ba ngày đã trôi qua kể từ khi tên lửa vệ tinh đồng loạt giáng xuống mọi chiến tuyến trong phạm vi sinh tồn của nhân loại. Và đúng như tất cả bọn họ đã dự đoán, Lữ đoàn Biệt kích Tám Sáu cuối cùng cũng nhận được lệnh xuất kích."
     },
     {
       "type": "narration",
@@ -117,7 +117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ngược lại, không gì có thể thay thế được những sinh mạng đã mất. Ngay cả khi gạt sang một bên khía cạnh đạo đức, loài người là một trong những loài động vật có vú phát triển chậm nhất khi xét đến thời gian để một đứa trẻ sơ sinh đạt tới tuổi trưởng thành, mất từ một đến hai thập kỷ. Liên bang vốn đã rơi vào tình cảnh buộc phải dựa vào một bộ phận lính trẻ em để duy trì quân số; họ không thể để binh sĩ bỏ mạng uổng phí."
+      "text": "Ngược lại, sinh mạng một khi đã mất thì không gì bù đắp nổi. Ngay cả khi gạt yếu tố đạo đức sang một bên, con người cũng là một trong những loài động vật có vú phát triển chậm nhất — mất tận một đến hai thập kỷ để một đứa trẻ sơ sinh trưởng thành. Liên bang vốn đã rơi vào tình cảnh buộc phải dựa vào một bộ phận lính trẻ em để duy trì quân số; họ không thể để binh sĩ bỏ mạng uổng phí."
     },
     {
       "type": "dialogue",
@@ -129,7 +129,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Phönix là đối thủ mà Shin có không ít duyên nợ, nhưng vì không có vũ khí tầm xa nên chúng rất yếu trên chiến trường mở, nơi dễ dàng bị áp chế hỏa lực diện rộng. Chúng nhẹ và giáp mỏng, có thể bền bỉ hơn bộ binh một chút nhưng nhìn chung vẫn khá mỏng manh. Shin nói câu đó cũng vì biết rõ chúng khó lòng được tung ra ở chiến trường này."
+      "text": "Phönix là đối thủ mà Shin có không ít duyên nợ, nhưng vì không có vũ khí tầm xa nên chúng rất yếu trên chiến trường mở, nơi chúng dễ dàng bị hỏa lực diện rộng áp chế. Chúng nhẹ và giáp mỏng, có thể bền bỉ hơn bộ binh một chút nhưng nhìn chung vẫn khá mỏng manh. Shin nói câu đó cũng vì biết rõ chúng khó lòng được tung ra ở chiến trường này."
     },
     {
       "type": "dialogue",
@@ -165,7 +165,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Hồi cuộc Tổng tấn công quy mô lớn lần thứ nhất, người ta còn tung ra những thuyết âm mưu hoang đường tột độ rằng toàn bộ cuộc chiến này là do tộc người thằn lằn dưới lòng đất giật dây điều khiển các quốc gia khác lẫn Legion từ trong bóng tối. Việc người ta tụng niệm những giả thuyết ấy như chân lý vốn vô hại và bản thân nó chẳng gây ra thiệt hại thực tế nào, nhưng sau này nghe kể lại vẫn khiến Lena cảm thấy một nỗi mệt mỏi kỳ lạ."
+      "text": "Hồi cuộc Tổng tấn công quy mô lớn lần thứ nhất, từng rộ lên cả những thuyết âm mưu hoang đường tột độ rằng toàn bộ cuộc chiến này là do tộc người thằn lằn dưới lòng đất giật dây điều khiển cả các quốc gia lẫn Legion từ trong bóng tối. Chuyện người ta tin sái cổ những thứ nhảm nhí ấy tuy vô hại và chẳng gây thiệt hại thực tế nào, nhưng sau này nghe kể lại vẫn khiến Lena thấy mệt mỏi đến kỳ lạ."
     },
     {
       "type": "thought",
@@ -253,7 +253,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Những giá trị được tôn vinh trong cái tên cao quý của thủ đô Cộng hòa, Liberté et Égalité — tự do và bình đẳng. Họ đã chọn, như một phần quyền tự do của mình, việc không tự bảo vệ bản thân, và kẻ duy nhất phải chịu trách nhiệm cho hậu quả ấy chỉ có thể là chính họ. Công dân Cộng hòa luôn tự hào rằng tất cả mọi người đều bình đẳng và mỗi người đều tự làm chủ vận mệnh của mình."
+      "text": "Đó chính là những giá trị được tôn vinh trong cái tên mỹ miều của thủ đô Cộng hòa, Liberté et Égalité — tự do và bình đẳng. Họ đã tự do lựa chọn không tự bảo vệ bản thân, vậy thì kẻ duy nhất phải gánh chịu hậu quả chỉ có thể là chính họ. Công dân Cộng hòa luôn tự hào rằng tất cả mọi người đều bình đẳng và mỗi người đều tự làm chủ vận mệnh của mình."
     },
     {
       "type": "narration",
@@ -373,7 +373,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nghe vị hoàng tử đến từ nước láng giềng nói vậy, Grethe cúi đầu cảm kích. Đối với anh ta, cũng như với cả Liên hiệp Vương quốc, Cộng hòa chỉ là một thế lực nhỏ bé chẳng đáng để bận tâm. Nếu vậy, những người mà vị hoàng tử rắn này đang lo lắng chính là Shin, Lena và những người lính trẻ em của Lữ đoàn Biệt kích. Và đó là điều mà Grethe vô cùng biết ơn."
+      "text": "Nghe vị hoàng tử đến từ nước láng giềng nói vậy, Grethe cúi đầu cảm kích. Đối với cậu, cũng như với cả Liên hiệp Vương quốc, Cộng hòa chỉ là một thế lực nhỏ bé chẳng đáng để bận tâm. Nếu vậy, những người mà vị hoàng tử rắn này đang lo lắng chính là Shin, Lena và những người lính trẻ em của Lữ đoàn Biệt kích. Và đó là điều mà Grethe vô cùng biết ơn."
     },
     {
       "type": "dialogue",
@@ -409,7 +409,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vika, người chỉ huy cả một mặt trận quân sự, cũng làm điều tương tự, nhưng cha anh là quốc vương của Liên hiệp Vương quốc — nơi đề cao tinh thần thượng võ. Đứng trên tiền tuyến là bổn phận của anh. Nhưng một người không phải hoàng tộc cũng chẳng phải quý tộc cũ — lại là một nữ đại tá của nước Cộng hòa Liên bang thì sao?"
+      "text": "Vika, người chỉ huy cả một mặt trận quân sự, cũng làm điều tương tự, nhưng cha cậu là quốc vương của Liên hiệp Vương quốc — nơi đề cao tinh thần thượng võ. Đứng trên tiền tuyến là bổn phận của cậu. Nhưng một người không phải hoàng tộc cũng chẳng phải quý tộc cũ — lại là một nữ đại tá của nước Cộng hòa Liên bang thì sao?"
     },
     {
       "type": "dialogue",
@@ -535,7 +535,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vì lẽ đó, khi Vika bắt gặp Lena đang đi loạng choạng dọc hành lang, kiệt quệ thấy rõ vì thiếu ngủ, anh liền gọi cô lại."
+      "text": "Vì lẽ đó, khi Vika bắt gặp Lena đang đi loạng choạng dọc hành lang, kiệt quệ thấy rõ vì thiếu ngủ, cậu liền gọi cô lại."
     },
     {
       "type": "dialogue",
@@ -543,7 +543,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "\"Ngài có thứ tốt thế thật sao?!\" Lena quay phắt sang nhìn anh, đôi mắt sáng rực lên đầy phấn khích."
+      "text": "\"Ngài có thứ tốt thế thật sao?!\" Lena quay phắt sang nhìn cậu, đôi mắt sáng rực lên đầy phấn khích."
     },
     {
       "type": "dialogue",
@@ -559,11 +559,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chú mèo TP chọn đúng khoảnh khắc thích hợp ấy để thò đầu ra, khiến Vika nhấc nó lên rồi dúi vào tay Lena để thay cho túi sưởi. Sau đó anh đẩy Lena vào phòng cô. Đợi sẵn bên trong là sĩ quan phụ tá của Lena, Thiếu úy Perschmann, người lập tức dìu cô về giường. Vika nghe thấy tiếng cửa phòng ngủ khép lại."
+      "text": "Chú mèo TP chọn đúng khoảnh khắc thích hợp ấy để thò đầu ra, khiến Vika nhấc nó lên rồi dúi vào tay Lena để thay cho túi sưởi. Sau đó cậu đẩy Lena vào phòng cô. Đợi sẵn bên trong là sĩ quan phụ tá của Lena, Thiếu úy Perschmann, người lập tức dìu cô về giường. Vika nghe thấy tiếng cửa phòng ngủ khép lại."
     },
     {
       "type": "dialogue",
-      "text": "\"Thần cũng đoán là cô ấy có mệt, nhưng xem ra đã vượt quá giới hạn rồi,\" Lerche đứng phía sau anh lên tiếng."
+      "text": "\"Thần cũng đoán là cô ấy có mệt, nhưng xem ra đã vượt quá giới hạn rồi,\" Lerche đứng phía sau cậu lên tiếng."
     },
     {
       "type": "dialogue",
@@ -607,7 +607,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Trong khi đó, Annette — người sống sót của gia tộc Penrose vốn là quý tộc Đế quốc cũ trước khi di cư sang Cộng hòa — cũng bị hàng loạt lá thư yêu cầu cô đứng ra làm trung gian kết nối với các gia tộc quý tộc Đế quốc cũ khác mà gia đình cô từng quen biết dội tới tấp."
+      "text": "Trong khi đó, Annette — hậu duệ còn sống sót của gia tộc Penrose vốn là quý tộc Đế quốc cũ trước khi di cư sang Cộng hòa — cũng đang ngập đầu trong hàng loạt lá thư yêu cầu cô đứng ra làm cầu nối với các gia tộc quý tộc Đế quốc cũ khác mà nhà cô từng quen biết."
     },
     {
       "type": "dialogue",
@@ -851,7 +851,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Xét cho cùng, Liên bang đâu có tiếp nhận hàng triệu người tị nạn chỉ vì lòng bác ái thuần túy. Họ có thể đã rút về tuyến phòng thủ thứ hai sau khi Cuộc Tổng Tấn Công Quy Mô Lớn Lần Thứ Hai nổ ra, nhưng điều đó phải trả giá bằng vô số thương vong. Họ cần binh lính để tái thiết lực lượng. Lúc này, lực lượng lao động trên khắp Liên bang đã bắt đầu phải huy động đến cả phụ nữ và thiếu niên. Điều đó có nghĩa là họ cần tìm nguồn nhân lực từ bên ngoài Liên bang, dù chỉ là giữ thể diện bề ngoài và không bao giờ vượt quá lằn ranh của sự tàn nhẫn."
+      "text": "Nói cho cùng, Liên bang đâu có tiếp nhận hàng triệu người tị nạn chỉ vì lòng bác ái thuần túy. Họ có thể đã rút về tuyến phòng thủ thứ hai sau khi Cuộc Tổng Tấn Công Quy Mô Lớn Lần Thứ Hai nổ ra, nhưng điều đó phải trả giá bằng vô số thương vong. Họ cần binh lính để tái thiết lực lượng. Lúc này, lực lượng lao động trên khắp Liên bang đã bắt đầu phải huy động đến cả phụ nữ và thiếu niên. Điều đó có nghĩa là họ cần tìm nguồn nhân lực từ bên ngoài Liên bang, dù chỉ là giữ thể diện bề ngoài và không bao giờ vượt quá lằn ranh của sự tàn nhẫn."
     },
     {
       "type": "narration",

@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Từ những khe nứt trên lớp giáp vỡ nát và khoảng trống giữa hai thanh dẫn nòng pháo, các Vi máy lỏng rỉ ra dưới hình hài những cánh bướm ánh bạc. Lượng Vi máy cấu thành bộ xử lý trung tâm của hắn tan rã thành một đàn bướm rực rỡ cố gắng bay thoát đến nơi an toàn. Đây chính là tính năng bất tử hóa từng được thử nghiệm trên Phönix rồi trang bị cho các Shepherd."
+      "text": "Từ những khe nứt trên lớp giáp vỡ nát và khoảng trống giữa hai thanh dẫn nòng pháo, các Vi máy lỏng rỉ ra dưới hình hài những cánh bướm ánh bạc. Lượng Vi máy cấu thành bộ xử lý trung tâm của hắn tan rã thành một đàn bướm rực rỡ, tìm đường bay thoát đến nơi an toàn. Đây chính là tính năng bất tử hóa từng được thử nghiệm trên Phönix rồi trang bị cho các Shepherd."
     },
     {
       "type": "narration",
@@ -61,7 +61,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Tuy nhiên."
+      "text": "Chỉ có điều."
     },
     {
       "type": "dialogue",
@@ -401,7 +401,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cô bé ấy từng là một người lính trẻ con. Và rất có thể là một Eighty-Six."
+      "text": "Cô từng là một người lính trẻ con. Và rất có thể là một Eighty-Six."
     },
     {
       "type": "narration",
@@ -473,7 +473,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Một chiếc Reginleif lùi lại, như thể phi công của nó vô thức làm vậy. Họ lùi bước, chẳng thể phớt lờ cũng chẳng thể gạt phăng những giọng nói đang quất tới tấp vào tâm trí."
+      "text": "Một chiếc Reginleif lùi lại, như thể người điều khiển nó vô thức làm vậy. Họ lùi bước, chẳng thể phớt lờ cũng chẳng thể gạt phăng những giọng nói đang quất tới tấp vào tâm trí."
     },
     {
       "type": "dialogue",
@@ -553,7 +553,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Và hình ảnh cuối cùng Rito nhìn thấy về ông là cảnh ông cùng đội bảo trì ở lại căn cứ, trong tay chỉ có duy nhất mấy khẩu súng lục. Ông không chạy trốn Legion, mà ở lại như thể đón chào cái chết — như thể chấp nhận sự trừng phạt dành cho mình."
+      "text": "Và hình ảnh cuối cùng Rito nhìn thấy về ông là cảnh ông cùng đội bảo trì ở lại căn cứ, trên tay chỉ có vài khẩu súng lục. Ông không chạy trốn Legion, mà ở lại như thể đón chào cái chết — như thể chấp nhận sự trừng phạt dành cho mình."
     },
     {
       "type": "dialogue",
@@ -813,7 +813,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Với hàng nghìn người chen chúc chật cứng trên quảng trường và các con phố, đó thực sự là một thảm họa. Thường dân cứ cản chân nhau chẳng thể nhúc nhích, còn vài giọng nói cố gắng hướng dẫn họ giữ trật tự thì bị nhấn chìm giữa tiếng la hét và tiếng súng gào rít. Chẳng hề có một cuộc sơ tán có tổ chức nào — chỉ còn lại một đám đông mù quáng, hỗn loạn để lũ Shepherd tha hồ tàn sát một cách ung dung."
+      "text": "Với hàng nghìn người chen chúc chật cứng trên quảng trường và các con phố, đó thực sự là một thảm họa. Thường dân cứ cản chân nhau chẳng thể nhúc nhích, còn vài giọng nói cố gắng hướng dẫn họ giữ trật tự thì bị nhấn chìm giữa tiếng la hét và tiếng súng gào rít. Chẳng hề có một cuộc sơ tán có tổ chức nào — chỉ còn lại một đám đông mù quáng, hỗn loạn mặc cho lũ Shepherd ung dung tàn sát."
     },
     {
       "type": "narration",
@@ -893,7 +893,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Tất nhiên là phải có mìn tự hành ở đây rồi. Chúng là những đơn vị Legion sinh ra để lợi dụng chính những tình huống như thế này cùng trạng thái tâm lý mà nó gây ra. Lena, người vừa nắm bắt được tình hình qua đường truyền dữ liệu, lập tức ra lệnh cho toàn đơn vị giữ vững cảnh giác. Và sau một thoáng do dự, cô phát đi lời cảnh báo tương tự tới thường dân Cộng hòa qua loa ngoài."
+      "text": "Tất nhiên là phải có mìn tự hành ở đây rồi. Chúng là những đơn vị Legion sinh ra để lợi dụng chính những tình huống như thế này cùng trạng thái tâm lý mà nó gây ra. Nắm bắt được tình hình qua đường truyền dữ liệu, Lena lập tức ra lệnh cho toàn đơn vị giữ vững cảnh giác. Và sau một thoáng do dự, cô phát đi lời cảnh báo tương tự tới thường dân Cộng hòa qua loa ngoài."
     },
     {
       "type": "dialogue",
@@ -929,7 +929,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cụm cảm biến quang học của Dinosauria có lẽ đã được gắn thêm cảm biến dò tìm bộ binh, nhưng ngay cả thứ đó cũng bị nhiễu loạn bởi ánh lửa. Khi bóng dáng chúng sải bước xuyên qua biển lửa, các cụm cảm biến cứ đảo qua đảo lại điên cuồng."
+      "text": "Cụm cảm biến quang học của Dinosauria có lẽ đã được gắn thêm cảm biến dò tìm bộ binh, nhưng ngay cả thứ đó cũng bị ánh lửa làm nhiễu loạn. Khi bóng dáng chúng sải bước xuyên qua biển lửa, các cụm cảm biến cứ đảo qua đảo lại điên cuồng."
     },
     {
       "type": "narration",
@@ -937,7 +937,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chúng thực sự đang nhảy múa điên dại, chạy lồng lên và hắt những cái bóng kỳ dị giữa những đám cháy đang bùng lên khắp chốn. Ánh sáng và bóng tối đan xen đầy ma quái, và trong một khoảnh khắc chói lòa, một chiếc Vánagandr đã để lọt một con mìn tự hành áp sát một bên chân mình. Quả mìn phát nổ ngay trước khi kịp bị đá văng. Do trọng lượng khổng lồ, chiếc chân bị đứt lìa của Vánagandr không bay đi mà rơi thẳng xuống, đè nát một thường dân bị thương bất hạnh — hay có lẽ lại là may mắn."
+      "text": "Chúng thực sự đang nhảy múa điên dại, chạy lồng lên và hắt những cái bóng kỳ dị giữa những đám cháy đang bùng lên khắp chốn. Ánh sáng và bóng tối đan xen đầy ma quái, và trong một khoảnh khắc chói lòa, một chiếc Vánagandr đã để lọt một con mìn tự hành áp sát một bên chân mình. Quả mìn phát nổ trước khi cỗ máy kịp đá văng nó đi. Do trọng lượng khổng lồ, chiếc chân bị đứt lìa của Vánagandr không bay đi mà rơi thẳng xuống, đè nát một thường dân bị thương bất hạnh — hay có lẽ lại là may mắn."
     }
   ]
 });

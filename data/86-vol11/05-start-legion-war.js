@@ -37,7 +37,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Claude vẫy tay tiễn cha lên chiến trường. Bàn tay còn lại của cậu nắm chặt lấy tay mẹ, còn anh trai thì đứng ngay bên cạnh, cũng đang vẫy tay chào tạm biệt cha."
+      "text": "Claude vẫy tay tiễn bố lên chiến trường. Tay kia cậu nắm chặt lấy tay mẹ, còn anh trai đứng ngay bên cạnh, cũng đang vẫy tay chào tạm biệt."
     },
     {
       "type": "scene-break",
@@ -45,7 +45,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Tiền tuyến đang bị đẩy lùi với tốc độ kinh hoàng. Họ liên tục điều thêm hết đợt binh sĩ này đến đợt binh sĩ khác, nhưng vẫn không tài nào chặn nổi bước tiến của binh đoàn vũ khí tự hành không người lái của Đế quốc — Legion."
+      "text": "Tiền tuyến bị đẩy lùi với tốc độ kinh hoàng. Họ liên tục dồn hết đợt binh sĩ này đến đợt binh sĩ khác ra trận, nhưng vẫn chẳng tài nào chặn nổi bước tiến của binh đoàn vũ khí tự hành không người lái đến từ Đế quốc — Legion."
     },
     {
       "type": "dialogue",
@@ -109,7 +109,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nhoài người ra ngoài cửa sổ chiếc xe buýt dùng để sơ tán dân vùng biên giới, Tohru vẫy tay chào khung cảnh biển cả thân quen và con tàu của ông nội. Suốt dọc đường, cậu vẫn đinh ninh rằng chắc chỉ một hai ngày nữa là mình sẽ lại được trở về."
+      "text": "Nhoài người ra ngoài cửa sổ chiếc xe buýt sơ tán dân vùng biên giới, Tohru vẫy tay chào khung cảnh biển cả thân quen và con tàu của ông nội. Suốt dọc đường, cậu vẫn đinh ninh rằng chắc chỉ một hai ngày nữa là mình sẽ lại được trở về."
     },
     {
       "type": "scene-break",
@@ -129,7 +129,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Các bản tin chỉ toàn nói về tình hình chiến sự ngày một xấu đi. Sau khi uống xong tách cà phê sáng, Aldrecht chắc chắn rằng con gái mình không nghe thấy, ông mới khe khẽ thì thầm."
+      "text": "Các bản tin chỉ toàn nói về tình hình chiến sự ngày một xấu đi. Sau khi uống xong tách cà phê sáng, đợi chắc chắn rằng con gái mình không nghe thấy, Aldrecht mới khe khẽ thì thầm."
     },
     {
       "type": "dialogue",
@@ -149,7 +149,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ngọn lửa chiến tranh vẫn còn cách khá xa phó đô Charité và các thành phố vệ tinh xung quanh, nhưng gia đình Kukumila đã bắt đầu thu dọn hành lý để chuẩn bị sẵn sàng. Đứng bên cạnh chị gái đang phụ bố mẹ lôi chiếc rương du lịch ra xếp đồ vào, Kurena lại có cảm giác như cả nhà sắp được đi du lịch vậy. Cô bé chạy quanh nhà nhảy nhót vui vẻ, trên người mặc chiếc váy liền đẹp nhất và đội chiếc mũ mình yêu thích nhất."
+      "text": "Ngọn lửa chiến tranh vẫn còn cách khá xa phó đô Charité và các thành phố vệ tinh xung quanh, nhưng gia đình Kukumila đã bắt đầu thu dọn hành lý để chuẩn bị sẵn sàng. Đứng bên cạnh chị gái đang phụ bố mẹ lôi chiếc rương du lịch ra xếp đồ, Kurena lại cứ ngỡ cả nhà sắp đi nghỉ mát. Cô bé chạy nhảy khắp nhà đầy phấn khích, diện chiếc váy liền đẹp nhất cùng chiếc mũ mình yêu thích nhất."
     },
     {
       "type": "scene-break",
@@ -169,7 +169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Đôi bàn tay nhăn nheo của bà đặt lên vai cậu. Đôi bàn tay to lớn hơn tay cậu rất nhiều, đôi bàn tay của người lớn."
+      "text": "Bàn tay nhăn nheo của bà đặt lên vai cậu — to lớn hơn tay cậu rất nhiều, bàn tay của một người lớn."
     },
     {
       "type": "dialogue",
@@ -205,7 +205,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ánh mắt của những kẻ đang khao khát tìm được ai đó để trút hết mọi nỗi lo âu và sợ hãi trong lòng — và cuối cùng họ cũng vừa tìm thấy."
+      "text": "Ánh mắt của những kẻ đang khao khát tìm một đối tượng để trút hết mọi nỗi lo âu và sợ hãi trong lòng — và giờ đây, họ đã tìm thấy rồi."
     },
     {
       "type": "scene-break",
@@ -217,7 +217,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Hòn đá đập vỡ ngọn đèn trước hiên nhà họ có viết nguệch ngoạc dòng chữ ấy. Chắc hẳn là kẻ nào đó biết nhà Penrose vốn xuất thân từ quý tộc Đế quốc cũ — hậu duệ của kẻ thù — đã ném nó."
+      "text": "Hòn đá đập vỡ ngọn đèn trước hiên nhà họ có viết nguệch ngoạc dòng chữ ấy. Chắc hẳn kẻ nào đó biết nhà Penrose vốn xuất thân từ quý tộc Đế quốc cũ — hậu duệ của kẻ thù — đã ném hòn đá ấy."
     },
     {
       "type": "narration",
@@ -229,7 +229,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Một gò đất cao chất ngất hiện ra trước mắt Karlstahl. Nó được tạo thành từ thi thể binh sĩ phe mình, chất chồng lên nhau chẳng khác nào những bao cát. Người ta thậm chí còn chẳng gửi đủ túi đựng thi thể, và sẽ chẳng còn bao lâu nữa họ sẽ buộc phải vứt bỏ hài cốt của những người lính đã ngã xuống."
+      "text": "Một gò đất cao chất ngất hiện ra trước mắt Karlstahl — dựng nên từ thi thể binh sĩ phe mình, chất chồng lên nhau chẳng khác nào những bao cát. Người ta thậm chí còn chẳng gửi đủ túi đựng thi thể, và chẳng mấy chốc nữa, họ sẽ buộc phải vứt bỏ hài cốt của những người lính đã ngã xuống."
     },
     {
       "type": "narration",

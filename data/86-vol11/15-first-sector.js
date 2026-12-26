@@ -1,7 +1,7 @@
 window.NOVEL_LIBRARY.registerChapter("86-vol11", {
   "id": "ch15",
   "badge": "Hồi Ức",
-  "title": "Khu Vực Số 1",
+  "title": "Khu Thứ Nhất",
   "content": [
     {
       "type": "dialogue",
@@ -25,7 +25,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Lũ Eighty-Six — những kẻ dẫu chẳng hề nhận được nền giáo dục hay sự huấn luyện bài bản nào nhưng vẫn chiến đấu suốt chín năm ròng — rất có thể sẽ tổ chức được một cuộc kháng cự nào đó. Đó là phán đoán của Karlstahl; Khu vực thứ 86 thực sự có một lực lượng đủ khả năng đánh trả, nhưng chỉ có tám mươi lăm Khu vực bên trong mới sở hữu các nhà máy sản xuất và nhà máy điện để duy trì lực lượng ấy."
+      "text": "Lũ Eighty-Six — những kẻ dẫu chẳng hề nhận được nền giáo dục hay sự huấn luyện bài bản nào nhưng vẫn chiến đấu suốt chín năm ròng — rất có thể sẽ tổ chức được một cuộc kháng cự nào đó. Đó là phán đoán của Karlstahl; Khu 86 thực sự có một lực lượng đủ khả năng đánh trả, nhưng chỉ có tám mươi lăm Khu bên trong mới sở hữu các nhà máy sản xuất và nhà máy điện để duy trì lực lượng ấy."
     },
     {
       "type": "narration",
@@ -33,7 +33,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nhưng chuyện đó đã không xảy ra — bởi vì Lena đã phá mở những cánh cổng của Gran Mur, thứ ngăn cách giữa tám mươi lăm Khu vực với Khu vực thứ 86."
+      "text": "Nhưng chuyện đó đã không xảy ra — bởi vì Lena đã phá mở những cánh cổng của Gran Mur, thứ ngăn cách giữa tám mươi lăm Khu với Khu 86."
     },
     {
       "type": "dialogue",
@@ -45,7 +45,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nó đứng đó với vẻ ngạo mạn của một bạo chúa tối thượng, như thể muốn nói rằng nó chẳng cần phải động thủ làm gì. Xét cho cùng, dù nó không nghiền nát ông đi nữa, thì cái cơ thể con người mong manh đang mang trọng thương này rồi cũng sẽ sớm tự lụi tàn mà thôi."
+      "text": "Nó đứng đó với vẻ ngạo mạn của một bạo chúa tối thượng, như thể muốn nói rằng nó chẳng cần phải động thủ làm gì. Dù sao thì, dù nó không nghiền nát ông đi nữa, cái cơ thể con người mong manh đang mang trọng thương này rồi cũng sẽ sớm tự lụi tàn mà thôi."
     },
     {
       "type": "narration",
@@ -65,7 +65,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Thế nhưng bất chấp điều đó, bằng cách nào đấy Karlstahl vẫn cảm nhận được rằng gã đang hỏi ông một điều gì đó."
+      "text": "Thế nhưng bất chấp điều đó, không hiểu sao Karlstahl vẫn cảm nhận được rằng gã đang hỏi ông một điều gì đó."
     },
     {
       "type": "thought",

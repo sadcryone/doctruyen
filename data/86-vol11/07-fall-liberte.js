@@ -77,11 +77,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Những lời buộc tội của họ ích kỷ đến mức nực cười và mù quáng trước sự thật rằng chính họ đang phải gánh chịu hậu quả từ sai lầm của bản thân. Vốn dĩ, chính họ mới là những kẻ đã không chiến đấu và không đánh bại được Legion."
+      "text": "Những lời buộc tội ấy ích kỷ đến mức nực cười, và hoàn toàn mù quáng trước sự thật rằng chính họ đang phải gánh chịu hậu quả từ sai lầm của bản thân. Vốn dĩ, chính họ mới là những kẻ đã không chiến đấu và không đánh bại được Legion."
     },
     {
       "type": "narration",
-      "text": "Nó xúc phạm đến mức Lena nhất thời cứng họng không nói nên lời. Thế nhưng Shiden chỉ lắc đầu ngao ngán rồi giơ tay phải lên. Cô giơ lên thản nhiên chẳng khác nào đang chỉ tay vào ai đó... ngoại trừ việc trong tay cô đang nắm chặt một khẩu súng săn cỡ nòng 12-gauge to lớn, hầm hố với họng súng há rộng như hố sâu."
+      "text": "Sự trơ trẽn ấy xúc phạm đến mức Lena nhất thời cứng họng không nói nên lời. Thế nhưng Shiden chỉ lắc đầu ngao ngán rồi giơ tay phải lên. Cử chỉ ấy thản nhiên chẳng khác nào đang chỉ tay vào ai đó... ngoại trừ việc trong tay cô đang nắm chặt một khẩu súng săn cỡ nòng 12-gauge to lớn, hầm hố với họng súng há rộng như hố sâu."
     },
     {
       "type": "narration",
@@ -97,7 +97,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cô thản nhiên bóp cò. Khẩu súng săn cưa nòng không có vòng thu hẹp phóng ra chùm đạn ghém tỏa rộng trước họng súng, biến nó thành thứ vũ khí sát thương người tầm gần chết chóc khôn cùng. Những viên đạn chì 9 mm lao đi với tốc độ cao, thừa sức hạ gục dễ dàng cả những con hươu to lớn hơn con người gấp nhiều lần."
+      "text": "Cô chẳng buồn chớp mắt mà bóp cò. Khẩu súng săn cưa nòng không có vòng thu hẹp phóng ra chùm đạn ghém tỏa rộng trước họng súng, biến nó thành thứ vũ khí sát thương tầm gần chết chóc khôn cùng. Những viên đạn chì 9 mm lao đi với tốc độ cao, thừa sức hạ gục dễ dàng cả những con hươu to lớn hơn con người gấp nhiều lần."
     },
     {
       "type": "narration",
@@ -109,7 +109,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Gã đàn ông Cộng hòa tái mét mặt mày, câm nín nhìn thẳng vào đôi mắt hai màu đầy ấn tượng của Shiden. Shiden mở miệng, để lộ hàng răng sắc nhọn như ác quỷ hay dã thú, rồi bật cười ha hả."
+      "text": "Gã đàn ông Cộng hòa tái mét mặt mày, câm nín nhìn thẳng vào đôi mắt hai màu sắc lạnh của Shiden. Cô mở miệng, để lộ hàng răng sắc nhọn như ác quỷ hay dã thú, rồi bật cười ha hả."
     },
     {
       "type": "dialogue",
@@ -117,7 +117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Từng Processor đang đứng bên cạnh những chiếc Juggernaut của mình đều lặng lẽ nhìn chằm chằm vào đám đông người dân. Tóc và mắt của họ mang đủ mọi sắc màu, nhưng ánh nhìn của họ lại chẳng để lộ chút cảm xúc nào, ánh lên vẻ lạnh lẽo vô hồn hệt như bóng tối sâu thẳm nhất."
+      "text": "Từng Processor đang đứng bên cạnh những chiếc Juggernaut của mình đều lặng lẽ nhìn chằm chằm vào đám đông người dân. Tóc và mắt của họ mang đủ mọi sắc màu, nhưng đôi mắt họ lại chẳng để lộ chút cảm xúc nào, lạnh lẽo và vô hồn hệt như bóng tối sâu thẳm nhất."
     },
     {
       "type": "narration",
@@ -145,7 +145,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Tất nhiên, các Eighty-Six có vũ trang và quen thuộc với việc sử dụng súng ống. Họ sẽ không bao giờ thua trước những thường dân tay không tấc sắt. Dù đám đông yếu ớt này có tụ tập đông đảo đến đâu, hỏa lực hiện đại vẫn sẽ dễ dàng nghiền nát và càn quét họ tàn nhẫn. Đó sẽ là khởi đầu của một cuộc thảm sát một chiều chứ chẳng phải trận chiến."
+      "text": "Tất nhiên, các Eighty-Six đều có vũ khí trong tay và đã quá quen với việc nổ súng. Họ sẽ không bao giờ thua trước những thường dân tay không tấc sắt. Dù đám đông yếu ớt này có tụ tập đông đảo đến đâu, hỏa lực hiện đại vẫn sẽ dễ dàng nghiền nát và càn quét họ tàn nhẫn. Đó sẽ là khởi đầu của một cuộc thảm sát một chiều chứ chẳng phải trận chiến."
     },
     {
       "type": "narration",

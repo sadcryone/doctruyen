@@ -9,7 +9,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "00:22 (Giờ chuẩn Liên bang) Nhiều vật thể giáng xuống thẳng từ trên đỉnh đầu khu vực tác chiến, đánh trúng các phòng tuyến của Các Quốc gia Hạm đội Sát Vương."
+      "text": "00:22 (Giờ chuẩn Liên bang) Nhiều vật thể giáng xuống thẳng từ trên đỉnh đầu khu vực tác chiến, đánh trúng các phòng tuyến của Các Quốc gia Hạm đội."
     },
     {
       "type": "narration",
@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "00:29 (Giờ chuẩn Liên bang) Nhiều vật thể giáng xuống thẳng từ trên đỉnh đầu khu vực tác chiến, đánh trúng mặt trận phía đông của Liên minh Wald."
+      "text": "00:29 (Giờ chuẩn Liên bang) Nhiều vật thể giáng xuống thẳng từ trên đỉnh đầu khu vực tác chiến, đánh trúng mặt trận phía đông của Đồng minh Wald."
     },
     {
       "type": "narration",
@@ -25,7 +25,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "00:34 (Giờ chuẩn Liên bang) Báo cáo về các đợt oanh tạc thẳng từ trên đỉnh đầu khu vực tác chiến liên tiếp gửi về từ phía nam lục địa, trải dài từ Đại Công quốc Qitira đến Liên minh Wald."
+      "text": "00:34 (Giờ chuẩn Liên bang) Báo cáo về các đợt oanh tạc thẳng từ trên đỉnh đầu khu vực tác chiến liên tiếp gửi về từ phía nam lục địa, trải dài từ Đại Công quốc Qitira đến Đồng minh Wald."
     },
     {
       "type": "narration",
@@ -33,7 +33,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "04:45 (Giờ chuẩn Liên bang) Nhiều vật thể giáng xuống thẳng từ trên đỉnh đầu khu vực tác chiến, đánh trúng mặt trận phía bắc của Thần quyền Quốc Noiryanaruse."
+      "text": "04:45 (Giờ chuẩn Liên bang) Nhiều vật thể giáng xuống thẳng từ trên đỉnh đầu khu vực tác chiến, đánh trúng mặt trận phía bắc của Thánh Quốc Noiryanaruse."
     },
     {
       "type": "narration",
@@ -57,15 +57,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "16:11 (Giờ chuẩn Liên bang) Phòng tuyến cuối cùng của Các Quốc gia Hạm đội Sát Vương thất thủ."
+      "text": "16:11 (Giờ chuẩn Liên bang) Phòng tuyến cuối cùng của Các Quốc gia Hạm đội thất thủ."
     },
     {
       "type": "narration",
-      "text": "18:47 (Giờ chuẩn Liên bang) Mất liên lạc với Thần quyền Quốc Noiryanaruse và các quốc gia vùng cực tây."
+      "text": "18:47 (Giờ chuẩn Liên bang) Mất liên lạc với Thánh Quốc Noiryanaruse và các quốc gia vùng cực tây."
     },
     {
       "type": "narration",
-      "text": "18:59 (Giờ chuẩn Liên bang) Liên minh Wald từ bỏ phòng tuyến thứ nhất và rút về phòng tuyến thứ hai."
+      "text": "18:59 (Giờ chuẩn Liên bang) Đồng minh Wald từ bỏ phòng tuyến thứ nhất và rút về phòng tuyến thứ hai."
     },
     {
       "type": "narration",
@@ -73,7 +73,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "21:33 (Giờ chuẩn Liên bang) Liên hiệp Vương quốc Roa Gracia từ bỏ dãy núi Xác Rồng, rút về đội hình dự bị dưới chân núi và bắt đầu thiết lập phòng tuyến dọc theo vùng đồng bằng phía nam."
+      "text": "21:33 (Giờ chuẩn Liên bang) Liên hiệp Vương quốc Roa Gracia từ bỏ dãy núi Răng Rồng, rút về đội hình dự bị dưới chân núi và bắt đầu thiết lập phòng tuyến dọc theo vùng đồng bằng phía nam."
     },
     {
       "type": "narration",

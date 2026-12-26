@@ -5,11 +5,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
   "content": [
     {
       "type": "telepathy",
-      "text": "<<No Face gửi toàn bộ đơn vị chỉ huy thuộc mạng lưới tích hợp.>>"
+      "text": "<<No-Face gửi toàn bộ đơn vị chỉ huy thuộc mạng lưới tích hợp.>>"
     },
     {
       "type": "narration",
-      "text": "Hắn đứng ở phía tây của Liên bang—quốc gia từng là kẻ thù của hắn—và ở phía đông của quê hương hắn, Cộng hòa San Magnolia. Đứng giữa vùng đất nay đã trở thành lãnh thổ của Legion, con Shepherd mang định danh No Face cất tiếng."
+      "text": "Hắn đứng ở phía tây của Liên bang—quốc gia từng là kẻ thù của hắn—và ở phía đông của quê hương hắn, Cộng hòa San Magnolia. Đứng giữa vùng đất nay đã trở thành lãnh thổ của Legion, con Shepherd mang định danh No-Face cất tiếng."
     },
     {
       "type": "narration",
@@ -25,7 +25,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Với hệ thần kinh giả lập cấu tạo từ các vi máy lỏng, No Face lạnh lùng đưa ra phán đoán. Đơn vị chỉ huy của mặt trận chống Liên hiệp Vương quốc, mã định danh: Mistress. Tên gốc: Zelene Birkenbaum. Rõ ràng cô ta đã bị biến thành một nguồn khai thác tình báo sau khi bị bắt giữ. Việc Mistress rơi vào tay địch chắc chắn là lý do khiến Liên bang cùng các đồng minh trở nên cảnh giác hơn trong các cuộc điều tra của chúng."
+      "text": "Với hệ thần kinh giả lập cấu tạo từ các vi máy lỏng, No-Face lạnh lùng đưa ra phán đoán. Đơn vị chỉ huy của mặt trận chống Liên hiệp Vương quốc, mã định danh: Mistress. Tên gốc: Zelene Birkenbaum. Rõ ràng cô ta đã bị biến thành một nguồn khai thác tình báo sau khi bị bắt giữ. Việc Mistress rơi vào tay địch chắc chắn là lý do khiến Liên bang cùng các đồng minh trở nên cảnh giác hơn trong các cuộc điều tra của chúng."
     },
     {
       "type": "narration",
@@ -41,11 +41,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "telepathy",
-      "text": "<<No Face gửi toàn bộ đơn vị chỉ huy thuộc mạng lưới tích hợp, cũng như toàn bộ các đơn vị thuộc mạng lưới diện rộng thứ nhất.>>"
+      "text": "<<No-Face gửi toàn bộ đơn vị chỉ huy thuộc mạng lưới tích hợp, cũng như toàn bộ các đơn vị thuộc mạng lưới diện rộng thứ nhất.>>"
     },
     {
       "type": "narration",
-      "text": "Hắn gọi tới mạng lưới tích hợp—tới các đơn vị chỉ huy kiểm soát mọi đơn vị Legion trên khắp lục địa, những kẻ điều hành các chiến dịch ở quy mô toàn lục địa. Nói cách khác… Trong cuộc tổng tấn công quy mô lớn mà No Face phát động vào mùa hè năm ngoái, hàng trăm nghìn đơn vị Legion đã được triển khai nhằm tận diệt nhân loại. Và chiến dịch lần này còn vượt xa cả quy mô đó."
+      "text": "Hắn gọi tới mạng lưới tích hợp—tới các đơn vị chỉ huy kiểm soát mọi đơn vị Legion trên khắp lục địa, những kẻ điều hành các chiến dịch ở quy mô toàn lục địa. Nói cách khác… Trong cuộc tổng tấn công quy mô lớn mà No-Face phát động vào mùa hè năm ngoái, hàng trăm nghìn đơn vị Legion đã được triển khai nhằm tận diệt nhân loại. Và chiến dịch lần này còn vượt xa cả quy mô đó."
     },
     {
       "type": "telepathy",

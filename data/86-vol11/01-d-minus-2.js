@@ -9,11 +9,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Người vừa rót trà vừa lên tiếng là một người họ hàng xa của Shin. Một thanh niên thuộc gia tộc Hầu tước Maika, lớn hơn cậu mười tuổi. Anh đồng thời cũng là sĩ quan chuyên trách Dị năng giả của quân đội Liên bang."
+      "text": "Người vừa rót trà vừa lên tiếng là một người họ hàng xa của Shin. Một thanh niên thuộc gia tộc Hầu tước Maika, lớn hơn cậu mười tuổi. Anh cũng là sĩ quan chuyên trách Dị năng giả của quân đội Liên bang."
     },
     {
       "type": "narration",
-      "text": "Không có thuộc cấp hay trợ lý nào ở gần đó; trong một văn phòng thuộc Bộ Tổng tư lệnh Mặt trận phía Tây lúc này chỉ có anh ta và Shin. Trung tá Joschka Maika đặt tay trở lại bộ ấm trà. Đã một thời gian rồi, người đàn ông này định kỳ gặp gỡ Shin để giúp cậu rèn luyện khả năng kiểm soát dị năng của mình."
+      "text": "Không có thuộc cấp hay trợ lý nào ở gần đó; trong một văn phòng thuộc Bộ Tổng tư lệnh Mặt trận phía Tây lúc này chỉ có anh và Shin. Trung tá Joschka Maika đặt tay trở lại bộ ấm trà. Đã một thời gian rồi, người đàn ông này định kỳ gặp gỡ Shin để giúp cậu rèn luyện khả năng kiểm soát dị năng của mình."
     },
     {
       "type": "dialogue",
@@ -33,11 +33,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Còn về thời điểm thì, ừm, đây sẽ là một chiến dịch tổng tấn công lớn của quân đội Liên bang, và nhiều khả năng sẽ là chiến dịch liên quân cùng Liên hiệp Vương quốc và Liên minh. Sớm nhất là bốn tháng nữa, vào khoảng Lễ Chuộc Tội tháng Hai. Còn nếu họ muốn chuẩn bị chắc chắn gấp đôi, thì sẽ là sáu tháng nữa, vào dịp Lễ Phục Sinh.”"
+      "text": "“Còn về thời điểm thì, ừm, đây sẽ là một chiến dịch tổng tấn công lớn của quân đội Liên bang, và nhiều khả năng sẽ là chiến dịch liên quân cùng Liên hiệp Vương quốc và Đồng minh. Sớm nhất là bốn tháng nữa, vào khoảng Lễ Chuộc Tội tháng Hai. Còn nếu họ muốn chuẩn bị chắc chắn gấp đôi, thì sẽ là sáu tháng nữa, vào dịp Lễ Phục Sinh.”"
     },
     {
       "type": "narration",
-      "text": "Thời điểm của chiến dịch khiến Shin nhớ đến chu kỳ tác chiến và nghỉ phép của Lữ đoàn Biệt kích Tám Sáu—cụ thể là Sư đoàn Thiết giáp số 1. Tháng Chín này, họ đã được điều động đến Thần quyền Quốc, khép lại đợt tác chiến của mình. Vậy nên nếu mọi thứ diễn ra đúng lịch trình, họ sẽ kết thúc kỳ nghỉ ngơi kiêm huấn luyện kéo dài hai tháng vào khoảng tháng Mười Hai hoặc tháng Giêng năm sau."
+      "text": "Thời điểm của chiến dịch khiến Shin nhớ đến chu kỳ tác chiến và nghỉ phép của Lữ đoàn Biệt kích Tám Sáu—cụ thể là Sư đoàn Thiết giáp số 1. Tháng Chín này, họ đã được điều động đến Thánh Quốc, khép lại đợt tác chiến của mình. Vậy nên nếu mọi thứ diễn ra đúng lịch trình, họ sẽ kết thúc kỳ nghỉ ngơi kiêm huấn luyện kéo dài hai tháng vào khoảng tháng Mười Hai hoặc tháng Giêng năm sau."
     },
     {
       "type": "narration",
@@ -65,7 +65,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cô cảnh cáo sẽ không bỏ qua nếu còn tái phạm, đó đương nhiên là lời trách mắng hoàn toàn chính đáng, và Shin cũng hiểu trách nhiệm liên đới là nguyên tắc cơ bản của quân đội, nhưng… cậu vẫn thấy hơi vô lý."
+      "text": "Cô cảnh cáo sẽ không bỏ qua nếu còn tái phạm. Đương nhiên đó là lời trách mắng hoàn toàn chính đáng, và Shin cũng hiểu trách nhiệm liên đới là nguyên tắc cơ bản trong quân đội, nhưng… cậu vẫn thấy hơi vô lý."
     },
     {
       "type": "dialogue",
@@ -85,7 +85,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Người họ hàng lớn hơn cậu chừng mười tuổi này ngả lưng vào chiếc ghế sofa tiếp khách, một tay cầm tách trà, mỉm cười với cậu bằng một cử chỉ thực sự tao nhã, nhưng ánh mắt lấp lánh của anh ta lại hoàn toàn chẳng đứng đắn chút nào."
+      "text": "Người họ hàng lớn hơn cậu chừng mười tuổi này ngả lưng vào chiếc ghế sofa tiếp khách, một tay cầm tách trà, mỉm cười với cậu đầy tao nhã, nhưng ánh mắt lấp lánh của anh lại chẳng đứng đắn chút nào."
     },
     {
       "type": "dialogue",
@@ -125,7 +125,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin nghĩ thầm. Họ uống trà bằng những chiếc tách trang trí sắc màu phương Nam rực rỡ, cố ý tạo nên sự tương phản với những bông hoa thủy tùng mang từ phương xa về. Món bánh ăn kèm trà tỏa hương vani và cũng được tạo hình theo một giống hoa thủy tùng—ít nhất đó là lời một người phụ nữ nói với cậu. Cô ấy hai mươi hai tuổi—và hình như cũng là chị họ của cậu."
+      "text": "Shin nghĩ thầm. Họ uống trà bằng những chiếc tách trang trí sắc màu phương Nam rực rỡ, cố ý tạo nên sự tương phản với những bông hoa thủy tùng mang từ phương xa về. Món bánh ăn kèm trà tỏa hương vani và cũng được tạo hình theo một giống hoa thủy tùng—ít nhất đó là lời một người phụ nữ nói với cậu. Cô hai mươi hai tuổi—và hình như cũng là chị họ của cậu."
     },
     {
       "type": "dialogue",
@@ -197,7 +197,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Nhưng dẫu vậy, trò chuyện với Joschka đôi lúc vẫn mang lại cho Shin một cảm giác kỳ lạ. Nếu Rei còn sống, anh ấy hẳn cũng trạc tuổi Joschka bây giờ. Giá như chiến tranh chưa từng xảy ra, giá như họ chưa từng bị đẩy vào Khu 86, liệu cậu ở tuổi mười tám có trò chuyện với một Rei hai mươi tám tuổi theo cách như thế này không? Ý nghĩ ấy lấp đầy trái tim cậu bằng một nỗi bâng khuâng kỳ lạ."
+      "text": "Nhưng dẫu vậy, trò chuyện với Joschka đôi lúc vẫn mang lại cho Shin một cảm giác kỳ lạ. Nếu Rei còn sống, anh hẳn cũng trạc tuổi Joschka bây giờ. Giá như chiến tranh chưa từng xảy ra, giá như họ chưa từng bị đẩy vào Khu 86, liệu cậu ở tuổi mười tám có trò chuyện với một Rei hai mươi tám tuổi theo cách như thế này không? Ý nghĩ ấy lấp đầy trái tim cậu bằng một nỗi bâng khuâng kỳ lạ."
     },
     {
       "type": "dialogue",
@@ -205,7 +205,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "…Và liệu Rei có trêu chọc cậu thế này nếu anh ấy còn sống không? Một phần trong Shin hy vọng là không, nhưng một phần khác trong cậu lại mơ hồ cảm thấy rằng vì là anh trai, có khi Rei còn tò mò về chuyện tình cảm của cậu hơn thế nữa."
+      "text": "…Và liệu Rei có trêu chọc cậu thế này nếu anh còn sống không? Một phần trong Shin hy vọng là không, nhưng một phần khác trong cậu lại mơ hồ cảm thấy rằng vì là anh trai, có khi Rei còn tò mò về chuyện tình cảm của cậu hơn thế nữa."
     },
     {
       "type": "narration",
@@ -245,7 +245,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Không, thực ra thì không. Nhưng cái vẻ mặt anh dịu hẳn xuống ngay cả trước khi bắt đầu kể trông thật vô giá, nên tôi định giả vờ hứng thú trong lúc thưởng trà thôi.”"
+      "text": "“Không, thực ra thì không. Nhưng cái vẻ mặt anh dịu hẳn xuống ngay cả trước khi bắt đầu kể trông đáng xem lắm, nên tôi định giả vờ hứng thú trong lúc thưởng trà thôi.”"
     },
     {
       "type": "dialogue",
@@ -317,11 +317,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Hiển thị trên các cửa sổ ba chiều xung quanh ông là kết quả phân tích của một công trình đặc biệt: cứ điểm pháo binh hải quân được xây dựng cách bờ biển Các Quốc gia Hạm đội Sát Vương ba trăm kilômét về phía bắc, hay còn gọi là Tháp Ảo Ảnh—Mirage Spire."
+      "text": "Hiển thị trên các cửa sổ ba chiều xung quanh ông là kết quả phân tích của một công trình đặc biệt: cứ điểm pháo binh hải quân được xây dựng cách bờ biển Các Quốc gia Hạm đội ba trăm kilômét về phía bắc, hay còn gọi là Tháp Ảo Ảnh."
     },
     {
       "type": "narration",
-      "text": "Đây là bản sơ đồ ba chiều được tái dựng một phần bằng dữ liệu từ hộp đen ghi hình nhiệm vụ của những chiếc Reginleif từng đột nhập vào căn cứ này. Phần thông tin còn thiếu được bù đắp bằng hình ảnh trực quan từ căn cứ dạng tháp ẩn giấu tại Thần quyền Quốc Noiryanaruse, bất chấp nỗ lực đánh lạc hướng của Legion bằng con Halcyon."
+      "text": "Đây là bản sơ đồ ba chiều được tái dựng một phần bằng dữ liệu từ hộp đen ghi hình nhiệm vụ của những chiếc Reginleif từng đột nhập vào căn cứ này. Phần thông tin còn thiếu được bù đắp bằng hình ảnh trực quan từ căn cứ dạng tháp ẩn giấu tại Thánh Quốc Noiryanaruse, bất chấp nỗ lực đánh lạc hướng của Legion bằng con Halcyon."
     },
     {
       "type": "narration",
@@ -397,11 +397,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "…khả năng rằng Legion đang tận dụng quỹ đạo vệ tinh để phóng vệ tinh nhân tạo hoặc các loại vũ khí tương tự bằng một phương thức khác nằm trong tầm tay chúng."
+      "text": "…khả năng rằng Legion đang tận dụng quỹ đạo vệ tinh để phóng vệ tinh nhân tạo hoặc các loại vũ khí tương tự bằng một phương thức khác mà chúng sẵn có."
     },
     {
       "type": "narration",
-      "text": "Những tòa tháp hình lục giác được phát hiện giữa vùng biển xanh bao la của Các Quốc gia Hạm đội và trên những chiến trường phủ đầy tro tàn của Thần quyền Quốc chính là những công trình dùng để phóng vệ tinh lên quỹ đạo—"
+      "text": "Những tòa tháp hình lục giác được phát hiện giữa vùng biển xanh bao la của Các Quốc gia Hạm đội và trên những chiến trường phủ đầy tro tàn của Thánh Quốc chính là những công trình dùng để phóng vệ tinh lên quỹ đạo—"
     },
     {
       "type": "scene-break",
@@ -421,7 +421,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Phải, nói một cách chính xác thì vệ tinh nhân tạo không thực sự trôi nổi trên quỹ đạo."
+      "text": "Phải, nói chính xác thì vệ tinh nhân tạo không thực sự trôi nổi trên quỹ đạo."
     },
     {
       "type": "narration",

@@ -29,7 +29,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Việc để mặc thường dân trên chiến trường sẽ gây trở ngại cho mọi chiến dịch tác chiến. Ngay cả đối với các Eighty-Six. Lena lật giở danh bạ những cái tên trong đầu, cố nghĩ xem mình có thể nhờ cậy ai để sơ tán công dân càng nhanh càng tốt mà không gây ra hỗn loạn không cần thiết."
+      "text": "Việc để mặc thường dân trên chiến trường sẽ gây trở ngại cho mọi hoạt động tác chiến. Ngay cả đối với các Eighty-Six. Lena lật giở danh bạ những cái tên trong đầu, cố nghĩ xem mình có thể nhờ cậy ai để sơ tán công dân càng nhanh càng tốt mà không gây ra hỗn loạn không cần thiết."
     },
     {
       "type": "narration",
@@ -53,7 +53,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Trông bà đầy vẻ tuyệt vọng. Bà khoác lên mình một chiếc váy, nhưng là loại váy mặc ở nhà, quá xuề xòa để có thể diện ra chốn công cộng. Rõ ràng bà đã lao tới đây mà chẳng kịp chải tóc hay trang điểm. Lena chưa từng quen nhìn thấy mẹ mình trong bộ dạng như thế."
+      "text": "Trông bà đầy vẻ tuyệt vọng. Bà khoác trên mình một chiếc váy, nhưng là kiểu váy mặc ở nhà, quá xuề xòa để diện ra chốn công cộng. Rõ ràng bà đã lao tới đây mà chẳng kịp chải tóc hay trang điểm. Lena chưa từng quen nhìn thấy mẹ mình trong bộ dạng như thế."
     },
     {
       "type": "dialogue",
@@ -65,11 +65,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vậy mà ông ấy vẫn cố cứu mẹ cô. Ông không chỉ câu thêm thời gian cần thiết cho Lena, mà còn làm cả chuyện này nữa."
+      "text": "Vậy mà ông vẫn cố cứu mẹ cô. Ông không chỉ câu thêm thời gian cần thiết cho Lena, mà còn làm cả chuyện này nữa."
     },
     {
       "type": "dialogue",
-      "text": "Gạt bỏ những giọt nước mắt ủy mị ấy đi, Lena đáp: “Vâng, con biết rồi. Mẹ à, mẹ mau chạy đi. Đưa cả những người làm công rời khỏi đây. Hãy đi về phía nam càng xa càng tốt. Nếu có thể, con sẽ đuổi theo mẹ sau.”"
+      "text": "Gạt bỏ những giọt nước mắt ủy mị ấy đi, Lena đáp: “Vâng, con biết rồi. Mẹ à, mẹ mau chạy đi. Đưa cả những người hầu rời khỏi đây. Hãy đi về phía nam càng xa càng tốt. Nếu có thể, con sẽ đuổi theo mẹ sau.”"
     },
     {
       "type": "dialogue",
@@ -81,7 +81,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Không được đâu!” Mẹ cô cắt ngang bằng một tiếng thét chói lói."
+      "text": "“Không được đâu!” Mẹ cô cắt ngang bằng một tiếng hét thất thanh."
     },
     {
       "type": "narration",
@@ -109,7 +109,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Lena nghiến chặt răng. Dẫu vậy, cô vẫn sẽ quay lưng lại với điều đó. Quay lưng lại với tình cảm của mẹ, với nỗi lo âu sâu sắc và chân thành ấy. Cô đưa mắt ra hiệu cho người tài xế của mẹ — người vừa thò đầu ra ngoài xe nhìn vào — tiến lại gần. Rồi cô gỡ tay mẹ khỏi vai mình và giao bà lại cho ông ấy."
+      "text": "Lena nghiến chặt răng. Dẫu vậy, cô vẫn sẽ quay lưng lại với điều đó. Quay lưng lại với tình cảm của mẹ, với nỗi lo âu sâu sắc và chân thành ấy. Cô đưa mắt ra hiệu cho người tài xế của mẹ — người vừa thò đầu ra ngoài xe nhìn vào — tiến lại gần. Rồi cô gỡ tay mẹ khỏi vai mình và giao bà lại cho ông."
     },
     {
       "type": "dialogue",
@@ -137,7 +137,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Về sau, người hầu gái duy nhất sống sót qua cuộc chiến đã kể lại với Lena rằng bà chủ đã qua đời, bị một con Löwe nghiền nát, khi bà cố che chở cho một đứa trẻ sắp bị giẫm chết."
+      "text": "Về sau, người hầu gái duy nhất sống sót qua cuộc chiến đã kể lại với Lena rằng bà chủ đã bị một con Löwe nghiền nát khi cố che chở cho một đứa trẻ suýt bị giẫm chết."
     }
   ]
 });

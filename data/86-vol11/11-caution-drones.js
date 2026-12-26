@@ -26,7 +26,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Đừng có nói nhảm, cậu lính Lữ đoàn Biệt kích!” viên phi công Vánagandr quát trả lại cậu. “Các cậu Eighty-Six có thể được huấn luyện để đối phó Legion, nhưng đừng có cố quá mà mau lùi lại đi! Các cậu có thể quen với cái chết, nhưng các cậu không được huấn luyện để bảo vệ sinh mạng! Nhất là khi phải trơ mắt nhìn hàng trăm người bị thiêu sống thế này!”"
+      "text": "“Đừng có nói nhảm, cậu lính Lữ đoàn Biệt kích!” người điều khiển chiếc Vánagandr quát trả lại cậu. “Các cậu Eighty-Six có thể được huấn luyện để đối phó Legion, nhưng đừng có cố quá mà mau lùi lại đi! Các cậu có thể quen với cái chết, nhưng các cậu không được huấn luyện để bảo vệ sinh mạng! Nhất là khi phải trơ mắt nhìn hàng trăm người bị thiêu sống thế này!”"
     },
     {
       "type": "narration",
@@ -640,11 +640,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Reginleif sở hữu độ cơ động cao đến mức có thể gây tổn thương cơ thể Processor, nhưng chiến dịch truy kích Morpho và chiến dịch Núi Long Nha, qua trường hợp của Frederica và Annette, đã chứng minh rằng ngay cả người phi chiến đấu vẫn có thể ngồi trên đó an toàn miễn là tránh giao chiến trực diện."
+      "text": "Reginleif sở hữu độ cơ động cao đến mức có thể gây tổn thương cơ thể Processor, nhưng chiến dịch truy kích Morpho và chiến dịch Núi Răng Rồng, qua trường hợp của Frederica và Annette, đã chứng minh rằng ngay cả người phi chiến đấu vẫn có thể ngồi trên đó an toàn miễn là tránh giao chiến trực diện."
     },
     {
       "type": "narration",
-      "text": "Tương tự trường hợp của Annette, Saki — thuộc cựu phi đội Thunderbolt, người mới bình phục vết thương gần đây — được giao nhiệm vụ chuyên chở sĩ quan cấp trên của mình. Lena thu mình trong chiếc ghế phụ của chiếc Reginleif Grimalkin, gồng người lên để khỏi cắn phải lưỡi vì những rung lắc khi cỗ máy di chuyển."
+      "text": "Tương tự trường hợp của Annette, Saki — thuộc cựu phi đội Thunderbolt, người mới bình phục vết thương gần đây — được giao nhiệm vụ chuyên chở sĩ quan cấp trên của mình. Lena thu mình trong ghế phụ của chiếc Reginleif Grimalkin, gồng người lên để khỏi cắn phải lưỡi vì những rung lắc khi cỗ máy di chuyển."
     },
     {
       "type": "narration",

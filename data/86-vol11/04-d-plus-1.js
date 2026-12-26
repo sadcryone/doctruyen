@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vika và Zashya của Liên hiệp Vương quốc cùng Olivia của Liên minh hiện vắng mặt tại sở chỉ huy, do họ đã quay về Bộ Tổng tư lệnh Mặt trận phía Tây để xác nhận tình hình chiến sự tại quốc gia mình."
+      "text": "Vika và Zashya của Liên hiệp Vương quốc cùng Olivia của Đồng minh hiện vắng mặt tại sở chỉ huy, do họ đã quay về Bộ Tổng tư lệnh Mặt trận phía Tây để xác nhận tình hình chiến sự tại quốc gia mình."
     },
     {
       "type": "narration",
@@ -53,11 +53,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Liên lạc với Thần quyền Quốc Noiryanaruse, các quốc gia vùng cực tây và Đại Công quốc Qitira hiện vẫn bị cắt đứt. Các Quốc gia Hạm đội Sát Vương đã bị chọc thủng phòng tuyến cuối cùng và đang triển khai lực lượng còn lại tại lãnh thổ Quốc gia Hạm đội Stellia, cầm chân Legion bằng chiến thuật đánh trì hoãn. Họ đã đề nghị sơ tán thường dân sang Liên hiệp Vương quốc và Liên bang, và công tác tiếp nhận đang được gấp rút chuẩn bị. Xét trên thực tế, quốc gia của họ coi như đã bị diệt vong.”"
+      "text": "“Liên lạc với Thánh Quốc Noiryanaruse, các quốc gia vùng cực tây và Đại Công quốc Qitira hiện vẫn bị cắt đứt. Các Quốc gia Hạm đội đã bị chọc thủng phòng tuyến cuối cùng và đang triển khai lực lượng còn lại tại lãnh thổ Quốc gia Hạm đội Stellia, cầm chân Legion bằng chiến thuật đánh trì hoãn. Họ đã đề nghị sơ tán thường dân sang Liên hiệp Vương quốc và Liên bang, và công tác tiếp nhận đang được gấp rút chuẩn bị. Xét trên thực tế, quốc gia của họ coi như đã bị diệt vong.”"
     },
     {
       "type": "narration",
-      "text": "Thêm nhiều cửa sổ ba chiều bung mở, hiển thị bản đồ vùng cực tây, bờ biển phía nam vượt quá Liên minh, Các Quốc gia Hạm đội ở phía bắc lục địa, và sau cùng là bản đồ khu vực tác chiến của Liên minh Wald cùng Liên hiệp Vương quốc."
+      "text": "Thêm nhiều cửa sổ ba chiều bung mở, hiển thị bản đồ vùng cực tây, bờ biển phía nam vượt quá Đồng minh, Các Quốc gia Hạm đội ở phía bắc lục địa, và sau cùng là bản đồ khu vực tác chiến của Đồng minh Wald cùng Liên hiệp Vương quốc."
     },
     {
       "type": "narration",
@@ -65,11 +65,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Liên minh đã từ bỏ phòng tuyến thứ hai và rút về phòng tuyến cuối cùng, tuyệt đối không thể mất. Liên hiệp Vương quốc đã từ bỏ dãy núi Xác Rồng và, sau khi cho nổ sập cửa đường hầm xuyên chân núi, đã rút xuống chân núi. Họ đang vừa đánh phòng ngự vừa gấp rút dựng công sự trên vùng đồng bằng phía sau. Chúng ta không thể liên lạc trực tiếp với hai quốc gia đó, nhưng đang bắt được sóng vô tuyến của họ. Ngay lúc này đây, họ vẫn đang chiến đấu.”"
+      "text": "“Đồng minh đã từ bỏ phòng tuyến thứ hai và rút về phòng tuyến cuối cùng, tuyệt đối không thể mất. Liên hiệp Vương quốc đã từ bỏ dãy núi Răng Rồng và, sau khi cho nổ sập cửa đường hầm xuyên chân núi, đã rút xuống chân núi. Họ đang vừa đánh phòng ngự vừa gấp rút dựng công sự trên vùng đồng bằng phía sau. Chúng ta không thể liên lạc trực tiếp với hai quốc gia đó, nhưng đang bắt được sóng vô tuyến của họ. Ngay lúc này đây, họ vẫn đang chiến đấu.”"
     },
     {
       "type": "narration",
-      "text": "Shin ngước nhìn bản đồ. Khu vực nằm giữa Liên bang, Liên hiệp Vương quốc và Liên minh dày đặc vô số chấm đỏ biểu thị quân địch—Legion—lấp kín những vùng mà chỉ vài ngày trước vẫn còn là các tuyến đường giao thông hiện hữu. Cả ba quốc gia đều bị đẩy lùi phòng tuyến, khiến phạm vi kiểm soát của họ thu hẹp đi rất nhiều so với cuộc tổng tấn công quy mô lớn lần trước."
+      "text": "Shin ngước nhìn bản đồ. Khu vực nằm giữa Liên bang, Liên hiệp Vương quốc và Đồng minh dày đặc vô số chấm đỏ biểu thị quân địch—Legion—lấp kín những vùng mà chỉ vài ngày trước vẫn còn là các tuyến đường giao thông hiện hữu. Cả ba quốc gia đều bị đẩy lùi phòng tuyến, khiến phạm vi kiểm soát của họ thu hẹp đi rất nhiều so với cuộc tổng tấn công quy mô lớn lần trước."
     },
     {
       "type": "narration",
@@ -185,7 +185,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Legion đã phóng một số lượng lớn vệ tinh nhân tạo lên quỹ đạo rồi cố ý cho chúng rơi xuống mặt đất để vận hành như tên lửa đạn đạo. Vệ tinh vốn sử dụng nhiên liệu đẩy để duy trì độ cao, nhưng chúng lại dùng lượng nhiên liệu đó để tạo lực đẩy kéo vệ tinh rơi xuống. Chúng được phóng đi từ một căn cứ Legion mà các cậu từng đột kích trong chiến dịch Các Quốc gia Hạm đội, tức Tháp Ảo Ảnh. Nơi đó thực chất là một cơ sở phóng vệ tinh. Một cấu trúc tương tự cũng đã được quan sát thấy tại Thần quyền Quốc, và nhiều khả năng còn vài cơ sở khác rải rác khắp lãnh thổ Legion.”"
+      "text": "“Legion đã phóng một số lượng lớn vệ tinh nhân tạo lên quỹ đạo rồi cố ý cho chúng rơi xuống mặt đất để vận hành như tên lửa đạn đạo. Vệ tinh vốn sử dụng nhiên liệu đẩy để duy trì độ cao, nhưng chúng lại dùng lượng nhiên liệu đó để tạo lực đẩy kéo vệ tinh rơi xuống. Chúng được phóng đi từ một căn cứ Legion mà các cậu từng đột kích trong chiến dịch Các Quốc gia Hạm đội, tức Tháp Ảo Ảnh. Nơi đó thực chất là một cơ sở phóng vệ tinh. Một cấu trúc tương tự cũng đã được quan sát thấy tại Thánh Quốc, và nhiều khả năng còn vài cơ sở khác rải rác khắp lãnh thổ Legion.”"
     },
     {
       "type": "dialogue",
@@ -257,7 +257,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chưa kể, liên lạc với các nước cực tây và ven biển phía nam đều đã bị cắt đứt. Liên minh bị dồn về phòng tuyến cuối cùng dù lãnh thổ vốn đã chẳng rộng lớn gì, còn Liên hiệp Vương quốc phải dựng lại phòng tuyến ngay trên vựa lương thực—nơi cung cấp phần lớn sản lượng thực phẩm của họ. Tất cả những quốc gia ấy đều đang rơi vào tình cảnh vô cùng bi đát."
+      "text": "Chưa kể, liên lạc với các nước cực tây và ven biển phía nam đều đã bị cắt đứt. Đồng minh bị dồn về phòng tuyến cuối cùng dù lãnh thổ vốn đã chẳng rộng lớn gì, còn Liên hiệp Vương quốc phải dựng lại phòng tuyến ngay trên vựa lương thực—nơi cung cấp phần lớn sản lượng thực phẩm của họ. Tất cả những quốc gia ấy đều đang rơi vào tình cảnh vô cùng bi đát."
     },
     {
       "type": "dialogue",
@@ -281,7 +281,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin từng nghĩ thứ mà “Kaie” cố cảnh báo cho cậu là con Phönix. Nhưng liệu có khả năng đây mới thực sự là điều “cô ấy” muốn nói với cậu không…?"
+      "text": "Shin từng nghĩ thứ mà “Kaie” cố cảnh báo cho cậu là con Phönix. Nhưng liệu đây có thực sự là điều “cô” muốn nói với cậu không…?"
     },
     {
       "type": "narration",
@@ -293,7 +293,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Đồng nghĩa với việc Legion đã lên kế hoạch tấn công bằng tên lửa vệ tinh từ tận dạo đó. Điều đó có nghĩa là…"
+      "text": "Đồng nghĩa với việc Legion đã lên kế hoạch tấn công bằng tên lửa vệ tinh từ tận lúc ấy. Điều đó có nghĩa là…"
     },
     {
       "type": "dialogue",
@@ -549,7 +549,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Liên bang, Liên hiệp Vương quốc, Liên minh, và cả Cộng hòa. Legion đã chia cắt và bao vây sạch chúng ta, và chúng thực sự đủ sức nghiền nát ta từ ngoài vào trong. Nghĩ đến đó lại càng thấy rợn người hơn.”"
+      "text": "“Liên bang, Liên hiệp Vương quốc, Đồng minh, và cả Cộng hòa. Legion đã chia cắt và bao vây sạch chúng ta, và chúng thực sự đủ sức nghiền nát ta từ ngoài vào trong. Nghĩ đến đó lại càng thấy rợn người hơn.”"
     },
     {
       "type": "scene-break",
@@ -577,7 +577,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Bản thân Lena cũng không khỏi nghĩ tới những gì có thể đã xảy ra nếu lúc đó cô nhận ra nó, nhưng xét một cách khách quan, với vốn kiến thức hết sức sơ khai của mình về vệ tinh và tên lửa đạn đạo, khó mà tin được Lena sẽ nhận ra ngay cả khi đó. Và với Annette cũng thế."
+      "text": "Bản thân Lena cũng không khỏi nghĩ tới những gì có thể đã xảy ra nếu lúc đó cô nhận ra nó, nhưng xét khách quan mà nói, với vốn kiến thức hết sức sơ khai của mình về vệ tinh và tên lửa đạn đạo, khó mà tin được Lena sẽ nhận ra ngay cả khi đó. Và với Annette cũng thế."
     },
     {
       "type": "dialogue",
@@ -833,7 +833,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Chỉ riêng việc dãy núi Xác Rồng thất thủ còn lâu mới đủ để đánh sập Nhà Idinarohk. Ta chắc chắn họ đang gặp nhiều khó khăn, nhưng anh trai và cha ta thừa sức xoay xở tình thế này. Và vì thế, ta chẳng có lý do gì phải dao động cả.”"
+      "text": "“Chỉ riêng việc dãy núi Răng Rồng thất thủ còn lâu mới đủ để đánh sập Nhà Idinarohk. Ta chắc chắn họ đang gặp nhiều khó khăn, nhưng anh trai và cha ta thừa sức xoay xở tình thế này. Và vì thế, ta chẳng có lý do gì phải dao động cả.”"
     },
     {
       "type": "dialogue",
@@ -865,7 +865,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Khi những pháo đài thiên nhiên bất khả xâm phạm đã bị chinh phục mà chẳng có thêm tin tức nào về tình hình quê hương, ngay cả những người lính dày dạn của Liên hiệp Vương quốc và Liên minh cũng khó lòng giữ vững tâm trí. Dẫu sao thì, các chiến dịch của Liên bang đối với họ là cuộc chiến của nước khác, và nếu bất kỳ đồng đội nào của họ bỏ mạng lúc này, nó có thể châm ngòi cho xung đột và binh biến. Điều này đồng nghĩa với việc Liên bang không thể tùy tiện đẩy hai đơn vị này ra trận."
+      "text": "Khi những pháo đài thiên nhiên bất khả xâm phạm lần lượt thất thủ mà tin tức quê hương vẫn bặt vô âm tín, ngay cả những người lính dày dạn của Liên hiệp Vương quốc và Đồng minh cũng khó lòng giữ vững tâm trí. Dẫu sao thì, các chiến dịch của Liên bang đối với họ là cuộc chiến của nước khác, và nếu bất kỳ đồng đội nào của họ bỏ mạng lúc này, nó có thể châm ngòi cho xung đột và binh biến. Điều này đồng nghĩa với việc Liên bang không thể tùy tiện đẩy hai đơn vị này ra trận."
     },
     {
       "type": "narration",
