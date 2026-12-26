@@ -1,5 +1,26 @@
 window.NOVEL_LIBRARY.registerBookList([
   {
+    id: "86-vol13",
+    files: [
+      "data/86-vol13/meta.js",
+      "data/86-vol13/00-intro.js",
+      "data/86-vol13/00-prologue.js",
+      "data/86-vol13/01-ch1.js",
+      "data/86-vol13/02-ch2.js",
+      "data/86-vol13/03-ch3.js",
+      "data/86-vol13/04-ch4.js",
+      "data/86-vol13/05-ch5.js",
+      "data/86-vol13/06-afterword.js"
+    ],
+    title: "86 -EIGHTY-SIX- Tập 13",
+    subtitle: "Dear Hunter (Thợ Săn Yêu Dấu)",
+    author: "Asato Asato • Minh họa: Shirabii",
+    cover: "images/86-vol13/cover.jpg",
+    description:
+      "Mặt trận phía Tây rơi vào khủng hoảng khi làn sóng tị nạn Cộng hòa và những biến cố Actaeon làm rung chuyển hậu phương Liên bang Giad, buộc Shin, Lena và Lữ đoàn Biệt kích Tám Sáu phải đối mặt với cơn bão mới.",
+    footerNote: "86 -EIGHTY-SIX- Tập 13: Dear Hunter • Bản dịch cá nhân"
+  },
+  {
     id: "86-vol12",
     files: [
       "data/86-vol12/meta.js",
