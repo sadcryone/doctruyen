@@ -1105,7 +1105,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Với lại—tôi biết thừa cậu đang cố tình lờ đi—tàu cập cảng từ đời nào rồi. Thương binh cũng được chuyển đi hết cả, giờ người ta cần chuyển đám Juggernaut xuống tàu. Tất cả Processor đều đang chuẩn bị lên bờ, trừ những người phải nằm viện ở đây… Chẳng lẽ bắt tôi phải nói toẹt ra à? Cậu cứ ngồi lì trong này ủ rũ chỉ tổ vướng chân người ta làm việc thôi. Còn buổi báo cáo tổng kết nữa thì sao? Hai chỉ huy của phi đội cậu đều mất khả năng chiến đấu rồi, Raiden phải đứng ra làm chỉ huy tác chiến thay. Trong khi đó thì cậu lại ngồi đây trốn việc, dù trên người chẳng xước lấy một miếng.”"
+      "text": "“Với lại—tôi biết thừa cô đang cố tình lờ đi—tàu cập cảng từ đời nào rồi. Thương binh cũng được chuyển đi hết cả, giờ người ta cần chuyển đám Juggernaut xuống tàu. Tất cả Processor đều đang chuẩn bị lên bờ, trừ những người phải nằm viện ở đây… Chẳng lẽ bắt tôi phải nói toẹt ra à? Cô cứ ngồi lì trong này ủ rũ chỉ tổ vướng chân người ta làm việc thôi. Còn buổi báo cáo tổng kết nữa thì sao? Hai chỉ huy của phi đội cô đều mất khả năng chiến đấu rồi, Raiden phải đứng ra làm chỉ huy tác chiến thay. Trong khi đó thì cô lại ngồi đây trốn việc, dù trên người chẳng xước lấy một miếng.”"
     },
     {
       "type": "narration",
@@ -1121,7 +1121,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“…Thì cứ nói thẳng ra đi. Chẳng phải tại tôi làm phiền mọi người đâu, chỉ là cậu ghét tôi thôi chứ gì. Nói đi. Cái chết của Shana là lỗi tại tôi—đó là điều cậu muốn nói, đúng không?!”"
+      "text": "“…Thì cứ nói thẳng ra đi. Chẳng phải tại tôi làm phiền mọi người đâu, chỉ là cô ghét tôi thôi chứ gì. Nói đi. Cái chết của Shana là lỗi tại tôi—đó là điều cô muốn nói, đúng không?!”"
     },
     {
       "type": "narration",
@@ -1129,15 +1129,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Đấy là điều cậu muốn tôi nói thì có,” Mika gằn giọng, mặt kề sát đến mức mũi hai người suýt chạm nhau, đôi đồng tử vàng trong cặp mắt xanh Aventura ánh lên tia giận dữ lạnh băng. “Nhưng đừng hòng tôi chiều theo cái trò đó của cậu… Shana chết vì cậu ấy đã chiến đấu. Cậu ấy tự mình lựa chọn chiến đấu đến hơi thở cuối cùng. Và cậu… không có tư cách gánh lấy trách nhiệm cho chuyện đó.”"
+      "text": "“Đấy là điều cô muốn tôi nói thì có,” Mika gằn giọng, mặt kề sát đến mức mũi hai người suýt chạm nhau, đôi đồng tử vàng trong cặp mắt xanh Aventura ánh lên tia giận dữ lạnh băng. “Nhưng đừng hòng tôi chiều theo cái trò đó của cô… Shana chết vì cậu ấy đã chiến đấu. Cậu ấy tự mình lựa chọn chiến đấu đến hơi thở cuối cùng. Và cô… không có tư cách gánh lấy trách nhiệm cho chuyện đó.”"
     },
     {
       "type": "thought",
-      "text": "Cậu chỉ đang tự đổ hết tội lỗi lên đầu để tự thương hại bản thân thôi… Để người khác trút giận lên mình chỉ là cách trốn tránh dễ dãi. Tôi tuyệt đối không để chuyện đó xảy ra đâu."
+      "text": "Cô chỉ đang tự đổ hết tội lỗi lên đầu để tự thương hại bản thân thôi… Để người khác trút giận lên mình chỉ là cách trốn tránh dễ dãi. Tôi tuyệt đối không để chuyện đó xảy ra đâu."
     },
     {
       "type": "dialogue",
-      "text": "“Không phải cậu. Không phải cái người giữa lúc tác chiến còn chẳng bóp nổi cò chỉ vì lo lắng cho Shin mất tích hay Theo bị thương. Không phải cậu…! Cậu bị làm sao thế hả?! Shin vẫn sống, Theo cũng vẫn sống, chết tiệt chứ! Bên cậu thế là còn nhẹ chán rồi! Bên tôi mất Shana, Alto, Sanna, Hani, cả Meryo nữa! Không một ai trong số họ quay về nữa đâu! Nhưng chúng ta vẫn còn sống, nên bây giờ không phải lúc để cậu ngồi bó gối tự dằn vặt ở đây!”"
+      "text": "“Không phải cô. Không phải cái người giữa lúc tác chiến còn chẳng bóp nổi cò chỉ vì lo lắng cho Shin mất tích hay Theo bị thương. Không phải cô…! Cô bị làm sao thế hả?! Shin vẫn sống, Theo cũng vẫn sống, chết tiệt chứ! Bên cô thế là còn nhẹ chán rồi! Bên tôi mất Shana, Alto, Sanna, Hani, cả Meryo nữa! Không một ai trong số họ quay về nữa đâu! Nhưng chúng ta vẫn còn sống, nên bây giờ không phải lúc để cô ngồi bó gối tự dằn vặt ở đây!”"
     },
     {
       "type": "narration",
@@ -1149,7 +1149,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Cậu gọi thế là ‘nhẹ chán’ à?! Thế thì tốt đẹp hơn chỗ nào chứ?!”"
+      "text": "“Cô gọi thế là ‘nhẹ chán’ à?! Thế thì tốt đẹp hơn chỗ nào chứ?!”"
     },
     {
       "type": "thought",
