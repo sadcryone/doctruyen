@@ -501,7 +501,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cuốn album chàng trai trẻ mang theo bị ném bỏ một cách phũ phàng. Và rất có thể, đó là một kỷ vật vô giá. Rất có thể cuốn album ấy là ký ức duy nhất còn sót lại về gia đình anh ta."
+      "text": "Cuốn album chàng trai trẻ mang theo bị ném bỏ phũ phàng. Và rất có thể, đó là một kỷ vật vô giá. Rất có thể cuốn album ấy là ký ức duy nhất còn sót lại về gia đình anh ta."
     },
     {
       "type": "narration",
@@ -1579,7 +1579,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin không đáp, và cô tiếp tục, để những lời ấy tự do thoát ra khỏi môi. Như thể hơi ấm từ chàng trai bên cạnh đã tạm thời xua tan đi nỗi buồn và sự đau đớn. Cô cất lời như thể điều đó sẽ giúp cô cầm cự được cho đến khi chiến dịch kết thúc và họ quay trở về Liên bang."
+      "text": "Shin không đáp, và cô tiếp tục, để những lời ấy tự do thoát ra khỏi môi. Như thể hơi ấm từ cậu đã tạm thời xua tan đi nỗi buồn và sự đau đớn. Cô cất lời như thể điều đó sẽ giúp cô cầm cự được cho đến khi chiến dịch kết thúc và họ quay trở về Liên bang."
     },
     {
       "type": "dialogue",

@@ -799,7 +799,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "\"Thứ tự ưu tiên sơ tán quá đỗi thiên lệch một cách trắng trợn...\" Lena trông như đang lắng nghe nhưng thực ra chẳng lọt tai chữ nào. Cô siết chặt thiết bị trong tay đến mức nó phát ra tiếng kẽo kẹt, trừng mắt nhìn bản kế hoạch với nỗi căm phẫn sâu sắc. \"Người sống ở các Khu vực số nhỏ được đi trước, số lớn phải đi sau cùng... Tôi vốn đã đoán người Celena sẽ được ưu tiên rồi, nhưng họ thậm chí còn chia thứ tự dựa trên việc là người Adularia hay Alabaster nữa...! Họ đang nghĩ cái quái gì vậy chứ...?!\""
+      "text": "\"Thứ tự ưu tiên sơ tán quá đỗi thiên lệch trắng trợn...\" Lena trông như đang lắng nghe nhưng thực ra chẳng lọt tai chữ nào. Cô siết chặt thiết bị trong tay đến mức nó phát ra tiếng kẽo kẹt, trừng mắt nhìn bản kế hoạch với nỗi căm phẫn sâu sắc. \"Người sống ở các Khu vực số nhỏ được đi trước, số lớn phải đi sau cùng... Tôi vốn đã đoán người Celena sẽ được ưu tiên rồi, nhưng họ thậm chí còn chia thứ tự dựa trên việc là người Adularia hay Alabaster nữa...! Họ đang nghĩ cái quái gì vậy chứ...?!\""
     },
     {
       "type": "narration",

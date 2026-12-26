@@ -953,7 +953,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Nếu các người hiểu mình đang được cứu giúp tại đây, thì đừng có mở miệng đòi họ bỏ rơi mình một cách dễ dàng như thế. Từng giây từng phút các người phí phạm để ăn vạ là từng giây từng phút binh sĩ Liên bang đang phải đổ máu hy sinh. Và trên hết, chính các người sẽ chết. Đã biết rõ điều đó rồi thì — bước đi. Tôi không bảo các người tự làm hại mình, nhưng hãy bước nhanh nhất có thể.”"
+      "text": "“Nếu các người hiểu mình đang được cứu giúp tại đây, thì đừng có mở miệng đòi họ bỏ rơi mình dễ dàng như thế. Từng giây từng phút các người phí phạm để ăn vạ là từng giây từng phút binh sĩ Liên bang đang phải đổ máu hy sinh. Và trên hết, chính các người sẽ chết. Đã biết rõ điều đó rồi thì — bước đi. Tôi không bảo các người tự làm hại mình, nhưng hãy bước nhanh nhất có thể.”"
     },
     {
       "type": "narration",
@@ -1115,7 +1115,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Phải không?” Lena khẽ cựa quậy trong khoang lái chật hẹp, rúc mặt vào lồng ngực người cô yêu, chàng trai mà cô đã hẹn ước sẽ cùng nhau ngắm pháo hoa. “Về nhà thôi.”"
+      "text": "“Phải không?” Lena khẽ cựa quậy trong khoang lái chật hẹp, rúc mặt vào lồng ngực người cô yêu—người mà cô đã hẹn ước sẽ cùng nhau ngắm pháo hoa. “Về nhà thôi.”"
     },
     {
       "type": "dialogue",

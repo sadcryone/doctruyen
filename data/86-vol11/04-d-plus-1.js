@@ -661,7 +661,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Thấy Raiden cố gắng động viên mình một cách chân thành, Shin bật cười khẽ."
+      "text": "Thấy Raiden cố gắng động viên mình đầy chân thành, Shin bật cười khẽ."
     },
     {
       "type": "dialogue",

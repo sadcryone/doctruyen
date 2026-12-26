@@ -209,7 +209,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Và rồi cậu chợt nhận ra rằng, tự lúc nào, cậu đã bắt đầu nghĩ về anh trai mình một cách nhẹ nhõm như vậy."
+      "text": "Và rồi cậu chợt nhận ra rằng, tự lúc nào, cậu đã bắt đầu nghĩ về anh trai mình nhẹ nhõm đến thế."
     },
     {
       "type": "narration",
