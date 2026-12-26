@@ -5,7 +5,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
   "content": [
     {
       "type": "narration",
-      "text": "Khu trang trại trực thuộc cơ sở điều trị có nuôi vài chú chó giống lớn rất thân thiện và được huấn luyện bài bản. Trong số đó, có một con đặc biệt được Lena yêu thích — hoặc nói đúng hơn là nó rất quấn Lena. Hôm ấy, khi cô đang đứng trong trang trại ngắm nhìn lũ cừu non, dê con và heo con được thả rông nô đùa cùng nhau, chú chó kia liền chạy sộc tới, hớn hở đòi được vuốt ve."
+      "text": "Khu trang trại trực thuộc cơ sở điều trị có nuôi vài chú chó giống lớn rất thân thiện và được huấn luyện bài bản. Trong số đó, có một con đặc biệt được Lena yêu thích — hay đúng hơn là nó rất quấn lấy cô. Hôm ấy, khi cô đang đứng trong trang trại ngắm nhìn lũ cừu non, dê con và heo con thả rông nô đùa cùng nhau, chú chó kia liền chạy sộc tới, hớn hở đòi được vuốt ve."
     },
     {
       "type": "dialogue",
@@ -17,11 +17,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Lena xoa đầu nó, hơi mạnh tay một chút theo cảm nhận của cô, nhưng xem ra với tiêu chuẩn của loài chó thì thế lại vừa vặn. Cô chiều theo ý nó, vò rối bộ lông đen mượt, khiến nó vẫy đuôi tít mù đầy khoái chí. Nó rúc đầu vào người cô làm Lena nhột quá mà bật cười thành tiếng."
+      "text": "Lena xoa đầu nó — hơi mạnh tay một chút theo cảm nhận của cô, nhưng xem ra với giống chó lớn thì thế lại vừa vặn. Cô chiều theo ý nó, vò rối bộ lông đen mượt, khiến nó vẫy đuôi tít mù đầy khoái chí. Nó rúc đầu vào người làm Lena nhột quá mà bật cười thành tiếng."
     },
     {
       "type": "narration",
-      "text": "Nó làm mình nhớ tới Shin ghê, Lena thầm nghĩ. Bộ lông đen tuyền và chiếc khăn quàng cổ xanh biếc xinh xắn rõ ràng là điểm tương đồng rồi, nhưng cái cách khí chất thanh cao của nó đối lập với thái độ thân thiện, hiền hòa, lại còn hơi thích làm nũng một chút nữa, cũng giống cậu đến lạ."
+      "text": "Nó làm mình nhớ tới Shin ghê, Lena thầm nghĩ. Bộ lông đen tuyền cùng chiếc khăn quàng cổ xanh biếc xinh xắn rõ ràng là điểm tương đồng rồi, nhưng cái nét đối lập giữa khí chất thanh cao với vẻ thân thiện, hiền hòa — lại còn hơi thích làm nũng một chút nữa — cũng giống cậu đến lạ."
     },
     {
       "type": "narration",
@@ -41,7 +41,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "—một con heo con lao tới húc thẳng vào khoeo chân Lena, làm cô ngã nhào. Con heo con lăn kềnh ra đất, bốn chân chổng ngược lên trời giãy đành đạch bất lực. Lena vội chống tay đỡ lấy người nhưng lại làm trầy cả khuỷu tay. Khi cô còn đang ngồi bệt dưới đất, nhất thời chưa đứng dậy nổi, chú chó đen liền chạy vòng quanh cô đầy lo lắng."
+      "text": "—một con heo con lao tới húc thẳng vào khoeo chân Lena, làm cô ngã nhào. Con heo con lăn kềnh ra đất, bốn chân chổng ngược lên trời giãy đành đạch bất lực. Lena vội chống tay đỡ lấy người nhưng lại làm trầy cả khuỷu tay. Khi cô còn đang ngồi bệt dưới đất chưa kịp đứng dậy, chú chó đen liền chạy vòng quanh cô đầy lo lắng."
     },
     {
       "type": "dialogue",
@@ -57,11 +57,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tên Legion sừng sững phía trên là một chủng loại mà ngay cả Shin, người dày dạn kinh nghiệm nhất Lữ đoàn Biệt kích, cũng chưa từng thấy bao giờ. Chiếc cổ dài của nó vươn chéo lên bầu trời, nơi đầu cổ gắn một chiếc móc lớn. Nó có một cặp cánh tay tựa như kìm sắt và đôi cánh mang hình hài xương cốt."
+      "text": "Cỗ máy Legion sừng sững phía trên là một chủng loại mà ngay cả Shin, người dày dạn kinh nghiệm nhất Lữ đoàn Biệt kích Tám Sáu, cũng chưa từng thấy bao giờ. Chiếc cổ dài của nó vươn chéo lên bầu trời, đầu cổ gắn một chiếc móc lớn. Nó sở hữu cặp cánh tay tựa như kìm sắt và đôi cánh mang hình hài xương cốt."
     },
     {
       "type": "narration",
-      "text": "Kích thước của nó hẳn phải khổng lồ đến mức phi lý nếu nó đang đứng dưới đáy hồ chứa bên kia đập, ngay cả khi lòng hồ đã bồi đắp cả trăm năm phù sa. Chiếc cổ dài vươn cao hơn thân đập vốn đã sừng sững tới ba mươi mét — hay nói đúng hơn, nó trông giống một cái cổ, nhưng thực chất lại là cần trục kết cấu giàn giáo. Chiếc móc đồ sộ làm từ thứ trông như dây cáp kim loại dày đặc, trang bị hệ thống thủy lực thừa sức nhấc bổng khối lượng hàng tấn dễ như trở bàn tay."
+      "text": "Kích thước của nó hẳn phải khổng lồ đến mức phi lý nếu đang đứng dưới đáy hồ chứa bên kia đập, ngay cả khi lòng hồ đã bồi đắp cả trăm năm phù sa. Chiếc cổ dài vươn cao hơn thân đập vốn đã sừng sững tới ba mươi mét — hay nói đúng hơn, thứ trông giống cái cổ ấy thực chất lại là cần trục kết cấu giàn giáo. Chiếc móc đồ sộ nối với bó cáp kim loại dày đặc, trang bị hệ thống thủy lực thừa sức nhấc bổng khối lượng hàng tấn dễ như trở bàn tay."
     },
     {
       "type": "dialogue",
@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Thế nhưng, ngay khi vừa bắt đầu ra lệnh, Shin chợt nhận ra điều gì đó. Ở đầu dầm chính của con Aranea có một cảm biến quang học màu xanh lam vừa bất ngờ xoay lại nhìn chằm chằm về phía họ. Bản năng chiến đấu dày dạn lập tức báo động cho Shin biết đối thủ đã khóa chặt mục tiêu vào họ, và cậu cảm nhận rõ rệt ánh nhìn ấy."
+      "text": "Thế nhưng, ngay khi vừa bắt đầu ra lệnh, Shin chợt nhận ra điều gì đó. Ở đầu dầm chính của con Aranea, một cảm biến quang học màu xanh lam vừa bất ngờ xoay lại nhìn chằm chằm về phía họ. Bản năng chiến đấu dày dạn lập tức báo động cho Shin biết đối thủ đã khóa chặt mục tiêu vào họ, và cậu cảm nhận rõ rệt ánh nhìn ấy."
     },
     {
       "type": "narration",
@@ -117,7 +117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Không cần đợi Shin ra lệnh, toàn bộ các đơn vị đang ẩn nấp lập tức tản ra, giữ khoảng cách với nhau, tìm kiếm vật che chắn hoặc địa hình thuận lợi để tránh đòn. Nếu đám lông vũ kia là đạn chùm hay đạn nổ mạnh, tán cây sẽ giúp giảm sóng xung kích và chắn mảnh văng. Bom cháy thì rắc rối hơn, nhưng độ cơ động của Reginleif thừa sức giúp họ thoát thân trước khi ngọn lửa kịp bén tới."
+      "text": "Không cần đợi Shin ra lệnh, toàn bộ các đơn vị đang ẩn nấp lập tức tản ra, giữ khoảng cách với nhau, tìm vật che chắn hoặc địa hình thuận lợi để tránh đòn. Nếu đám lông vũ kia là đạn chùm hay đạn nổ mạnh, tán cây sẽ giúp giảm sóng xung kích và chắn mảnh văng. Bom cháy thì rắc rối hơn, nhưng độ cơ động của Reginleif thừa sức giúp họ thoát thân trước khi ngọn lửa kịp bén tới."
     },
     {
       "type": "narration",
@@ -133,7 +133,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Khi va phải ngọn cây hay mặt đất phủ đầy lá rụng, một vài quả mìn tự hành lập tức phát nổ. Tận dụng chính màn khói đó để che chắn, đồng bọn của chúng rơi xuống nền đất, lăn lóc trên lớp bụi rậm khô khốc rồi lồm cồm bò đi, tay chân cong queo gãy nát sau cú tiếp đất."
+      "text": "Khi va phải ngọn cây hay mặt đất phủ đầy lá rụng, một vài quả mìn tự hành lập tức phát nổ. Tận dụng chính màn khói đó để che chắn, đồng bọn của chúng rơi xuống nền đất, lăn lóc trên lớp bụi rậm khô khốc rồi lồm cồm bò đi với tay chân cong queo gãy nát sau cú tiếp đất."
     },
     {
       "type": "radio",
@@ -173,11 +173,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tachina nói hoàn toàn có lý — vì Undertaker được trang bị dao cao tần thay vì súng máy, nó cực kỳ bất lợi khi đối phó với lũ mìn tự hành."
+      "text": "Tachina nói hoàn toàn có lý — vì Undertaker trang bị dao cao tần thay vì súng máy, nó cực kỳ bất lợi khi đối phó với lũ mìn tự hành."
     },
     {
       "type": "narration",
-      "text": "Cậu để các thành viên trong trung đội lo việc đánh chặn địch, còn mình ngước nhìn con Aranea qua những khoảng trống vừa mở ra trên tán cây. Hệ thống của Reginleif tự động dõi theo ánh mắt cậu, phóng to mục tiêu và mở ra một cửa sổ phụ hiển thị rõ nét. Sau khi đôi cánh đã phóng hết số tải trọng, Shin thấy thêm nhiều bóng dáng hình người đang bò ngược lên trên đó. Nghe tiếng gào rít và rên rỉ vọng lại, cậu cảm nhận được nó vẫn còn dự trữ lượng đạn dồi dào lắm. Shin tặc lưỡi."
+      "text": "Cậu để các thành viên trong trung đội lo việc đánh chặn địch, còn mình ngước nhìn con Aranea qua những khoảng trống vừa mở ra trên tán cây. Hệ thống của Reginleif tự động dõi theo ánh mắt cậu, phóng to mục tiêu và mở ra một cửa sổ phụ hiển thị rõ nét. Sau khi đôi cánh đã phóng hết tải trọng, Shin thấy thêm nhiều bóng dáng hình người đang bò ngược lên trên đó. Nghe tiếng gào rít và rên rỉ vọng lại, cậu cảm nhận được nó vẫn còn dự trữ lượng đạn dồi dào lắm. Shin tặc lưỡi."
     },
     {
       "type": "dialogue",
@@ -201,7 +201,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "tiếng đáp lại phát ra từ viên đại úy chỉ huy đơn vị bộ binh bọc thép có nhiệm vụ bảo vệ lực lượng công binh."
+      "text": "tiếng đáp lại phát ra từ viên đại úy chỉ huy đơn vị bộ binh giáp trụ có nhiệm vụ bảo vệ lực lượng công binh."
     },
     {
       "type": "narration",
@@ -229,7 +229,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tin tức Phi đội Spearhead bị Legion đánh chặn đã truyền tới chỗ Canaan thuộc Sư đoàn Thiết giáp số 3. Vì vốn đã lường trước một cuộc phục kích, cậu mệt mỏi đưa mắt quan sát con đập Recannac mù sương ở đầu phía bắc kênh thoát lũ Kadunan. Do địa hình hiểm trở, Phi đội Spearhead phải tiếp cận con đập của họ từ hạ lưu, nhưng may mắn thay, Phi đội Longbow lại có thể áp sát đập Recannac từ thượng lưu. Đằng nào họ cũng phải phá hủy con đập, nhưng bằng cách này, họ có thể chiến đấu mà không phải nơm nớp lo làm hỏng thân đập trước khi đội công binh kịp gắn thuốc nổ."
+      "text": "Tin tức Phi đội Spearhead bị Legion đánh chặn đã truyền tới chỗ Canaan thuộc Sư đoàn Thiết giáp số 3. Vốn đã lường trước một cuộc phục kích, cậu mệt mỏi đưa mắt quan sát con đập Recannac mù sương ở đầu phía bắc kênh thoát lũ Kadunan. Do địa hình hiểm trở, Phi đội Spearhead phải tiếp cận con đập của họ từ hạ lưu, nhưng may mắn thay, Phi đội Longbow lại có thể áp sát đập Recannac từ thượng lưu. Đằng nào họ cũng phải phá hủy con đập, nhưng bằng cách này, họ có thể chiến đấu mà không phải nơm nớp lo làm hỏng thân đập trước khi đội công binh kịp gắn thuốc nổ."
     },
     {
       "type": "dialogue",
@@ -237,7 +237,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Giấu một cỗ cần trục nặng cao tới ba mươi mét ngay cả trong khu rừng này cũng là chuyện bất khả thi. Một chiếc xe tăng thì may ra, chứ thứ to lớn đến thế muốn ẩn mình ở đây thì chỉ có nước lặn luôn dưới đáy nước — điều hết sức đáng ngờ đối với một cỗ máy hạng nặng."
+      "text": "Giấu một cỗ cần trục nặng cao tới ba mươi mét ngay cả trong khu rừng này cũng là chuyện bất khả thi. Một chiếc xe tăng thì may ra, chứ thứ to lớn đến thế muốn ẩn mình ở đây thì chỉ có nước lặn luôn dưới đáy hồ — điều hết sức đáng ngờ đối với một cỗ máy hạng nặng."
     },
     {
       "type": "narration",
@@ -245,7 +245,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vì rừng cây cản trở tầm nhìn lẫn nhiễu sóng radar, lực lượng bộ binh bọc thép tản ra tìm kiếm địch, đóng vai trò làm đôi mắt cho đơn vị thiết giáp. Khi Canaan bước xuyên qua màn sương trắng đục như bóng tối và săm soi từng bóng cây rậm rạp... bất thình lình, bộ đàm của cậu réo lên tiếng nhiễu sóng đặc trưng."
+      "text": "Vì rừng cây cản trở tầm nhìn lẫn gây nhiễu sóng radar, lực lượng bộ binh giáp trụ tản ra tìm kiếm địch, đóng vai trò làm đôi mắt cho đơn vị thiết giáp. Khi Canaan bước xuyên qua màn sương trắng đục như bóng tối và săm soi từng bóng cây rậm rạp... bất thình lình, bộ đàm của cậu réo lên tiếng nhiễu sóng đặc trưng."
     },
     {
       "type": "dialogue",
@@ -253,11 +253,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đoạn liên lạc hướng tới những người lính bộ binh bọc thép, nhưng lại được phát qua kênh khẩn cấp dùng chung giữa các đơn vị quân đội Liên bang. Bất kỳ chiếc Reginleif nào trong tầm phủ sóng đều có thể thu được và giải mã."
+      "text": "Đoạn liên lạc hướng tới những người lính bộ binh giáp trụ, nhưng lại được phát qua kênh khẩn cấp dùng chung giữa các đơn vị quân đội Liên bang. Bất kỳ chiếc Reginleif nào trong tầm phủ sóng đều có thể thu được và giải mã."
     },
     {
       "type": "narration",
-      "text": "Nhưng ở đập Recannac làm gì có đơn vị nào khác ngoài Lữ đoàn Biệt kích, bộ binh bọc thép và công binh chiến đấu. Toán bộ binh bọc thép lập tức khựng bước và cảnh giác tìm chỗ nấp, trong khi hệ thống của các chiếc Reginleif tự động dò ra nguồn phát tín hiệu. Nó đến từ phía bờ đối diện: bờ bắc của hồ chứa, trong một tòa nhà xa tít trên đỉnh vách đá nằm khuất sau cửa đập."
+      "text": "Nhưng ở đập Recannac làm gì có đơn vị nào khác ngoài Lữ đoàn Biệt kích, bộ binh giáp trụ và công binh chiến đấu. Toán bộ binh giáp trụ lập tức khựng bước và cảnh giác tìm chỗ nấp, trong khi hệ thống của các chiếc Reginleif tự động dò ra nguồn phát tín hiệu. Nó đến từ phía bờ đối diện: bờ bắc của hồ chứa, trong một tòa nhà xa tít trên đỉnh vách đá nằm khuất sau cửa đập."
     },
     {
       "type": "narration",
@@ -377,7 +377,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Phi đội Razor Edge của Siri và đơn vị huấn luyện của Olivia cũng phải tiếp cận con đập từ phía lòng sông cạn, giống hệt Phi đội Spearhead. May mắn cho họ là có đơn vị huấn luyện của Đồng minh đi cùng, bởi những người này vốn đã quá quen thuộc với tác chiến theo chiều dọc nhờ địa hình dốc đứng nơi quê nhà."
+      "text": "Phi đội Razor Edge của Siri và đơn vị huấn luyện của Olivia cũng phải tiếp cận con đập từ phía lòng sông cạn, giống hệt Phi đội Spearhead. May mắn cho họ là có đơn vị huấn luyện của Đồng minh Wald đi cùng, bởi những người này vốn đã quá quen thuộc với tác chiến theo chiều dọc nhờ địa hình dốc đứng nơi quê nhà."
     },
     {
       "type": "narration",
@@ -397,11 +397,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Dưới làn đạn hung hãn của lũ Löwe tàng hình, đơn vị của Canaan cùng toán bộ binh bọc thép buộc phải nằm rạp xuống, không tài nào tiến lên nổi. Những bóng người bằng kim loại chật vật bò lùi khỏi làn đạn, ra hiệu cho đám Scavenger theo sau mang vũ khí chống tăng lên."
+      "text": "Dưới làn đạn hung hãn của lũ Löwe tàng hình, đơn vị của Canaan cùng toán bộ binh giáp trụ buộc phải nằm rạp xuống, không tài nào tiến lên nổi. Những bóng người bằng kim loại chật vật bò lùi khỏi làn đạn, ra hiệu cho đám Scavenger theo sau mang vũ khí chống tăng lên."
     },
     {
       "type": "narration",
-      "text": "Lực lượng đồng minh được cho là đang cố thủ trong lô cốt bên kia bờ báo cáo lại quân số địch, và Canaan nhập thủ công vị trí của chúng thay cho chiếc radar vô dụng. Xem ra đám Löwe này có quy mô cỡ một tiểu đoàn. Số lượng Reginleif và bộ binh bọc thép áp đảo chúng, nghĩa là ít nhất về mặt hỏa lực thì chúng không phải mối đe dọa quá nghiêm trọng."
+      "text": "Lực lượng đồng minh đang cố thủ trong lô cốt bên kia bờ báo cáo lại quân số địch, và Canaan nhập thủ công vị trí của chúng thay cho chiếc radar vô dụng. Xem ra đám Löwe này có quy mô cỡ một tiểu đoàn. Số lượng Reginleif và bộ binh giáp trụ áp đảo chúng, nghĩa là ít nhất về mặt hỏa lực thì chúng không phải mối đe dọa quá nghiêm trọng."
     },
     {
       "type": "narration",
@@ -425,7 +425,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tháp pháo 120mm của chúng tự hào với tầm bắn hiệu quả lên tới bảy cây số, cùng uy lực đủ sức xuyên thủng Reginleif và thậm chí cả Vánagandr nếu bắn trúng bất cứ đâu ngoài giáp trước. Còn về tốc độ, đạn xuyên giáp APFSDS 120mm đạt vận tốc lên tới một trăm năm mươi mét mỗi giây, nhỉnh hơn cả tốc độ tối đa của Phönix."
+      "text": "Tháp pháo 120mm của chúng tự hào với tầm bắn hiệu quả lên tới bảy kilômét, cùng uy lực đủ sức xuyên thủng Reginleif và thậm chí cả Vánagandr nếu bắn trúng bất cứ đâu ngoài giáp trước. Còn về tốc độ, đạn xuyên giáp APFSDS 120mm đạt vận tốc lên tới một trăm năm mươi mét mỗi giây, nhỉnh hơn cả tốc độ tối đa của Phönix."
     },
     {
       "type": "narration",
@@ -453,7 +453,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Khác với đạn lựu pháo bay theo đường vòng cung, Cyclops sử dụng đạn chùm bay ở tầm thấp vuông góc với mặt đất, nên sẽ không bị cành cây cản trở."
+      "text": "Khác với đạn lựu pháo bay theo đường vòng cung, Cyclops sử dụng đạn chùm bay ở tầm thấp song song với mặt đất, nên sẽ không bị cành cây cản trở."
     },
     {
       "type": "dialogue",
@@ -497,7 +497,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nghe tiếng cảnh báo sắc lẹm của Shin, Trung đội 4 lập tức bật nhảy né tránh, và ngay tích tắc sau, một bóng đen kim loại quét ngang qua đúng chỗ họ vừa đứng vài giây trước, rạch qua lòng sông chẳng khác gì lưỡi máy chém. Bằng cách thả dài sợi dây cáp lủng lẳng ở đầu cần trục chính tới mức tối đa, con Aranea vung chiếc móc sắt như một thứ vũ khí. Nó quay cơ cấu xoay gắn trên cần chính nửa vòng tròn để hất chiếc móc sang bên kia, rồi đảo ngược chuyển động đập mạnh nó xuống lòng sông một lần nữa. Khi khối kim loại tự thân nặng tới vài tấn ấy xé — không, phải nói là nghiền nát không khí — lao về phía họ cùng tiếng rít ghê rợn, quỹ đạo của nó còn hơi uốn lượn đổi hướng."
+      "text": "Nghe tiếng cảnh báo sắc lẹm của Shin, Trung đội 4 lập tức bật nhảy né tránh, và ngay tích tắc sau, một bóng đen kim loại quét ngang qua đúng chỗ họ vừa đứng chỉ một khoảnh khắc trước đó, rạch qua lòng sông chẳng khác gì lưỡi máy chém. Bằng cách thả dài sợi dây cáp lủng lẳng ở đầu cần trục chính tới mức tối đa, con Aranea vung chiếc móc sắt như một thứ vũ khí. Nó quay cơ cấu xoay gắn trên cần chính nửa vòng tròn để hất chiếc móc sang bên kia, rồi đảo ngược chuyển động đập mạnh xuống lòng sông một lần nữa. Khi khối kim loại nặng tới vài tấn ấy xé — không, phải nói là nghiền nát không khí — lao về phía họ cùng tiếng rít ghê rợn, quỹ đạo của nó còn hơi uốn lượn đổi hướng."
     },
     {
       "type": "dialogue",
@@ -505,7 +505,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Khi chiếc Bandersnatch của Claude lùi sâu hơn về phía sau, cậu cố nhắm bắn sợi dây cáp của chiếc móc, nhưng đúng lúc nó lướt sát mặt lòng sông thì lại đạt vận tốc cực đại. Nó lao quá nhanh khiến cậu không thể bắn trúng chính xác. Thay vào đó, con Aranea tận dụng khoảnh khắc cậu bắn trả để bung cơ cấu ống lồng vốn dùng kéo dài cánh tay đa năng lên cao rồi nện thẳng xuống đất, toan kẹp chiếc kìm thủy lực vào Claude."
+      "text": "Vừa lùi chiếc Bandersnatch sâu hơn về phía sau, Claude vừa cố nhắm bắn sợi dây cáp của chiếc móc, nhưng đúng lúc nó lướt sát mặt lòng sông thì lại đạt vận tốc cực đại. Nó lao quá nhanh khiến cậu không thể bắn trúng chính xác. Thay vào đó, con Aranea tận dụng khoảnh khắc cậu bắn trả để bung cơ cấu ống lồng vốn dùng kéo dài cánh tay đa năng lên cao rồi nện thẳng xuống đất, toan kẹp chiếc kìm thủy lực vào Claude."
     },
     {
       "type": "narration",
@@ -557,7 +557,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trong lúc Bernholdt giao chiến với lũ Löwe ở bờ nam hồ chứa, bóng dáng đồ sộ của nó đập vào mắt anh cực kỳ lộ liễu. Anh luôn phải dè chừng nó mọi lúc đề phòng nó lại phóng thêm mìn tự hành sang phía mình. Nhưng ngay cả trước khi tính đến chuyện đó, con Aranea vốn dĩ đã quá to lớn để có thể làm ngơ."
+      "text": "Trong lúc Bernholdt giao chiến với lũ Löwe ở bờ nam hồ chứa, bóng dáng đồ sộ của nó hiện lên sừng sững, lộ liễu đến mức không thể rời mắt. Anh luôn phải dè chừng từng cử động của nó để đề phòng nó lại phóng thêm mìn tự hành sang phía mình. Nhưng ngay cả trước khi tính đến chuyện đó, con Aranea vốn dĩ đã quá to lớn để có thể làm ngơ."
     },
     {
       "type": "narration",
@@ -573,7 +573,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vì Phi đội Spearhead đang ở phía bên kia, dưới đáy đập, nên họ không thể thấy toàn bộ cơ thể hay cách di chuyển của con Aranea. Ở khoảng cách này, lẽ ra Bernholdt có thể gửi hình ảnh qua liên kết dữ liệu, nhưng tay anh đang bận tối mắt tối mũi giao chiến. Vừa điều khiển Reginleif đánh nhau vừa tập trung quay phim là điều bất khả thi."
+      "text": "Vì Phi đội Spearhead đang ở phía bên kia, dưới chân đập, nên họ không thể thấy toàn bộ cơ thể hay cách di chuyển của con Aranea. Ở khoảng cách này, lẽ ra Bernholdt có thể gửi hình ảnh qua liên kết dữ liệu, nhưng tay anh đang bận tối mắt tối mũi giao chiến. Vừa điều khiển Reginleif đánh nhau vừa tập trung quay phim là điều bất khả thi."
     },
     {
       "type": "narration",
@@ -613,11 +613,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Shin muốn xem hình ảnh khu vực quanh chân con quái vật. Bernholdt nhanh chóng hiểu ra ý cậu, nhưng ngặt nỗi anh vẫn đang kẹt giữa trận chiến. Anh chưa kịp đáp lời thì một người lính bộ binh bọc thép đi cùng — hẳn đã nghe thấy cuộc trao đổi của họ qua Para-RAID — liền ra ký hiệu tay mang ý nghĩa Để tôi lo cho."
+      "text": "Shin muốn xem hình ảnh khu vực quanh chân con quái vật. Bernholdt nhanh chóng hiểu ra ý cậu, nhưng ngặt nỗi anh vẫn đang kẹt giữa trận chiến. Anh chưa kịp đáp lời thì một người lính bộ binh giáp trụ đi cùng — hẳn đã nghe thấy cuộc trao đổi của họ qua Para-RAID — liền ra ký hiệu tay mang ý nghĩa Để tôi lo cho."
     },
     {
       "type": "narration",
-      "text": "Vì bộ binh bọc thép chỉ cao lớn hơn người thường một chút nên rất khó bị phát hiện. Người lính ấy bò lên bờ hồ chứa, dùng camera gắn dưới kính che mặt quay lại hình ảnh rồi truyền thẳng sang cho Undertaker. Shin rơi vào im lặng."
+      "text": "Vì bộ binh giáp trụ chỉ cao lớn hơn người thường một chút nên rất khó bị phát hiện. Người lính ấy bò lên bờ hồ chứa, dùng camera gắn dưới kính che mặt quay lại hình ảnh rồi truyền thẳng sang cho Undertaker. Shin rơi vào im lặng."
     },
     {
       "type": "radio",
@@ -629,7 +629,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Khoan đã, tôi có báo cáo bổ sung đây... Có một con leviathan ngay phía sau cây cầu. Con to xác ấy.”"
+      "text": "“Khoan đã, tôi có báo cáo bổ sung đây... Có một con Leviathan ngay phía sau cây cầu. Con to xác ấy.”"
     },
     {
       "type": "narration",
@@ -649,11 +649,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Con leviathan sẽ không chủ động tấn công, nhưng nếu họ làm bất cứ điều gì khiến nó cảm thấy bị nhắm vào, nó sẽ lập tức phản đòn. Điều đó đồng nghĩa nếu họ định ngẩng nòng lên góc cao nhất để bắn đạn theo đường parabol vọt qua thân đập, con Fisara chắc chắn sẽ chặn đứng đường đạn ấy."
+      "text": "Con Leviathan sẽ không chủ động tấn công, nhưng nếu họ làm bất cứ điều gì khiến nó cảm thấy bị nhắm vào, nó sẽ lập tức phản đòn. Điều đó đồng nghĩa nếu họ định ngẩng nòng lên góc cao nhất để bắn đạn theo đường parabol vọt qua thân đập, con Fisara chắc chắn sẽ chặn đứng đường đạn ấy."
     },
     {
       "type": "dialogue",
-      "text": "“Bị giới hạn tầm bắn thật sự rồi... Tôi đoán Legion cũng chẳng tính trước sự có mặt của con leviathan đâu, nhưng việc nó cản trở chúng ta phá lớp ngụy trang quang học của địch đúng là làm mọi thứ khó khăn hơn bội phần.”"
+      "text": "“Bị giới hạn tầm bắn thật sự rồi... Tôi đoán Legion cũng chẳng tính trước sự có mặt của con Leviathan đâu, nhưng việc nó cản trở chúng ta phá giải lớp ngụy trang quang học của địch đúng là làm mọi thứ khó khăn hơn bội phần.”"
     },
     {
       "type": "scene-break",
@@ -745,7 +745,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Về cơ bản, đây chính là chiến dịch y hệt thứ mà Nữ Hoàng Tàn Nhẫn Zelene từng toan áp dụng lên họ hồi mùa hè băng giá ở Vương quốc Liên hợp."
+      "text": "Về cơ bản, đây chính là chiến dịch y hệt thứ mà Nữ Hoàng Tàn Nhẫn Zelene từng toan áp dụng lên họ hồi mùa hè băng giá ở Liên hiệp Vương quốc."
     },
     {
       "type": "narration",
@@ -765,7 +765,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Suiu lên tiếng. Giọng nói của cô mang âm sắc phi giới tính độc đáo, vừa có nét dịu dàng của thiếu nữ lại vừa phảng phất nét thanh tao của thiếu niên. Và ngay lúc này, nó còn ẩn chứa nét cười hung tợn — sự ngây thơ tàn nhẫn của một loài mèo lớn sắp sửa vồ mồi."
+      "text": "Suiu lên tiếng. Giọng cô mang âm sắc phi giới tính đặc trưng, vừa dịu dàng nét thiếu nữ lại vừa thanh tao nét thiếu niên. Và ngay lúc này, nó còn ẩn chứa nét cười hung tợn — sự ngây thơ tàn nhẫn của một loài mèo lớn sắp sửa vồ mồi."
     },
     {
       "type": "radio",
@@ -777,7 +777,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Quả thực, cách này tiết kiệm được khối thời gian so với việc bắt lũ Dinosauria tự hành quân xuyên qua vùng đầm lầy. Nhưng mặt khác, công sức mà Legion bỏ ra để thiết lập tuyến vận tải này cũng chẳng hề nhỏ. Chúng phải đào một con kênh đủ rộng và sâu cho tàu thuyền đi lại khứ hồi tới con Weisel cách đó hàng chục cây số. Và chúng còn phải sửa chữa bến cảng sông Hiyano — nơi đã bị tên lửa vệ tinh phá hủy một tháng trước như một phần của tuyến phòng thủ nhân loại."
+      "text": "Quả thực, cách này tiết kiệm được khối thời gian so với việc bắt lũ Dinosauria tự hành quân xuyên qua vùng đầm lầy. Nhưng mặt khác, công sức mà Legion bỏ ra để thiết lập tuyến vận tải này cũng chẳng hề nhỏ. Chúng phải đào một con kênh đủ rộng và sâu cho tàu thuyền đi lại khứ hồi tới con Weisel cách đó hàng chục kilômét. Và chúng còn phải sửa chữa bến cảng sông Hiyano — nơi đã bị tên lửa vệ tinh phá hủy một tháng trước như một phần của tuyến phòng thủ nhân loại."
     },
     {
       "type": "narration",
@@ -793,7 +793,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Dù khu rừng mùa thu phủ đầy lá rụng, những bóng ma vô hình vẫn di chuyển lặng lẽ, trong suốt luồn lách qua từng gốc cây để chặn đường lực lượng tiên phong cùng tuyến cảnh báo đầu tiên do bộ binh bọc thép giăng ra."
+      "text": "Dù khu rừng mùa thu phủ đầy lá rụng, những bóng ma vô hình vẫn di chuyển lặng lẽ, trong suốt luồn lách qua từng gốc cây để chặn đường lực lượng tiên phong cùng tuyến cảnh báo đầu tiên do bộ binh giáp trụ giăng ra."
     },
     {
       "type": "dialogue",
@@ -805,7 +805,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mìn định hướng bắn đạn chùm đồng loạt phát nổ. Cái bẫy chứa vô số mảnh văng tỏa rộng theo hình quạt trong phạm vi năm mươi mét, nổ rền vang hết quả này tới quả khác. Bộ binh bọc thép tạo thành hàng đầu của tuyến cảnh báo. Đám mìn gài trước mặt họ nổ tung, phóng ra hàng loạt mảnh đạn tạo nên luồng sóng xung kích quét bay lá rụng lên không trung. Chúng vốn không dùng để tiêu diệt địch mà chủ yếu làm chuông báo động, đi kèm với vô số loại mìn khác gài xen kẽ bên cạnh."
+      "text": "Mìn định hướng bắn đạn chùm đồng loạt phát nổ. Cái bẫy chứa vô số mảnh văng tỏa rộng theo hình quạt trong phạm vi năm mươi mét, nổ rền vang hết quả này tới quả khác. Bộ binh giáp trụ tạo thành hàng đầu của tuyến cảnh báo. Đám mìn gài trước mặt họ nổ tung, phóng ra hàng loạt mảnh đạn tạo nên luồng sóng xung kích quét bay lá rụng lên không trung. Chúng vốn không dùng để tiêu diệt địch mà chủ yếu làm chuông báo động, đi kèm với vô số loại mìn khác gài xen kẽ bên cạnh."
     },
     {
       "type": "narration",
@@ -813,7 +813,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Loạt đạn chùm lao đi ào ạt như cơn bão, thổi bay và xé nát đám Eintagsfliege mong manh, để lộ những bóng đen khổng lồ của Legion bên dưới. Đòn đánh lén của chúng đã thất bại, và lực lượng bộ binh bọc thép đã vào tư thế sẵn sàng nã đạn hạ gục chúng."
+      "text": "Loạt đạn chùm lao đi ào ạt như cơn bão, thổi bay và xé nát đám Eintagsfliege mong manh, để lộ những bóng đen khổng lồ của Legion bên dưới. Đòn đánh lén của chúng đã thất bại, và lực lượng bộ binh giáp trụ đã vào tư thế sẵn sàng nã đạn hạ gục chúng."
     },
     {
       "type": "dialogue",
@@ -821,15 +821,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vì đội trinh sát đã hoàn thành cuộc hành quân và việc giăng tuyến cảnh báo cũng xong xuôi, Ishmael chẳng còn việc gì để lang thang ngoài chiến trường mà không có đồ bảo hộ. Toán bộ binh bọc thép bảo anh nên lùi lại vì anh chỉ tổ vướng chân họ, thế là anh đành bị đẩy ra phía sau tuyến cảnh báo."
+      "text": "Vì đội trinh sát đã hoàn thành cuộc hành quân và tuyến cảnh báo cũng giăng xong xuôi, Ishmael chẳng còn việc gì để lang thang ngoài chiến trường mà không có đồ bảo hộ. Toán bộ binh giáp trụ bảo anh nên lùi lại vì anh chỉ tổ vướng chân họ, thế là anh đành bị đẩy ra phía sau tuyến cảnh báo."
     },
     {
       "type": "narration",
-      "text": "Khi những khẩu súng trường tấn công 12,7mm gầm vang dữ dội và một lớp mìn chùm nữa lại nổ tung, Ishmael chỉ biết càu nhàu đầy mệt mỏi. Đúng là các cường quốc lắm tiền nhiều của mới đủ xa xỉ để xài những chiến thuật liều mạng thế này. Mìn định hướng bắn đạn chùm thừa sức nghiền nát con người thành thịt băm, và họ chỉ dám dùng chúng vì phần lớn bộ binh Liên bang đều là bộ binh bọc thép, tung ra theo từng đợt sóng. Trên một chiến trường toàn bộ binh thông thường, thứ này khéo lại giết nhầm quân mình mất."
+      "text": "Khi những khẩu súng trường tấn công 12,7mm gầm vang dữ dội và một lớp mìn chùm nữa lại nổ tung, Ishmael chỉ biết càu nhàu đầy mệt mỏi. Đúng là các cường quốc lắm tiền nhiều của mới đủ xa xỉ để xài những chiến thuật liều mạng thế này. Mìn định hướng bắn đạn chùm thừa sức nghiền nát con người thành thịt băm, và họ chỉ dám dùng chúng vì phần lớn bộ binh Liên bang đều là bộ binh giáp trụ, tung ra theo từng đợt sóng. Trên một chiến trường toàn bộ binh thông thường, thứ này khéo lại giết nhầm quân mình mất."
     },
     {
       "type": "narration",
-      "text": "Bỗng nhiên, anh nghe thấy tiếng bước chân nặng nề của tiểu đội trưởng bộ binh bọc thép chạy sầm sập tới chỗ mình, hét lớn qua Para-RAID."
+      "text": "Bỗng nhiên, anh nghe thấy tiếng bước chân nặng nề của tiểu đội trưởng bộ binh giáp trụ chạy sầm sập tới chỗ mình, hét lớn qua Para-RAID."
     },
     {
       "type": "radio",
@@ -837,11 +837,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Toán bộ binh bọc thép của tiểu đội lập tức che chắn phía trên nhóm trinh sát, rồi ném hàng loạt lựu đạn cỡ lớn ra mọi hướng. Chúng phát nổ giữa không trung. Vụ nổ tung ra làn sơn huỳnh quang màu xanh lam cực kỳ bắt mắt."
+      "text": "Toán bộ binh giáp trụ của tiểu đội lập tức che chắn phía trên nhóm trinh sát, rồi ném hàng loạt lựu đạn cỡ lớn ra mọi hướng. Chúng phát nổ giữa không trung, tung ra làn sương sơn huỳnh quang màu xanh lam rực rỡ."
     },
     {
       "type": "narration",
-      "text": "Đây rõ ràng là vũ khí phi sát thương được sử dụng để giữ an toàn cho nhóm trinh sát. Khi Ishmael và thuộc hạ mở to mắt ngơ ngác nhìn, đám bộ binh bọc thép dường như đang cười khẩy sau lớp kính che mặt."
+      "text": "Đây rõ ràng là vũ khí phi sát thương được sử dụng để giữ an toàn cho nhóm trinh sát. Khi Ishmael và thuộc hạ mở to mắt ngơ ngác nhìn, đám bộ binh giáp trụ dường như đang cười khẩy sau lớp kính che mặt."
     },
     {
       "type": "radio",
@@ -849,11 +849,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nhìn lại những tấm kính che mặt vô cảm của toán bộ binh bọc thép, lúc này đang phủ đầy lớp sương sơn và đứng chắn mảnh văng cho mình, Ishmael bắt đầu cảm thấy mình thật sự ngốc nghếch."
+      "text": "Nhìn lại những tấm kính che mặt vô cảm của toán bộ binh giáp trụ, lúc này đang phủ đầy lớp sương sơn và đứng chắn mảnh văng cho mình, Ishmael bắt đầu cảm thấy mình thật sự ngốc nghếch."
     },
     {
       "type": "narration",
-      "text": "Bất kể giới quý tộc nắm quyền chỉ huy tổng thể có tỏ ra tàn nhẫn đến đâu, những người lính trực tiếp chiến đấu ngoài này vẫn coi đội trinh sát vừa là “đôi mắt” quan trọng vừa là đồng đội của mình. Những người lính ấy sẽ chẳng thể ngủ yên nếu Ishmael và thuộc hạ bỏ mạng khi làm nhiệm vụ, chứ đừng nói đến chuyện bỏ mặc nhóm trinh sát. Ngay cả khi họ là người tị nạn từ nước khác hay dân xứ Hạm Quốc."
+      "text": "Bất kể giới quý tộc nắm quyền chỉ huy tổng thể có tỏ ra tàn nhẫn đến đâu, những người lính trực tiếp chiến đấu ngoài này vẫn coi đội trinh sát vừa là “đôi mắt” quan trọng vừa là đồng đội của mình. Những người lính ấy sẽ chẳng thể ngủ yên nếu Ishmael và thuộc hạ bỏ mạng khi làm nhiệm vụ, chứ đừng nói đến chuyện bỏ mặc nhóm trinh sát. Ngay cả khi họ là người tị nạn từ nước khác hay dân Các Quốc gia Hạm đội."
     },
     {
       "type": "dialogue",
@@ -861,7 +861,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "radio",
-      "text": "“Cũng chả biết nữa. So với lũ leviathan các anh hay săn thì mấy con này chẳng khác gì lũ gián.”"
+      "text": "“Cũng chả biết nữa. So với lũ Leviathan các anh hay săn thì mấy con này chẳng khác gì lũ gián.”"
     },
     {
       "type": "dialogue",
@@ -885,15 +885,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Khác với leviathan hay biển mẹ, lũ này chẳng đáng được tôn trọng chút nào. Chúng chỉ là sâu bọ thôi. Thế nên cứ nã đạn chùm vào mặt chúng, xịt sơn với keo dính lên người chúng, rồi nghiền nát chúng đi.”"
+      "text": "“Khác với Leviathan hay biển mẹ, lũ này chẳng đáng được tôn trọng chút nào. Chúng chỉ là sâu bọ thôi. Thế nên cứ nã đạn chùm vào mặt chúng, xịt sơn với keo dính lên người chúng, rồi nghiền nát chúng đi.”"
     },
     {
       "type": "narration",
-      "text": "Người lính này thuộc tộc Amber, một sắc dân hiếm gặp ở Hạm Quốc nhưng lại sinh sống đông đảo tại các vùng đất lân cận. Anh ngước nhìn Ishmael bằng đôi mắt màu lúa mì — đúng màu của thứ nông sản trên mảnh đất quê hương mà Legion đã cướp mất khỏi tay họ."
+      "text": "Người lính này thuộc tộc Amber, một sắc dân hiếm gặp ở Các Quốc gia Hạm đội nhưng lại sinh sống đông đảo tại các vùng đất lân cận. Anh ngước nhìn Ishmael bằng đôi mắt màu lúa mì — đúng màu của thứ nông sản trên mảnh đất quê hương mà Legion đã cướp mất khỏi tay họ."
     },
     {
       "type": "dialogue",
-      "text": "“Và một khi diệt sạch lũ sâu bọ này rồi, ta sẽ đi tìm con leviathan con bị lạc kia. Tôi không rành vụ đó lắm, nên phải trông cậy vào chuyên môn của các anh đấy.”"
+      "text": "“Và một khi diệt sạch lũ sâu bọ này rồi, ta sẽ đi tìm con Leviathan con bị lạc kia. Tôi không rành vụ đó lắm, nên phải trông cậy vào chuyên môn của các anh đấy.”"
     },
     {
       "type": "narration",
@@ -901,7 +901,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Phải rồi, săn leviathan là việc của thủy thủ bọn tôi. Cứ để đó cho chúng tôi lo.”"
+      "text": "“Phải rồi, săn Leviathan là việc của thủy thủ bọn tôi. Cứ để đó cho chúng tôi lo.”"
     },
     {
       "type": "narration",
@@ -917,7 +917,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đám lính bộ binh giáp trụ và pháo binh đều đã tự vạch sẵn phương án đối phó từ lâu rồi. Việc Eintagsfliege—thứ tuy phiền phức khi đi theo bầy nhưng lại yếu ớt khi đứng lẻ—là hạt nhân của lớp ngụy trang quang học thực ra lại là một vận may. Chỉ cần khéo léo sáng tạo một chút khi dựng tuyến phòng thủ, họ có thể dễ dàng lột trần lũ Legion ẩn dưới đàn bướm mỏng manh kia."
+      "text": "Đám lính bộ binh giáp trụ và pháo binh đều đã tự vạch sẵn phương án đối phó từ lâu rồi. Việc Eintagsfliege—thứ tuy phiền phức khi đi theo bầy nhưng lại yếu ớt khi đứng lẻ—là hạt nhân của lớp ngụy trang quang học thực ra lại là một vận may. Chỉ cần khéo léo xoay xở một chút khi dựng tuyến phòng thủ, họ có thể dễ dàng lột trần lũ Legion ẩn dưới đàn bướm mỏng manh kia."
     },
     {
       "type": "narration",
@@ -1085,7 +1085,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nghe vậy, Kiahi lập tức hiểu ra cậu ta đang nói tới thứ gì. Cậu ta thốt lên cái tên của mẫu Feldreß tối tân ấy với giọng đầy ghen tị."
+      "text": "Nghe vậy, Kiahi lập tức hiểu ra Otto đang nói tới thứ gì. Cậu ta thốt lên tên của mẫu Feldreß tối tân ấy với giọng đầy ghen tị."
     },
     {
       "type": "dialogue",
@@ -1201,7 +1201,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một chiếc bất ngờ xuất hiện ngay trước mặt nó, lọt thỏm bên dưới tháp pháo—một chiếc Alkonost mang Dấu Ấn Riêng trên thân. Đó là Chaika, do đơn vị Sirin duy nhất mang diện mạo, tên gọi và ký ức của Lerche điều khiển. Cô dí sát ống phóng tên lửa vào khe vòng tháp pháo của nó, chẳng khác nào đâm thẳng mũi kiếm vào kẽ hở giữa các tấm giáp. Đây là một trong số ít điểm yếu chí mạng của xe tăng, nơi không thể bọc giáp kín để tháp pháo còn xoay được."
+      "text": "Một chiếc bất ngờ xuất hiện ngay trước mặt nó, lọt thỏm bên dưới tháp pháo—một chiếc Alkonost mang Dấu ấn Cá nhân trên thân. Đó là Chaika, do đơn vị Sirin duy nhất mang diện mạo, tên gọi và ký ức của Lerche điều khiển. Cô dí sát ống phóng tên lửa vào khe vòng tháp pháo của nó, chẳng khác nào đâm thẳng mũi kiếm vào kẽ hở giữa các tấm giáp. Đây là một trong số ít điểm yếu chí mạng của xe tăng, nơi không thể bọc giáp kín để tháp pháo còn xoay được."
     },
     {
       "type": "narration",
@@ -1237,7 +1237,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Ừ. Ít nhất thì cái trò ngụy trang này hoàn toàn vô dụng ở mặt trận phía bắc thứ hai này rồi.”"
+      "text": "“Ừ. Ít nhất thì cái trò ngụy trang này hoàn toàn vô dụng ở Mặt trận Bắc số 2 này rồi.”"
     },
     {
       "type": "narration",
@@ -1301,7 +1301,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Phần cần dầm phụ của con Aranea—có hình dáng hệt như đôi cánh xương—đã hạ xuống thấp đến mức chạm nhẹ mặt nước. Đạn pháo và mảnh vỡ sẽ rơi thẳng xuống hồ chứ chẳng có nguy cơ bắn nhầm vào thứ gì ngoài con Aranea. Các chiến sĩ ngắm bắn cẩn thận, tận dụng cơ hội hiếm có này để nã thẳng vào Aranea mà không cần nơm nớp lo con Fisara phản công. Trung đội 3 của Tohru và Trung đội 4 của Claude cũng bám sát theo phi đội Brísingamen ngay sau khi quét sạch bờ bắc hồ chứa và đồng loạt khai hỏa."
+      "text": "Phần cần dầm phụ của con Aranea—có hình dáng hệt như đôi cánh xương—đã hạ xuống thấp đến mức chạm nhẹ mặt nước. Đạn pháo và mảnh vỡ sẽ rơi thẳng xuống hồ chứ chẳng có nguy cơ bắn nhầm vào thứ gì ngoài con Aranea. Cả đội ngắm bắn cẩn thận, tận dụng cơ hội hiếm có này để nã thẳng vào Aranea mà không cần nơm nớp lo con Fisara phản công. Trung đội 3 của Tohru và Trung đội 4 của Claude cũng bám sát theo phi đội Brísingamen ngay sau khi quét sạch bờ bắc hồ chứa và đồng loạt khai hỏa."
     },
     {
       "type": "narration",
@@ -1337,7 +1337,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Undertaker phóng vút lên sườn dốc của con đập trọng lực bằng bê tông uốn cong—thứ đứng vững trước áp lực nước chỉ nhờ chính trọng lượng bản thân—và cuối cùng cũng đặt chân lên đỉnh đập. Con Aranea lập tức vung chiếc móc cẩu quét ngang người cậu. Shin giả vờ như sắp lao thẳng về phía trước, rồi bất ngờ đánh lừa bằng cách giật lùi lại và bắn neo móc lên đỉnh đập, đu mình lơ lửng giữa không trung để né trọn cú quét khổng lồ. Tránh được đòn nện nặng hàng tấn ấy xong, Undertaker mới thực sự bật nhảy lao tới."
+      "text": "Undertaker phóng vút lên sườn dốc của con đập trọng lực bằng bê tông uốn cong—thứ đứng vững trước áp lực nước chỉ nhờ chính trọng lượng bản thân—và cuối cùng cũng đặt chân lên đỉnh đập. Con Aranea lập tức vung chiếc móc cẩu quét ngang người cậu. Shin giả vờ như sắp lao thẳng về phía trước, rồi bất ngờ đánh lừa bằng cách giật lùi lại và bắn móc neo dây cáp lên đỉnh đập, đu mình lơ lửng giữa không trung để né trọn cú quét khổng lồ. Tránh được đòn nện nặng hàng tấn ấy xong, Undertaker mới thực sự bật nhảy lao tới."
     },
     {
       "type": "narration",
@@ -1365,7 +1365,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Sau khi vờ như đang ẩn nấp bên bờ hồ cùng Trung đội 2, Gunslinger đã leo lên sườn dốc phía nam và nổ súng từ đó. Viên đạn cắt đứt phăng sợi cáp giữ móc cẩu; chiếc móc bung rời, theo quán tính văng tuột đi theo một hướng bất định rồi nện xuống đất cái *ầm*, tung lên một cột bụi mù. Undertaker lướt gọn bên dưới sợi cáp đứt."
+      "text": "Sau khi vờ như đang ẩn nấp bên bờ hồ cùng Trung đội 2, Gunslinger đã leo lên sườn dốc phía nam và nổ súng từ đó. Viên đạn cắt đứt phăng sợi cáp giữ móc cẩu; chiếc móc bung rời, mất kiểm soát văng tuột đi theo quán tính rồi nện xuống đất cái *ầm*, tung lên một cột bụi mù. Undertaker lướt gọn bên dưới sợi cáp đứt."
     },
     {
       "type": "narration",
@@ -1373,7 +1373,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Bắn neo vào thân đập để duy trì đà nhảy, Undertaker bám chặt lấy cần cẩu chính. Con Aranea cố chụm cặp kìm thủy lực từ hai phía đâm thẳng vào cậu, hy vọng kéo cậu chết chung dẫu có tự làm hỏng thân mình, nhưng đã quá muộn rồi."
+      "text": "Bắn móc neo vào thân đập để duy trì đà nhảy, Undertaker bám chặt lấy cần cẩu chính. Con Aranea cố chụm cặp kìm thủy lực từ hai phía đâm thẳng vào cậu, hy vọng kéo cậu chết chung dẫu có tự làm hỏng thân mình, nhưng đã quá muộn rồi."
     },
     {
       "type": "narration",
@@ -1389,7 +1389,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Undertaker lộn vòng giữa không trung và kích hoạt đồng thời cả bốn mũi đâm cọc. Những chiếc cọc phóng rời nổ tung trên không, và lực đẩy từ vụ nổ hất mạnh Undertaker lao thẳng xuống dưới với xung lực kinh hoàng."
+      "text": "Undertaker lộn vòng giữa không trung và kích hoạt đồng thời cả bốn cọc đóng xuyên giáp điện từ. Những chiếc cọc phóng rời nổ tung trên không, và lực đẩy từ vụ nổ hất mạnh Undertaker lao thẳng xuống dưới với xung lực kinh hoàng."
     },
     {
       "type": "image",
@@ -1403,7 +1403,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tiếng gào thét vô hồn của một kẻ đã chết vang dội bên tai cậu. Đó là giọng của con người, nhưng tiếng than khóc ấy chẳng còn chút nhân tính hay ý chí riêng nào. Đó là một trong những đơn vị Legion đã bị xóa sạch ký ức—một Chó Chăn Cừu. Cũng chẳng có gì lạ, bởi Legion đời nào lại đi biến một đơn vị công binh tuyến sau thành Kẻ Chăn Cừu chứ."
+      "text": "Tiếng gào thét vô hồn của một kẻ đã chết vang dội bên tai cậu. Đó là giọng của con người, nhưng tiếng than khóc ấy chẳng còn chút nhân tính hay ý chí riêng nào. Đó là một trong những đơn vị Legion đã bị xóa sạch ký ức—một Black Sheep. Cũng chẳng có gì lạ, bởi Legion đời nào lại đi biến một đơn vị công binh tuyến sau thành Shepherd chứ."
     },
     {
       "type": "narration",
@@ -1539,7 +1539,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cuối cùng cậu ta cũng nhận ra điều gì khiến mình căm ghét họ đến thế. Họ chẳng hề giống cậu ta. Họ y hệt đám quý tộc tự cao tự đại và lũ sĩ quan cấp trên. Là cái hạng người chỉ biết giễu cợt cậu ta. Là hạng người có thể làm được mọi thứ, nhưng lại chẳng thèm làm bất cứ điều gì cho những kẻ như cậu ta."
+      "text": "Cuối cùng cậu cũng nhận ra điều gì khiến mình căm ghét họ đến thế. Họ chẳng hề giống mình chút nào. Họ y hệt đám quý tộc tự cao tự đại và lũ sĩ quan cấp trên—cái hạng người chỉ biết giễu cợt kẻ yếu, có thể làm được mọi thứ nhưng lại chẳng thèm làm bất cứ điều gì cho những người như cậu."
     },
     {
       "type": "dialogue",
@@ -1575,7 +1575,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Suiu mở kết nối cộng hưởng trực tiếp với ba chỉ huy chiến dịch còn lại."
+      "text": "Suiu mở kết nối Cộng hưởng Giác quan trực tiếp với ba chỉ huy chiến dịch còn lại."
     },
     {
       "type": "radio",
@@ -1607,11 +1607,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Qua Cộng hưởng, Canaan cảm nhận rõ Shin khẽ mở to mắt ngạc nhiên—ngay cả Tử Thần mặt lạnh như tiền cũng phải bất ngờ trước báo cáo này."
+      "text": "Qua Cộng hưởng Giác quan, Canaan cảm nhận rõ Shin khẽ mở to mắt ngạc nhiên—ngay cả Tử Thần mặt lạnh như tiền cũng phải bất ngờ trước báo cáo này."
     },
     {
       "type": "radio",
-      "text": "“Thường dân á? Khoan, ý cậu là người sống sót từ Các Quốc Gia Hạm Đội sao?”"
+      "text": "“Thường dân á? Khoan, ý cậu là người sống sót từ Các Quốc gia Hạm đội sao?”"
     },
     {
       "type": "dialogue",
@@ -1655,7 +1655,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Ngài nói trận pháo kích của lũ quái vật sắt vụn với đợt tấn công sau đó ấy ạ? Vâng. Bọn tôi nhận lệnh rút lui nhưng đơn vị không thoát ra kịp, đành phải trốn tạm vào cái lô cốt này… Mấy đứa trẻ kia là dân tị nạn từ Các Quốc Gia Hạm Đội. Hình như chúng bị lạc khỏi đoàn sơ tán chính. Sau khi dứt pháo kích, lũ Legion kéo hết xuống phía nam nên chúng mới tìm tới đây khi tình hình tạm lắng.”"
+      "text": "“Ngài nói trận pháo kích của lũ quái vật sắt vụn với đợt tấn công sau đó ấy ạ? Vâng. Bọn tôi nhận lệnh rút lui nhưng đơn vị không thoát ra kịp, đành phải trốn tạm vào cái lô cốt này… Mấy đứa trẻ kia là dân tị nạn từ Các Quốc gia Hạm đội. Hình như chúng bị lạc khỏi đoàn sơ tán chính. Sau khi dứt pháo kích, lũ Legion kéo hết xuống phía nam nên chúng mới tìm tới đây khi tình hình tạm lắng.”"
     },
     {
       "type": "dialogue",
@@ -1767,7 +1767,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Sự trống rỗng đeo bám cậu kể từ đêm diễn ra đợt tổng tấn công quy mô lớn thứ hai, khi những vì sao rơi rụng từ bầu trời, từng giăng một bức màn đen kịt trước mắt làm mờ mịt con đường phía trước—nhưng giờ đây, bức màn ấy đã tan biến rồi. Cậu có cảm giác như cuối cùng mình cũng có thể thở hắt ra hơi thở đã kìm nén bấy lâu."
+      "text": "Sự trống rỗng đeo bám cậu kể từ đêm diễn ra đợt tổng tấn công quy mô lớn thứ hai, khi những vì sao rơi rụng từ bầu trời, từng giăng một bức màn đen kịt trước mắt làm mờ mịt con đường phía trước—giờ đây, bức màn ấy đã tan biến rồi. Cậu có cảm giác như cuối cùng mình cũng có thể thở hắt ra hơi thở đã kìm nén bấy lâu."
     },
     {
       "type": "radio",
@@ -1879,7 +1879,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Grethe đáp lời, nhưng đúng lúc cô lên tiếng, Frederica bỗng kêu ré lên qua Cộng hưởng. Xem ra Grethe vừa túm cổ áo lôi cô bé ra khỏi Gadyuka để giải cứu cho chàng hoàng tử."
+      "text": "Grethe đáp lời, nhưng đúng lúc cô lên tiếng, Frederica bỗng kêu ré lên qua Cộng hưởng Giác quan. Xem ra Grethe vừa túm cổ áo lôi cô bé ra khỏi Gadyuka để giải cứu cho chàng hoàng tử."
     },
     {
       "type": "radio",

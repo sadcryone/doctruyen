@@ -9,7 +9,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Marylazulia thuộc lãnh thổ sản xuất Shemno, nằm giáp ranh vùng Wolfsland. So với những khu sản xuất khác—vốn chỉ là các cộng đồng nông nghiệp điển hình suốt một thế kỷ qua chẳng đổi thay lấy một nét—thành phố Marylazulia trông hệt như một thế giới hoàn toàn khác. Những con đường lát đá sạch bóng không một hạt bụi. Từng dãy nhà được xây dựng và sơn phết đồng bộ, đứng san sát tạo thành những khu chung cư bê tông hiện đại. Các cửa hàng lớn trong thành phố lúc nào cũng chất đầy ắp hàng hóa và nhu yếu phẩm."
+      "text": "Marylazulia thuộc lãnh thổ sản xuất Shemno, nằm giáp ranh vùng Wolfsland. So với những khu sản xuất khác—vốn chỉ là các cộng đồng nông nghiệp điển hình suốt một thế kỷ qua chẳng đổi thay lấy một nét—thành phố Marylazulia trông hệt như một thế giới khác hẳn. Những con đường lát đá sạch bóng không một hạt bụi. Từng dãy nhà được xây dựng và sơn phết đồng bộ, đứng san sát tạo thành những khu chung cư bê tông hiện đại. Các cửa hàng lớn trong thành phố lúc nào cũng chất đầy ắp hàng hóa và nhu yếu phẩm."
     },
     {
       "type": "narration",
@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nhà máy điện cỡ lớn ở vùng ngoại ô chính là thứ đã làm giàu cho đặc khu và cả vùng lãnh thổ này. Công trình mang tên Nhà máy Điện Rashi ấy là dấu tích duy nhất còn sót lại của tên gọi cũ, trước khi thị trấn được đặt lại thành *Mary Khoác Áo Choàng Xanh (Mary Lazulia)*—lấy theo tên phu nhân của vị lãnh chúa hai đời trước, người đã dâng hiến cả cuộc đời để nghiên cứu và hoạch định việc xây dựng nhà máy. Chính bà đã kéo ông bà, cụ kỵ của Mele và đám bạn thoát khỏi kiếp cày sâu cuốc bẫm, chăn lợn nuôi gà. Chính bà đã dựng nên cơ sở này, mở ra tương lai no đủ, sạch sẽ và có công ăn việc làm cho lũ trẻ hôm nay."
+      "text": "Nhà máy điện cỡ lớn ở vùng ngoại ô chính là thứ đã làm giàu cho đặc khu và cả vùng lãnh thổ này. Công trình mang tên Nhà máy Điện Rashi ấy là dấu tích duy nhất còn sót lại của tên gọi cũ, trước khi thị trấn được đặt lại thành *Mary Khoác Áo Choàng Xanh (Mary Lazulia)*—lấy theo tên phu nhân của vị lãnh chúa hai đời trước, người đã dâng hiến cả cuộc đời để nghiên cứu và hoạch định việc xây dựng nhà máy. Chính bà đã giải thoát ông bà, cụ kỵ của Mele và đám bạn khỏi kiếp cày sâu cuốc bẫm, chăn lợn nuôi gà; chính bà đã dựng nên cơ sở này, mở ra một tương lai no đủ, sạch sẽ và có công ăn việc làm cho thế hệ lũ trẻ hôm nay."
     },
     {
       "type": "narration",
@@ -65,7 +65,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Về mấy con leviathan—quái vật biển hay quấy phá các nước láng giềng ở vùng Hạm Đội Quốc ấy. Chúng to lớn lắm, quật một phát là chìm tàu ngay!”"
+      "text": "“Về mấy con leviathan—quái vật biển hay quấy phá các nước láng giềng ở Các Quốc gia Hạm đội ấy. Chúng to lớn lắm, quật một phát là chìm tàu ngay!”"
     },
     {
       "type": "dialogue",
@@ -93,7 +93,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Đừng lo. Nếu có con nào dám ló mặt ra, cha tớ, Ngài Mialona, cùng thiếu gia và tiểu thư Niam sẽ đánh đuổi chúng ngay! Và dĩ nhiên tớ cũng sẽ chiến đấu, với tư cách là thành viên đầy tự hào của giới quý tộc Đế quốc!”"
+      "text": "“Đừng lo. Nếu có con nào dám ló mặt ra, cha tớ, Ngài Mialona, cùng thiếu gia và tiểu thư Niam sẽ đánh đuổi chúng ngay! Và dĩ nhiên tớ cũng sẽ chiến đấu, với tư cách một thành viên đầy tự hào của tầng lớp quý tộc Đế quốc!”"
     },
     {
       "type": "narration",
@@ -125,7 +125,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ở phía bắc lục địa, ngoài khơi Các Quốc Gia Hạm Đội Thí Quân, những tảng băng trôi từ biển khơi dạt vào từ đầu thu cho tới tận cuối đông. Bờ cát đen bị sóng vỗ quanh năm nay bị bịt kín bởi những bức tường băng đồ sộ. Cánh đồng tuyết trắng trải dài tít tắp đến tận chân trời, với những mũi băng nhô lên như vây lưng của một con hải long."
+      "text": "Ở phía bắc lục địa, ngoài khơi Các Quốc gia Hạm đội, những tảng băng trôi từ biển khơi dạt vào từ đầu thu cho tới tận cuối đông. Bờ cát đen bị sóng vỗ quanh năm nay bị bịt kín bởi những bức tường băng đồ sộ. Cánh đồng tuyết trắng trải dài tít tắp đến tận chân trời, với những mũi băng nhô lên như vây lưng của một con hải long."
     },
     {
       "type": "narration",

@@ -5,7 +5,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
   "content": [
     {
       "type": "narration",
-      "text": "Dựa trên thông tin thu thập được từ việc nghe lén tàn dư Cộng hòa, tình báo cho thấy Lữ đoàn Biệt kích đã quay trở lại đóng quân tại mặt trận phía tây. Thế nhưng, họ lại bất ngờ xuất hiện ở tận mặt trận phía bắc thứ hai xa xôi, khiến No Face nhận ra phe mình đã bị mớm thông tin giả. Hắn không rõ Liên bang đã tóm gọn những mục tiêu Cộng hòa mà họ vẫn nghe lén và thay thế chúng từ bao giờ. Phải công nhận kẻ địch đã xử lý tình huống này vô cùng khéo léo."
+      "text": "Dựa trên thông tin thu thập được từ việc nghe lén tàn dư Cộng hòa, tình báo cho thấy Lữ đoàn Biệt kích đã quay trở lại đóng quân tại chiến tuyến phía Tây. Thế nhưng, họ lại bất ngờ xuất hiện ở tận chiến tuyến phía Bắc thứ hai xa xôi, khiến No-Face nhận ra phe mình đã bị mớm thông tin giả. Hắn không rõ Liên bang đã tóm gọn những mục tiêu Cộng hòa mà họ vẫn nghe lén và thay thế chúng từ bao giờ. Phải công nhận kẻ địch đã xử lý tình huống này vô cùng khéo léo."
     },
     {
       "type": "narration",
@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "*…Điều đó chỉ càng gây thêm rắc rối mới cho Liên bang mà thôi,* No Face lạnh lùng suy tính."
+      "text": "*…Điều đó chỉ càng gây thêm rắc rối mới cho Liên bang mà thôi,* No-Face lạnh lùng suy tính."
     },
     {
       "type": "narration",
@@ -29,11 +29,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đôi bốt và người ngợm Citri lấm lem bùn đất đến vậy là bởi, nghe đâu cô đã đi bộ gần như suốt quãng đường từ nhà ở vùng lãnh thổ lên tận thủ đô. Dù được cha dượng cho một khoản tiền tiêu vặt khá rủng rỉnh và cũng có sẵn xe buýt đường dài lẫn tàu hỏa chạy thẳng về thủ đô, cô vẫn chọn cuốc bộ, chỉ trừ lúc lẻn lên một chuyến tàu chở hàng để rời khỏi thị trấn."
+      "text": "Đôi bốt và người ngợm Citri lấm lem bùn đất đến vậy là bởi cô đã đi bộ gần như suốt quãng đường từ nhà ở vùng lãnh thổ lên tận thủ đô. Dù được cha dượng cho một khoản tiền tiêu vặt khá rủng rỉnh và cũng có sẵn xe buýt đường dài lẫn tàu hỏa chạy thẳng về thủ đô, cô vẫn chọn cuốc bộ, chỉ trừ lúc lẻn lên một chuyến tàu chở hàng để rời khỏi thị trấn."
     },
     {
       "type": "narration",
-      "text": "Cô không thể dùng phương tiện công cộng. Thực tế, hễ có thể là cô chủ động tránh xa chúng hết mức, cố né mọi nơi tụ tập đông người."
+      "text": "Cô không thể dùng phương tiện công cộng. Thực tế, hễ có thể là cô chủ động tránh xa chúng hết mức, cố né mọi nơi đông người."
     },
     {
       "type": "narration",
@@ -41,7 +41,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cậu đã quay lưng lại với bổn phận của một người lính khi không báo cáo chuyện của cô cho quân đội Liên bang. Nhưng bảo cậu báo cáo *chuyện này* thì cậu chịu chết. Cậu biết trình báo với quân đội là việc đúng đắn phải làm, song nếu làm thế, cô gái này sẽ bị quân đội Liên bang bắt giữ và có lẽ chẳng bao giờ còn được thấy ánh mặt trời nữa."
+      "text": "Cậu đã quay lưng lại với bổn phận của một người lính khi không trình báo chuyện của cô cho quân đội Liên bang. Nhưng bảo cậu báo cáo *chuyện này* thì cậu chịu chết. Cậu biết trình báo với quân đội là việc đúng đắn phải làm, song nếu làm thế, cô gái này sẽ bị quân đội Liên bang bắt giữ và có lẽ chẳng bao giờ còn được thấy ánh mặt trời nữa."
     },
     {
       "type": "narration",
@@ -97,11 +97,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "thought",
-      "text": "Em muốn anh chỉ đường cho bọn em về nhà. Về Cộng hòa—về thị trấn nơi bọn em sinh ra."
+      "text": "Em muốn anh chỉ đường cho bọn em về nhà. Về Cộng hòa — về thị trấn nơi bọn em sinh ra."
     },
     {
       "type": "narration",
-      "text": "Và cậu cũng nhớ lại một chuyện khác mà Citri đã nhắc tới—cái tên mà cô đã hỏi cậu."
+      "text": "Và cậu cũng nhớ lại một chuyện khác mà Citri đã nhắc tới — cái tên mà cô đã hỏi cậu."
     },
     {
       "type": "thought",

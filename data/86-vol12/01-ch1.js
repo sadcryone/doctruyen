@@ -169,7 +169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Thứ thù hận và oán hờn đến cực độ ấy hoàn toàn không khớp chút nào với hình ảnh của Trung úy Lev Aldrecht trong tâm trí cô. Người đàn ông ấy, chỉ vì muốn cứu vợ con mà đã chọn che giấu thân phận người Alba để tới Chiến khu Tám Mươi Sáu chiến đấu. Chính người đàn ông ấy, tại doanh trại của phi đội Spearhead ở bãi xử tử cuối cùng, đã từng lo lắng khôn nguôi cho lũ trẻ và những cỗ Juggernaut của chúng. Người đã chứng kiến chúng bước vào chỗ chết mỗi sáu tháng một lần."
+      "text": "Thứ thù hận và oán hờn đến cực độ ấy hoàn toàn không khớp chút nào với hình ảnh của Trung úy Lev Aldrecht trong tâm trí cô. Người đàn ông ấy, chỉ vì muốn cứu vợ con mà đã chọn che giấu thân phận người Alba để tới Khu 86 chiến đấu. Chính người đàn ông ấy, tại doanh trại của phi đội Spearhead ở bãi xử tử cuối cùng, đã từng lo lắng khôn nguôi cho lũ trẻ và những cỗ Juggernaut của chúng. Người đã chứng kiến chúng bước vào chỗ chết mỗi sáu tháng một lần."
     },
     {
       "type": "narration",
@@ -425,7 +425,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Xét cho cùng, Shin đã có bạn gái rồi. Hơn nữa, chuyện hôn nhân sắp đặt vì mục đích chính trị, còn tình cảm yêu đương thì để dành cho thiếp thất và nhân tình, vốn là quan niệm của Liên bang. Shin, người lớn lên ở Cộng hòa, khó lòng mà chấp nhận nổi."
+      "text": "Dù sao thì Shin cũng đã có bạn gái rồi. Hơn nữa, chuyện hôn nhân sắp đặt vì mục đích chính trị, còn tình cảm yêu đương thì để dành cho thiếp thất và nhân tình, vốn là quan niệm của Liên bang. Shin, người lớn lên ở Cộng hòa, khó lòng mà chấp nhận nổi."
     },
     {
       "type": "dialogue",
@@ -473,7 +473,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Chỉ mới nửa tháng trôi qua kể từ chiến dịch tại Cộng hòa. Chiến tuyến đã bị đẩy lùi hàng chục ki-lô-mét, và giờ đây, tiếng pháo gầm rú từ xa đã trở thành thứ tạp âm nền quen thuộc mỗi ngày tại căn cứ Rüstkammer. Nhịp sống thường nhật của các đại đội trưởng cùng các phó chỉ huy cũng thay đổi theo, khi có thêm các buổi huấn luyện chỉ huy cấp cao định kỳ."
+      "text": "Chỉ mới nửa tháng trôi qua kể từ chiến dịch tại Cộng hòa. Chiến tuyến đã bị đẩy lùi hàng chục kilômét, và giờ đây, tiếng pháo gầm rú từ xa đã trở thành thứ tạp âm nền quen thuộc mỗi ngày tại căn cứ Rüstkammer. Nhịp sống thường nhật của các đại đội trưởng cùng các phó chỉ huy cũng thay đổi theo, khi có thêm các buổi huấn luyện chỉ huy cấp cao định kỳ."
     },
     {
       "type": "narration",
@@ -505,7 +505,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tạm thời, cậu cứ coi như Liên bang đang cho họ kỳ nghỉ phép trong tháng Mười như đã hứa. May mắn là không giống như ở Chiến khu Tám Mươi Sáu, những người giám hộ hợp pháp đã gửi cho họ vô số thứ giải trí như phim ảnh, hoạt hình và truyện tranh, nên chẳng thiếu việc gì để làm. Cục diện chiến tranh bất lợi cũng chưa bắt đầu ảnh hưởng đến số lượng hay chất lượng bữa ăn của họ."
+      "text": "Tạm thời, cậu cứ coi như Liên bang đang cho họ kỳ nghỉ phép trong tháng Mười như đã hứa. May mắn là không giống như ở Khu 86, những người giám hộ hợp pháp đã gửi cho họ vô số thứ giải trí như phim ảnh, hoạt hình và truyện tranh, nên chẳng thiếu việc gì để làm. Cục diện chiến tranh bất lợi cũng chưa bắt đầu ảnh hưởng đến số lượng hay chất lượng bữa ăn của họ."
     },
     {
       "type": "narration",
@@ -745,7 +745,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mô tô dùng để trinh sát, còn ô tô dùng để vận chuyển, nên dù là phi công điều khiển Feldreß, Shin vẫn phải học lý thuyết và qua khóa đào tạo cơ bản về cách vận hành các phương tiện khác. Cậu không lái được mấy chiếc xe đầu kéo cỡ lớn hay đại loại thế, và hiện tại chỉ có đội danh dự cùng các đơn vị trinh sát ở một vài khu vực đặc thù mới dùng ngựa, nên món này cậu cũng chịu."
+      "text": "Mô tô dùng để trinh sát, còn ô tô dùng để vận chuyển, nên dù là Tác chiến viên điều khiển Feldreß, Shin vẫn phải học lý thuyết và qua khóa đào tạo cơ bản về cách vận hành các phương tiện khác. Cậu không lái được mấy chiếc xe đầu kéo cỡ lớn hay đại loại thế, và hiện tại chỉ có đội danh dự cùng các đơn vị trinh sát ở một vài khu vực đặc thù mới dùng ngựa, nên món này cậu cũng chịu."
     },
     {
       "type": "narration",
@@ -861,7 +861,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ở Chiến khu Tám Mươi Sáu, mỗi phi đội chỉ có một biên chế cố định, nên ngay cả người bị thương hay ốm đau cũng chẳng thể thoát khỏi việc ra trận. Thật khó tin là giờ đây họ lại được phép nghỉ ngơi để chữa lành những tổn thương về mặt tinh thần hay cảm xúc."
+      "text": "Ở Khu 86, mỗi phi đội chỉ có một biên chế cố định, nên ngay cả người bị thương hay ốm đau cũng chẳng thể thoát khỏi việc ra trận. Thật khó tin là giờ đây họ lại được phép nghỉ ngơi để chữa lành những tổn thương về mặt tinh thần hay cảm xúc."
     },
     {
       "type": "dialogue",
@@ -1101,7 +1101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Dustin chỉ biết kết luận rằng, xét cho cùng, đó cũng là cách để giải tỏa căng thẳng."
+      "text": "Dustin đành tự nhủ, ít ra đó cũng là một cách để giải tỏa căng thẳng."
     },
     {
       "type": "narration",
@@ -1109,7 +1109,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Quê hương của Vika, Vương quốc Liên hiệp, suốt một tháng qua cũng phải tiếp tục rút lui. Đường dây liên lạc vẫn thông suốt, nên cậu biết phụ vương—đức vua—và anh trai—thái tử—vẫn còn sống. Vùng đất nông nghiệp phía nam đã hóa thành chiến trường, nhưng họ vẫn xoay xở thu hoạch được mùa màng. Dẫu vậy, chẳng ai nói trước được họ sẽ làm gì sau mùa đông sắp tới."
+      "text": "Quê hương của Vika, Liên hiệp Vương quốc, suốt một tháng qua cũng phải tiếp tục rút lui. Đường dây liên lạc vẫn thông suốt, nên cậu biết phụ vương—đức vua—và anh trai—thái tử—vẫn còn sống. Vùng đất nông nghiệp phía nam đã hóa thành chiến trường, nhưng họ vẫn xoay xở thu hoạch được mùa màng. Dẫu vậy, chẳng ai nói trước được họ sẽ làm gì sau mùa đông sắp tới."
     },
     {
       "type": "narration",
@@ -1157,7 +1157,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cô ấy đang làm gì ở đây vậy?"
+      "text": "Annette đang làm gì ở đây vậy?"
     },
     {
       "type": "narration",
@@ -1191,7 +1191,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“...Nhưng ở Khu Tám Sáu làm gì còn đứa trẻ nào nhỏ tuổi đến thế.”"
+      "text": "“...Nhưng ở Khu 86 làm gì còn đứa trẻ nào nhỏ tuổi đến thế.”"
     },
     {
       "type": "narration",
@@ -1199,7 +1199,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "thought",
-      "text": "Thế còn những người Tám Sáu thì sao? Bọn tôi còn lại bao nhiêu người ư?"
+      "text": "Thế còn những người Eighty-Six thì sao? Bọn tôi còn lại bao nhiêu người ư?"
     },
     {
       "type": "thought",
@@ -1207,15 +1207,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Khu Tám Sáu chẳng có thuốc men hay điều kiện vệ sinh tử tế, cha mẹ và người giám hộ lại đều đã chết, nên hầu hết trẻ sơ sinh đều không sống nổi qua mùa đông đầu tiên. Số ít ỏi còn sống sót thì cũng bị bán vào bên trong Gran Mur, một đi không trở lại."
+      "text": "Khu 86 chẳng có thuốc men hay điều kiện vệ sinh tử tế, cha mẹ và người giám hộ lại đều đã chết, nên hầu hết trẻ sơ sinh đều không sống nổi qua mùa đông đầu tiên. Số ít ỏi còn sống sót thì cũng bị bán vào bên trong Gran Mur, một đi không trở lại."
     },
     {
       "type": "narration",
-      "text": "Lứa nhỏ hơn Shin ba tuổi — lứa của Rito — vốn là thế hệ người Tám Sáu còn sống sót nhỏ tuổi nhất. Ở Khu Tám Sáu, nơi lũ trẻ mới bước vào tuổi thiếu niên đã bị đẩy ra trận, làm gì có khái niệm “quá nhỏ” để ra chiến trường."
+      "text": "Lứa nhỏ hơn Shin ba tuổi — lứa của Rito — vốn là thế hệ người Eighty-Six còn sống sót nhỏ tuổi nhất. Ở Khu 86, nơi lũ trẻ mới bước vào tuổi thiếu niên đã bị đẩy ra trận, làm gì có khái niệm “quá nhỏ” để ra chiến trường."
     },
     {
       "type": "narration",
-      "text": "Đáng lẽ không thể nào còn sót lại những đứa trẻ như vậy ở Khu Tám Sáu."
+      "text": "Đáng lẽ không thể nào còn sót lại những đứa trẻ như vậy ở Khu 86."
     },
     {
       "type": "dialogue",
@@ -1231,7 +1231,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trong số người Tám Sáu được Liên bang bảo hộ, có những đứa trẻ quá nhỏ để ra trận, những người chịu thương tật vĩnh viễn trên chiến trường, và cả những người từ chối nhập ngũ. Họ đều được đưa vào các cơ sở bảo trợ hoặc được các gia đình nhận nuôi ở Liên bang."
+      "text": "Trong số người Eighty-Six được Liên bang bảo hộ, có những đứa trẻ quá nhỏ để ra trận, những người chịu thương tật vĩnh viễn trên chiến trường, và cả những người từ chối nhập ngũ. Họ đều được đưa vào các cơ sở bảo trợ hoặc được các gia đình nhận nuôi ở Liên bang."
     },
     {
       "type": "narration",
@@ -1307,7 +1307,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "thought",
-      "text": "Hỏi bố mày thông tin này đi. Làm nũng bố mày, bảo rằng mày muốn biết đơn vị đó sắp đi đâu. Đến chỗ những tên Tám Sáu bị thương, bảo là đến thăm hỏi chúng nó, rồi moi thông tin ra."
+      "text": "Hỏi bố mày thông tin này đi. Làm nũng bố mày, bảo rằng mày muốn biết đơn vị đó sắp đi đâu. Đến chỗ những tên Eighty-Six bị thương, bảo là đến thăm hỏi chúng nó, rồi moi thông tin ra."
     },
     {
       "type": "narration",
@@ -1359,7 +1359,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "thought",
-      "text": "Như mọi khi, hãy bảo bố mày nói cho biết—lần này lũ Tám Sáu sẽ ra chiến trường nào?"
+      "text": "Như mọi khi, hãy bảo bố mày nói cho biết—lần này lũ Eighty-Six sẽ ra chiến trường nào?"
     },
     {
       "type": "narration",
@@ -1431,7 +1431,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ông định bước tới gần, nhưng một tên quân cảnh khác đã chắn ngang đường. Cùng lúc đó, tiếng gót giày lách cách vang lên; một cô gái mảnh khảnh bước ra từ phía sau cánh cửa mở và tiến vào trong. Cô có mái tóc ngắn màu bạc cùng đôi mắt đồng màu, khoác trên mình bộ quân phục màu xanh Phổ lạ mắt với chiếc váy bolero thanh lịch."
+      "text": "Ông định bước tới gần, nhưng một tên quân cảnh khác đã chắn ngang đường. Cùng lúc đó, tiếng gót giày lách cách vang lên; một cô gái mảnh khảnh bước ra từ phía sau cánh cửa mở và tiến vào trong. Cô có mái tóc ngắn màu bạc cùng đôi mắt đồng màu, khoác trên mình bộ quân phục màu xanh Phổ lạ mắt với chiếc áo khoác bolero thanh lịch."
     },
     {
       "type": "narration",
@@ -1447,7 +1447,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nhận ra phản ứng của thằng bé, Annette nhăn mặt, nhưng cô nhanh chóng gạt đi và lên tiếng, ngón tay chỉ thẳng vào sau gáy mảnh khảnh của cậu bé Tám Sáu đang bị khống chế."
+      "text": "Nhận ra phản ứng của thằng bé, Annette nhăn mặt, nhưng cô nhanh chóng gạt đi và lên tiếng, ngón tay chỉ thẳng vào sau gáy mảnh khảnh của cậu bé Eighty-Six đang bị khống chế."
     },
     {
       "type": "dialogue",
@@ -1491,7 +1491,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Về hàng loạt vụ việc mà Legion dường như đoán trước được vị trí đóng quân của Lữ đoàn Biệt kích để chuẩn bị mai phục chính xác, Willem đã tin chắc thông tin bị rò rỉ từ phía Cộng hòa sau khi một sĩ quan Cộng hòa bất cẩn xuất hiện trước mặt Lữ đoàn Biệt kích ở Vương quốc Liên hiệp."
+      "text": "Về hàng loạt vụ việc mà Legion dường như đoán trước được vị trí đóng quân của Lữ đoàn Biệt kích để chuẩn bị mai phục chính xác, Willem đã tin chắc thông tin bị rò rỉ từ phía Cộng hòa sau khi một sĩ quan Cộng hòa bất cẩn xuất hiện trước mặt Lữ đoàn Biệt kích ở Liên hiệp Vương quốc."
     },
     {
       "type": "narration",
@@ -1503,7 +1503,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Quân đội Cộng hòa chính là bên phát triển và sử dụng Thiết bị RAID,” Willem nói. “Liên bang chỉ sao chép lại thôi. Cộng hưởng Tri giác là công nghệ chỉ được quân đội — chỉ được binh sĩ sử dụng. Tôi nói vậy có đúng không?”"
+      "text": "“Quân đội Cộng hòa chính là bên phát triển và sử dụng Thiết bị RAID,” Willem nói. “Liên bang chỉ sao chép lại thôi. Cộng hưởng Giác quan là công nghệ chỉ được quân đội — chỉ được binh sĩ sử dụng. Tôi nói vậy có đúng không?”"
     },
     {
       "type": "dialogue",
@@ -1519,7 +1519,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Dù sao thì quân đội Cộng hòa muốn làm gì với người Tám Sáu chẳng được. Với binh sĩ Cộng hòa, họ là thứ hạ đẳng không có quyền cơ bản, là gia súc mang hình người— Ồ, thứ lỗi. Tôi không có ý mỉa mai cô đâu.”"
+      "text": "“Dù sao thì quân đội Cộng hòa muốn làm gì với người Eighty-Six chẳng được. Với binh sĩ Cộng hòa, họ là thứ hạ đẳng không có quyền cơ bản, là gia súc mang hình người— Ồ, thứ lỗi. Tôi không có ý mỉa mai cô đâu.”"
     },
     {
       "type": "narration",
@@ -1563,7 +1563,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Họ đang ở căn cứ tại Sankt Jeder, trong một phòng họp có quân cảnh canh gác nghiêm ngặt ngăn người ngoài ra vào. Toàn bộ những đứa trẻ Tám Sáu bị bắt giữ đều có tinh thể bán thần kinh cấy trong cơ thể — giống hệt loại Thiết bị RAID dùng ở Khu Tám Sáu. Điều này xảy ra bất chấp việc mọi binh sĩ nhí từng cấy thiết bị để làm Processor cho Juggernaut đều đã được phẫu thuật lấy ra khi Liên bang giải cứu."
+      "text": "Họ đang ở căn cứ tại Sankt Jeder, trong một phòng họp có quân cảnh canh gác nghiêm ngặt ngăn người ngoài ra vào. Toàn bộ những đứa trẻ Eighty-Six bị bắt giữ đều có tinh thể bán thần kinh cấy trong cơ thể — giống hệt loại Thiết bị RAID dùng ở Khu 86. Điều này xảy ra bất chấp việc mọi binh sĩ nhí từng cấy thiết bị để làm Processor cho Juggernaut đều đã được phẫu thuật lấy ra khi Liên bang giải cứu."
     },
     {
       "type": "dialogue",
@@ -1575,15 +1575,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nhưng trong bầu không khí êm ấm ở nhà, bên cạnh người thân, đôi khi miệng lưỡi con người cũng dễ buông lỏng hơn. Và nếu người gặng hỏi lại là một đứa trẻ ngây thơ, người ta lại càng mất cảnh giác. Huống chi đứa trẻ ấy là một người Tám Sáu vừa thoát khỏi nanh vuốt của sự ngược đãi và đàn áp, đang ngây ngô hỏi thăm về chiến công và sự cống hiến lẫy lừng của các anh chị Tám Sáu lớn tuổi hơn — hẳn có người còn thấy tự hào mà kể cho nghe."
+      "text": "Nhưng trong bầu không khí êm ấm ở nhà, bên cạnh người thân, đôi khi miệng lưỡi con người cũng dễ buông lỏng hơn. Và nếu người gặng hỏi lại là một đứa trẻ ngây thơ, người ta lại càng mất cảnh giác. Huống chi đứa trẻ ấy là một người Eighty-Six vừa thoát khỏi nanh vuốt của sự ngược đãi và đàn áp, đang ngây ngô hỏi thăm về chiến công và sự cống hiến lẫy lừng của các anh chị Eighty-Six lớn tuổi hơn — hẳn có người còn thấy tự hào mà kể cho nghe."
     },
     {
       "type": "dialogue",
-      "text": "“Và toàn bộ người giám hộ hợp pháp của những đứa trẻ Tám Sáu đó đều là quý tộc cũ hoặc quan chức chính phủ,” viên đại úy tiếp tục. “Họ là nguồn khai thác thông tin thượng hạng. Kẻ đứng sau vụ này hẳn đã tính trước rằng những người như vậy sẽ đồng ý nhận nuôi làm nghĩa vụ công dân, nên ngay trước khi chúng tôi giải cứu người Tám Sáu, chúng đã bí mật cấy thiết bị vào người lũ trẻ. Kẻ nghĩ ra kế hoạch này vừa tài giỏi lại vừa nhẫn tâm.”"
+      "text": "“Và toàn bộ người giám hộ hợp pháp của những đứa trẻ Eighty-Six đó đều là quý tộc cũ hoặc quan chức chính phủ,” viên đại úy tiếp tục. “Họ là nguồn khai thác thông tin thượng hạng. Kẻ đứng sau vụ này hẳn đã tính trước rằng những người như vậy sẽ đồng ý nhận nuôi làm nghĩa vụ công dân, nên ngay trước khi chúng tôi giải cứu người Eighty-Six, chúng đã bí mật cấy thiết bị vào người lũ trẻ. Kẻ nghĩ ra kế hoạch này vừa tài giỏi lại vừa nhẫn tâm.”"
     },
     {
       "type": "narration",
-      "text": "Dù lũ trẻ Tám Sáu sớm bị nghi là nguồn rò rỉ tin tình báo, phải mất rất lâu quân cảnh mới tóm gọn được tất cả cũng vì địa vị của cha mẹ nuôi chúng. Chẳng ai có thể tùy tiện bắt giữ con cái của quan chức cấp cao khi chưa có bằng chứng."
+      "text": "Dù lũ trẻ Eighty-Six sớm bị nghi là nguồn rò rỉ tin tình báo, phải mất rất lâu quân cảnh mới tóm gọn được tất cả cũng vì địa vị của cha mẹ nuôi chúng. Chẳng ai có thể tùy tiện bắt giữ con cái của quan chức cấp cao khi chưa có bằng chứng."
     },
     {
       "type": "narration",
@@ -1615,7 +1615,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Chúng cấy Thiết bị RAID vào những đứa trẻ bắt từ Khu Tám Sáu, rồi đem ra làm trò tiêu khiển. Chúng tra tấn, cưỡng hiếp... rồi giết hại lũ trẻ. Trong suốt thời gian đó, chúng Cộng hưởng cả xúc giác lẫn cảm xúc qua Para-RAID cho những kẻ khác cùng tận hưởng nỗi đau đớn tột cùng của nạn nhân. Đến khi chơi chán chê, chúng ném những đứa còn sống sót trở lại trại tập trung.”"
+      "text": "“Chúng cấy Thiết bị RAID vào những đứa trẻ bắt từ Khu 86, rồi đem ra làm trò tiêu khiển. Chúng tra tấn, cưỡng hiếp... rồi giết hại lũ trẻ. Trong suốt thời gian đó, chúng Cộng hưởng cả xúc giác lẫn cảm xúc qua Para-RAID cho những kẻ khác cùng tận hưởng nỗi đau đớn tột cùng của nạn nhân. Đến khi chơi chán chê, chúng ném những đứa còn sống sót trở lại trại tập trung.”"
     },
     {
       "type": "narration",
@@ -1647,7 +1647,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Shin, kẻ quả thực nãy giờ quên béng mất sự hiện diện của Dustin, vội lấy lại bình tĩnh. Đúng như Grethe nói, chính cậu đã báo chuyện Lena không khỏe cho bà. Và khi được hỏi Annette đi đâu, Grethe cũng đáp cô ấy đi gặp lũ trẻ Tám Sáu. Điều đó chứng tỏ toàn bộ chuỗi sự kiện này đều được thực hiện dưới sự phối hợp của cơ quan phản gián quân đội Liên bang."
+      "text": "Shin, kẻ quả thực nãy giờ quên béng mất sự hiện diện của Dustin, vội lấy lại bình tĩnh. Đúng như Grethe nói, chính cậu đã báo chuyện Lena không khỏe cho bà. Và khi được hỏi Annette đi đâu, Grethe cũng đáp Annette đi gặp lũ trẻ Eighty-Six. Điều đó chứng tỏ toàn bộ chuỗi sự kiện này đều được thực hiện dưới sự phối hợp của cơ quan phản gián quân đội Liên bang."
     },
     {
       "type": "dialogue",
@@ -1759,7 +1759,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt màu ca cao khói của cô ánh lên nỗi bi thương khi cô khẽ gật đầu — đôi mắt đặc trưng của tộc Cairns. Mái tóc mềm mượt được chăm chút kỹ lưỡng có cùng màu với đôi mắt, tết thành hai bím buông xuống bờ vai áo quân phục."
+      "text": "Đôi mắt màu nâu sô-cô-la pha khói của cô ánh lên nỗi bi thương khi cô khẽ gật đầu — đôi mắt đặc trưng của tộc Cairns. Mái tóc mềm mượt được chăm chút kỹ lưỡng có cùng màu với đôi mắt, tết thành hai bím buông xuống bờ vai áo quân phục."
     },
     {
       "type": "thought",
@@ -1811,15 +1811,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trong lúc trả lời câu hỏi của sĩ quan quân cảnh, Theo bất giác thấy sau gáy nhói lên một cơn buốt khó chịu... ngay đúng vị trí Thiết bị RAID từng được cấy vào người cậu ở Khu Tám Sáu theo kiểu không thể tháo bỏ."
+      "text": "Trong lúc trả lời câu hỏi của sĩ quan quân cảnh, Theo bất giác thấy sau gáy nhói lên một cơn buốt khó chịu... ngay đúng vị trí Thiết bị RAID từng được cấy vào người cậu ở Khu 86 theo kiểu không thể tháo bỏ."
     },
     {
       "type": "narration",
-      "text": "Vậy ra cậu bé Tám Sáu từng đến thăm cậu trong bệnh viện cũng mang thứ tương tự. Thằng bé nắm tay người cha nuôi mặc quân phục, đến thăm Theo và những người khác dù chẳng hề quen biết ai. Hồi đó, đầu óc Theo còn mụ mị vì vết thương nên chẳng mảy may nghi ngờ, và mấy người bạn cùng phòng cũng vậy."
+      "text": "Vậy ra cậu bé Eighty-Six từng đến thăm cậu trong bệnh viện cũng mang thứ tương tự. Thằng bé nắm tay người cha nuôi mặc quân phục, đến thăm Theo và những người khác dù chẳng hề quen biết ai. Hồi đó, đầu óc Theo còn mụ mị vì vết thương nên chẳng mảy may nghi ngờ, và mấy người bạn cùng phòng cũng vậy."
     },
     {
       "type": "narration",
-      "text": "Giờ nghĩ lại mới thấy thật bất thường — tại sao một đứa trẻ tầm tuổi đó, vốn không thể nào sống sót nổi ở Khu Tám Sáu, lại đi thăm những người Tám Sáu xa lạ chẳng quen biết? Nghĩ kỹ thì rõ ràng rành rành ra đấy."
+      "text": "Giờ nghĩ lại mới thấy thật bất thường — tại sao một đứa trẻ tầm tuổi đó, vốn không thể nào sống sót nổi ở Khu 86, lại đi thăm những người Eighty-Six xa lạ chẳng quen biết? Nghĩ kỹ thì rõ ràng rành rành ra đấy."
     },
     {
       "type": "dialogue",
@@ -1827,7 +1827,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Chỗ tôi thì có một bé gái ghé qua phòng,” Amari, khi ấy cũng ở chung cơ sở phục hồi chức năng, nói tiếp. “Con bé bảo đến thăm các chị Tám Sáu.”"
+      "text": "“Chỗ tôi thì có một bé gái ghé qua phòng,” Amari, khi ấy cũng ở chung cơ sở phục hồi chức năng, nói tiếp. “Con bé bảo đến thăm các chị Eighty-Six.”"
     },
     {
       "type": "narration",
@@ -1883,7 +1883,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Với lại, chúng tôi còn phải gom hết số người Tám Sáu còn lại chưa xác định có gắn máy nghe lén hay không để kiểm tra.”"
+      "text": "“Với lại, chúng tôi còn phải gom hết số người Eighty-Six còn lại chưa xác định có gắn máy nghe lén hay không để kiểm tra.”"
     },
     {
       "type": "dialogue",
@@ -1891,7 +1891,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“À, xin lỗi vì cách dùng từ. Chúng tôi không gom những người Tám Sáu đã nhập ngũ như các cậu đâu. Các cậu đều đã được kiểm tra Thiết bị RAID rồi, hơn nữa ai cũng biết chiến công của Lữ đoàn Biệt kích. Các cậu đã vất vả rồi. Ý tôi không phải các cậu, mà là những người Tám Sáu không nhập ngũ kia kìa.”"
+      "text": "“À, xin lỗi vì cách dùng từ. Chúng tôi không gom những người Eighty-Six đã nhập ngũ như các cậu đâu. Các cậu đều đã được kiểm tra Thiết bị RAID rồi, hơn nữa ai cũng biết chiến công của Lữ đoàn Biệt kích. Các cậu đã vất vả rồi. Ý tôi không phải các cậu, mà là những người Eighty-Six không nhập ngũ kia kìa.”"
     },
     {
       "type": "narration",
@@ -2091,7 +2091,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Noele dõng dạc tuyên bố, gánh cả sức nặng của thế giới trên đôi vai, gương mặt lộ rõ vẻ đau đớn và bi thương. Tất cả đồng loạt reo hò cổ vũ vị nữ tướng công chúa rạng ngời của mình, tiếng hoan hô nhiệt liệt vang dội khắp nhà kho. Kiahi vung nắm đấm lên không trung gào lớn. Otto, Rilé, Milha và Yono đồng thanh hô vang tên công chúa."
+      "text": "Noele dõng dạc tuyên bố, gánh cả sức nặng của thế giới trên đôi vai, gương mặt lộ rõ vẻ đau đớn và bi thương. Tất cả đồng loạt reo hò cổ vũ vị công chúa chỉ huy rạng ngời của mình, tiếng hoan hô nhiệt liệt vang dội khắp nhà kho. Kiahi vung nắm đấm lên không trung gào lớn. Otto, Rilé, Milha và Yono đồng thanh hô vang tên công chúa."
     },
     {
       "type": "narration",

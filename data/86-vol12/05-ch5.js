@@ -5,7 +5,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
   "content": [
     {
       "type": "narration",
-      "text": "Bức xạ phát ra từ nhiên liệu hạt nhân đã qua sử dụng có thể bị chặn lại bởi lớp giáp kim loại dày. Dù không phải lá chắn tuyệt đối, nó vẫn đủ sức giảm thiểu đáng kể nguy cơ phơi nhiễm. Chính vì thế, khi truy đuổi Trung đoàn Hail Mary yếu ớt và gần như tay không, quân đội Liên bang đã liên tục điều động những cỗ Vánagandr bọc giáp phức hợp chế tạo từ gốm và kim loại nặng. Là xương sống của lực lượng lục quân Liên bang, những cỗ máy chiến đấu cùng chủng loại với mục tiêu mà nhóm đào ngũ nhắm tới ấy sở hữu pháo nòng trơn 120mm, súng máy hạng nặng 12,7mm, và dù nặng tới năm mươi tấn, chúng vẫn có thể lao đi với vận tốc lên đến một trăm cây số một giờ."
+      "text": "Lớp giáp kim loại dày có thể chặn lại bức xạ phát ra từ nhiên liệu hạt nhân đã qua sử dụng. Dù không phải lá chắn tuyệt đối, nó vẫn đủ sức giảm thiểu đáng kể nguy cơ phơi nhiễm. Chính vì thế, khi truy đuổi Trung đoàn Kính Mừng Maria yếu ớt và gần như tay không, quân đội Liên bang đã liên tục điều động những cỗ Vánagandr bọc giáp phức hợp chế tạo từ gốm và kim loại nặng. Là xương sống của lực lượng lục quân Liên bang, những cỗ máy chiến đấu cùng chủng loại với mục tiêu mà nhóm đào ngũ nhắm tới ấy sở hữu pháo nòng trơn 120mm, súng máy hạng nặng 12,7mm, và dù nặng tới năm mươi tấn, chúng vẫn có thể lao đi với vận tốc lên đến một trăm kilômét một giờ."
     },
     {
       "type": "narration",
@@ -17,15 +17,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Binh sĩ Trung đoàn Hail Mary chỉ được trang bị súng trường tấn công 7,62mm — thứ vũ khí tại Liên bang, nơi bộ binh giáp trụ làm chủ lực, vốn chỉ được xem là đồ tự vệ cho các đơn vị vận tải hay công binh. Ngay cả Juggernaut của Cộng hòa, mẫu thiết giáp yếu ớt và mỏng manh bậc nhất, cũng dư sức làm chệch hướng đạn 7,62mm, huống chi là lớp giáp vững chãi của Vánagandr. Đạn của họ thậm chí chẳng thể gãi ngứa nổi cho chúng."
+      "text": "Binh sĩ Trung đoàn Kính Mừng Maria chỉ được trang bị súng trường tấn công 7,62mm — thứ vũ khí tại Liên bang, nơi bộ binh giáp trụ làm chủ lực, vốn chỉ được xem là đồ tự vệ cho các đơn vị vận tải hay công binh. Ngay cả Juggernaut của Cộng hòa, mẫu thiết giáp yếu ớt và mỏng manh bậc nhất, cũng dư sức làm chệch hướng đạn 7,62mm, huống chi là lớp giáp vững chãi của Vánagandr. Đạn của họ thậm chí chẳng thể gãi ngứa nổi cho chúng."
     },
     {
       "type": "narration",
-      "text": "Thế là Trung đoàn Hail Mary chẳng những không báo được thù, mà còn chuốc lấy cái chết thảm khốc. Nhanh gọn, và hoàn toàn không chút nương tay — họ bị tàn sát."
+      "text": "Thế là Trung đoàn Kính Mừng Maria chẳng những không báo được thù, mà còn chuốc lấy cái chết thảm khốc. Nhanh gọn, và hoàn toàn không chút nương tay — họ bị tàn sát."
     },
     {
       "type": "narration",
-      "text": "Mọi chiến trường đều bị bao phủ bởi một lớp sương mù. Dù có thu thập tình báo kỹ lưỡng, tỉ mỉ và thận trọng đến đâu, người ta cũng không bao giờ loại bỏ được hoàn toàn yếu tố bất định. Nó ẩn nấp ở khắp mọi nơi — trong hàng ngũ quân địch, trong toan tính chính trị, trong khí hậu địa hình, và ngay cả trong hành động của từng người lính bình thường như lính Trung đoàn Hail Mary. Bị những yếu tố ấy chi phối, một chiến dịch chẳng bao giờ có thể diễn ra suôn sẻ tuyệt đối theo đúng kế hoạch."
+      "text": "Mọi chiến trường đều bị bao phủ bởi một lớp sương mù. Dù có thu thập tình báo kỹ lưỡng, tỉ mỉ và thận trọng đến đâu, người ta cũng không bao giờ loại bỏ được hoàn toàn yếu tố bất định. Nó ẩn nấp ở khắp mọi nơi — trong hàng ngũ quân địch, trong toan tính chính trị, trong khí hậu địa hình, và ngay cả trong hành động của từng người lính bình thường như lính Trung đoàn Kính Mừng Maria. Bị những yếu tố ấy chi phối, một chiến dịch chẳng bao giờ có thể diễn ra suôn sẻ tuyệt đối theo đúng kế hoạch."
     },
     {
       "type": "narration",
@@ -41,7 +41,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ngoài ra, để ngăn đám phản loạn làm liều kích nổ thứ vũ khí kia trong cơn tuyệt vọng, việc đầu tiên quân của bà làm là đột kích và chiếm giữ nhà kho cất giấu “vũ khí hạt nhân”. Họ rà soát kỹ lưỡng mọi nguồn tin tình báo, rồi tung trinh sát đi xác nhận địa hình và vị trí mục tiêu một cách chớp nhoáng nhưng cẩn trọng trước khi phát động tấn công."
+      "text": "Ngoài ra, để ngăn đám phản loạn làm liều kích nổ thứ vũ khí kia trong cơn tuyệt vọng, việc đầu tiên quân của bà làm là đột kích và chiếm giữ nhà kho cất giấu “vũ khí hạt nhân”. Họ rà soát kỹ lưỡng mọi nguồn tin tình báo, rồi tung trinh sát đi xác nhận địa hình và vị trí mục tiêu, chớp nhoáng mà vẫn cẩn trọng trước khi phát động tấn công."
     },
     {
       "type": "narration",
@@ -149,7 +149,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cô ấy nói, *Tớ sẽ bảo vệ...* Ý cô ấy là *bảo vệ Noele* sao?"
+      "text": "Ninha nói, *Tớ sẽ bảo vệ...* Ý cậu ấy là *bảo vệ Noele* sao?"
     },
     {
       "type": "dialogue",
@@ -277,7 +277,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "...và thấy mình đang nhìn thẳng vào nòng khẩu súng trường tấn công hạng nặng trên tay một người phụ nữ khoác bộ giáp toàn thân màu xanh thép."
+      "text": "...và thấy mình đang nhìn thẳng vào nòng khẩu súng trường tấn công hạng nặng trên tay một người phụ nữ khoác khung giáp trụ toàn thân màu xanh thép."
     },
     {
       "type": "dialogue",
@@ -405,7 +405,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Họ chẳng hề đoái hoài đến nỗi nhọc nhằn đi kèm với tự do và bình đẳng, hoặc giả họ đã vô trách nhiệm tin rằng chỉ vì bản thân mình gánh vác được nên..."
+      "text": "Họ chẳng hề đoái hoài đến nỗi nhọc nhằn đi kèm với tự do và bình đẳng, hoặc giả họ đã vô trách nhiệm tin rằng chỉ vì bản thân mình gánh vác được nên ai cũng làm nổi..."
     },
     {
       "type": "narration",
@@ -501,7 +501,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ánh nắng chói chang xuyên qua tán cây rọi xuống đầy chướng mắt. Một cỗ Reginleif trắng muốt từ trên thân đập trượt xuống, ánh sáng phản chiếu lấp lánh trên lớp giáp. Cảm biến quang học đỏ thẫm của nó quay sang phía họ. Và không hề hay biết Mele cùng Otto — những kẻ sống sót cuối cùng của Trung đoàn Hail Mary — đang đứng chết lặng trong đau đớn giữa hàng cây, cỗ máy ấy cứ thế lướt qua rồi bỏ đi."
+      "text": "Ánh nắng chói chang xuyên qua tán cây rọi xuống đầy chướng mắt. Một cỗ Reginleif trắng muốt từ trên thân đập trượt xuống, ánh sáng phản chiếu lấp lánh trên lớp giáp. Cảm biến quang học đỏ thẫm của nó quay sang phía họ. Và không hề hay biết Mele cùng Otto — những kẻ sống sót cuối cùng của Trung đoàn Kính Mừng Maria — đang đứng chết lặng trong đau đớn giữa hàng cây, cỗ máy ấy cứ thế lướt qua rồi bỏ đi."
     },
     {
       "type": "narration",
@@ -565,7 +565,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“...Tr-Trung đoàn Hail Mary! Shin!”"
+      "text": "“...Tr-Trung đoàn Kính Mừng Maria! Shin!”"
     },
     {
       "type": "narration",
@@ -625,7 +625,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Mele và những kẻ sống sót của Trung đoàn Hail Mary mà cậu ta vừa hòa làm một đều say sưa trong khoái cảm ấy."
+      "text": "Mele và những kẻ sống sót của Trung đoàn Kính Mừng Maria mà cậu ta vừa hòa làm một đều say sưa trong khoái cảm ấy."
     },
     {
       "type": "narration",
@@ -657,7 +657,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Undertaker vừa từ vòm đập trượt xuống lòng sông, thúc con Fisara tiến lên. Cỗ máy đáp xuống với một tiếng *rầm* nặng nề, kích hoạt bộ phanh giúp Reginleif hãm tốc từ vận tốc chiến đấu tối đa về không trong tích tắc. May mắn sao, cậu đáp trúng vào vị trí nằm giữa Trung đoàn Hail Mary và con Leuca, che chắn cho nó."
+      "text": "Undertaker vừa từ vòm đập trượt xuống lòng sông, thúc con Fisara tiến lên. Cỗ máy đáp xuống với một tiếng *rầm* nặng nề, kích hoạt bộ phanh giúp Reginleif hãm tốc từ vận tốc chiến đấu tối đa về không trong tích tắc. May mắn sao, cậu đáp trúng vào vị trí nằm giữa Trung đoàn Kính Mừng Maria và con Leuca, che chắn cho nó."
     },
     {
       "type": "narration",
@@ -673,11 +673,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Reginleif không được trang bị vũ khí phi sát thương. Chúng chỉ có pháo nòng trơn 88mm dùng để xuyên giáp tăng, kiếm cao tần, cọc phá giáp, cùng súng máy hạng nặng 12,7mm — thứ vốn chỉ hiệu quả với xe thiết giáp hạng nhẹ nhưng lại quá đỗi tàn khốc nếu dùng lên cơ thể con người."
+      "text": "Reginleif không được trang bị vũ khí phi sát thương. Chúng chỉ có pháo nòng trơn 88mm dùng để xuyên giáp tăng, dao cao tần, cọc phá giáp, cùng súng máy hạng nặng 12,7mm — thứ vốn chỉ hiệu quả với xe thiết giáp hạng nhẹ nhưng lại quá đỗi tàn khốc nếu dùng lên cơ thể con người."
     },
     {
       "type": "narration",
-      "text": "Mà ngay từ đầu, riêng trọng lượng mười tấn của cỗ máy thôi cũng đã là vũ khí giết người rồi. Ngay cả dây neo — dù không phải vũ khí — hay một cú đá đơn thuần từ chân máy cũng đủ đoạt mạng."
+      "text": "Mà ngay từ đầu, riêng trọng lượng mười tấn của cỗ máy thôi cũng đã là vũ khí giết người rồi. Ngay cả móc neo dây cáp — dù không phải vũ khí — hay một cú đá đơn thuần từ chân máy cũng đủ đoạt mạng."
     },
     {
       "type": "narration",
@@ -939,7 +939,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Và trên gương mặt Ishmael cũng nở một nụ cười, một cái nhếch mép hoang dã nhưng bằng cách nào đó lại đầy thân thuộc."
+      "text": "Và trên gương mặt Ishmael cũng nở một nụ cười, một cái nhếch mép hoang dã nhưng lại có gì đó thật thân thuộc."
     },
     {
       "type": "dialogue",
@@ -979,7 +979,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi chẳng quan tâm bất cứ thứ gì hết — suy cho cùng, tôi đâu còn gì để mà sợ mất nữa.”"
+      "text": "“Tôi chẳng bận tâm đến bất cứ thứ gì hết — dẫu sao thì, tôi cũng đâu còn gì để mà sợ mất nữa.”"
     },
     {
       "type": "narration",
@@ -1015,7 +1015,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Theo đó, toàn bộ dòng nước sông Hiyano tràn sang lòng sông ngập úng của phòng tuyến Roginia, nhấn chìm cả lưu vực Womisam. Đầm lầy lớn của sông Roginia—thứ từng cản bước tiến của Legion—nay đã được khôi phục ngay trước tiền tuyến Bắc thứ hai lần đầu tiên sau hơn một thế kỷ."
+      "text": "Theo đó, toàn bộ dòng nước sông Hiyano tràn sang lòng sông ngập úng của phòng tuyến Roginia, nhấn chìm cả lưu vực Womisam. Đầm lầy lớn của sông Roginia — thứ từng cản bước tiến của Legion — nay đã được khôi phục ngay trước chiến tuyến phía Bắc thứ hai lần đầu tiên sau hơn một thế kỷ."
     },
     {
       "type": "narration",
@@ -1027,7 +1027,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Giữa tầng sâu xanh ngọc lưu ly, một ký ức thoáng qua tâm trí Fisara. Nó nhớ lại nhóm sinh vật đi bằng hai chân mà nó đã thấy bên hồ nước nơi nó đón con non. Khi chúng tàn sát lẫn nhau, nó đã nghe thấy một âm thanh lạ lẫm, yếu ớt đến mức suýt thì không nhận ra—tiếng kêu của một cá thể mà leviathan có thể bắt được tần số. Thứ đó rốt cuộc là gì?"
+      "text": "Giữa tầng sâu xanh ngọc lưu ly, một ký ức thoáng qua tâm trí Fisara. Nó nhớ lại nhóm sinh vật đi bằng hai chân mà nó đã thấy bên hồ nước nơi nó đón con non. Khi chúng tàn sát lẫn nhau, nó đã nghe thấy một âm thanh lạ lẫm, yếu ớt đến mức suýt thì không nhận ra — tiếng kêu của một cá thể mà leviathan có thể bắt được tần số. Thứ đó rốt cuộc là gì?"
     },
     {
       "type": "scene-break",
@@ -1035,11 +1035,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tại một trong vô số căn cứ huấn luyện của Cộng hòa Liên bang, Trung úy Henry Knot với mái tóc bạc và đôi mắt bạc đặt chân đến với tư cách lính tình nguyện. Cậu từng là một binh sĩ của Cộng hòa—nói cách khác, một công dân Cộng hòa."
+      "text": "Tại một trong vô số căn cứ huấn luyện của Cộng hòa Liên bang, Trung úy Henry Knot với mái tóc bạc và đôi mắt bạc đặt chân đến với tư cách lính tình nguyện. Cậu từng là một binh sĩ của Cộng hòa — nói cách khác, một công dân Cộng hòa."
     },
     {
       "type": "narration",
-      "text": "Cậu được khen ngợi vì sự tận tụy trong quá trình phục vụ—điều khá hiếm thấy ở một binh sĩ Cộng hòa—và được phép giữ nguyên quân hàm sĩ quan cấp úy. Khi được gọi vào lực lượng dự bị hạng nhất, những binh sĩ Liên bang khác cùng huấn luyện đều giữ khoảng cách với cậu, nhưng xét đến những gì Cộng hòa đã gây ra cho người Tám Sáu, điều đó cũng hoàn toàn dễ hiểu, nên Henry chẳng để tâm quá nhiều."
+      "text": "Cậu được khen ngợi vì sự tận tụy trong quá trình phục vụ — điều khá hiếm thấy ở một binh sĩ Cộng hòa — và được phép giữ nguyên quân hàm sĩ quan cấp úy. Khi được gọi vào lực lượng dự bị hạng nhất, những binh sĩ Liên bang khác cùng huấn luyện đều giữ khoảng cách với cậu, nhưng xét đến những gì Cộng hòa đã gây ra cho người Tám Sáu, điều đó cũng hoàn toàn dễ hiểu, nên Henry chẳng để tâm quá nhiều."
     },
     {
       "type": "narration",
@@ -1071,7 +1071,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Henry giật mình, cả người cứng đờ tại chỗ. Cậu đang bị buộc tội vì đã bỏ rơi gia đình mình sao? Mẹ kế và đứa em trai nhỏ của cậu. Đúng là sự thật—cậu thực sự đã bỏ rơi Claude."
+      "text": "Henry giật mình, cả người cứng đờ tại chỗ. Cậu đang bị buộc tội vì đã bỏ rơi gia đình mình sao? Mẹ kế và đứa em trai nhỏ của cậu ngày nào. Đúng là sự thật — cậu thực sự đã bỏ rơi Claude."
     },
     {
       "type": "dialogue",
@@ -1095,7 +1095,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Vậy nên đừng né tránh em trai mình chỉ vì không dám nhìn thẳng vào mắt thằng bé. Nếu nó đã gọi cho cậu, nghĩa là nó muốn nói chuyện. Đừng tước mất cơ hội đó của nó.”"
+      "text": "“Vậy nên đừng né tránh em trai mình chỉ vì không dám nhìn thẳng vào mắt nó. Nếu nó đã gọi cho cậu, nghĩa là nó muốn nói chuyện. Đừng tước mất cơ hội đó của em cậu.”"
     },
     {
       "type": "dialogue",
@@ -1115,7 +1115,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Giọng Claude nghe như đang dò xét khoảng cách giữa hai người, thế nhưng hồi còn tưởng Henry chỉ là Người Điều Phối của đơn vị mình, thằng bé từng nói chuyện với cậu bằng giọng điệu vô cùng thoải mái không chút khách sáo. Việc cậu ta bắt đầu cư xử thế này ngay khi biết người ở đầu dây bên kia là anh trai mình giống như một lời nhắc nhở phũ phàng về quãng thời gian xa cách và vết rạn nứt trong mối quan hệ của cả hai."
+      "text": "Giọng Claude nghe như đang dò xét khoảng cách giữa hai người, thế nhưng hồi còn tưởng Henry chỉ là Điều phối viên của đơn vị mình, Claude từng nói chuyện với cậu bằng giọng điệu vô cùng thoải mái không chút khách sáo. Việc cậu em trai bắt đầu cư xử thế này ngay khi biết người ở đầu dây bên kia là anh trai mình giống như một lời nhắc nhở phũ phàng về quãng thời gian xa cách và vết rạn nứt trong mối quan hệ của cả hai."
     },
     {
       "type": "thought",
@@ -1155,7 +1155,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Nghe bảo ở đâu đó có lễ hội như thế. Shin… À, chỉ huy tác chiến của tụi em từng tổ chức một lần cách đây hai năm ở Khu Tám Mươi Sáu, nên giờ ảnh quyết định làm lại. Mọi người treo mấy thứ cỏ kỳ quặc lên trang trí rồi ăn loại kẹo cũng kỳ quặc không kém.”"
+      "text": "“Nghe bảo ở đâu đó có lễ hội như thế. Shin… À, chỉ huy tác chiến của tụi em từng tổ chức một lần cách đây hai năm ở Khu 86, nên giờ ảnh quyết định làm lại. Mọi người treo mấy thứ cỏ kỳ quặc lên trang trí rồi ăn loại kẹo cũng kỳ quặc không kém.”"
     },
     {
       "type": "narration",
@@ -1179,7 +1179,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Hai năm trước, tại Khu Tám Mươi Sáu, Kujo từng gợi ý mọi người tổ chức ngắm trăng và kể chuyện gì đó về chú thỏ trên cung trăng. Nhớ lại chuyện đó, Raiden gọt táo thành hình tai thỏ, thế nào mà cuối cùng cả một bàn ăn lại biến thành lớp học tỉa táo hình thỏ."
+      "text": "Hai năm trước, tại Khu 86, Kujo từng gợi ý mọi người tổ chức ngắm trăng và kể chuyện gì đó về chú thỏ trên cung trăng. Nhớ lại chuyện đó, Raiden gọt táo thành hình tai thỏ, thế nào mà cuối cùng cả một bàn ăn lại biến thành lớp học tỉa táo hình thỏ."
     },
     {
       "type": "narration",
@@ -1187,7 +1187,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đáng tiếc là câu chuyện họ đang bàn với nhau lại chẳng thi vị chút nào—đó là toàn bộ biến cố ở tiền tuyến Bắc thứ hai. Chắc chắn đây không phải chủ đề vui vẻ gì, nhưng Lena muốn nghe rõ diễn biến chiến dịch. Cô sững sờ trước sự liều lĩnh khi chế tạo vũ khí hạt nhân, nhăn mặt khi nghe về hành động nông nổi của Trung đoàn Kính Mừng Maria, rồi câm lặng hẳn khi biết chúng đã dùng bom bẩn. Đến lúc cậu kể rằng bọn phản loạn còn định lôi cả leviathan vào trận chiến, cô chỉ biết ôm đầu hồi lâu rồi mới thốt lên nổi:"
+      "text": "Đáng tiếc là câu chuyện họ đang bàn với nhau lại chẳng thi vị chút nào — đó là toàn bộ biến cố ở chiến tuyến phía Bắc thứ hai. Chắc chắn đây không phải chủ đề vui vẻ gì, nhưng Lena muốn nghe rõ diễn biến chiến dịch. Cô sững sờ trước sự liều lĩnh khi chế tạo vũ khí hạt nhân, nhăn mặt khi nghe về hành động nông nổi của Trung đoàn Kính Mừng Maria, rồi câm lặng hẳn khi biết chúng đã dùng bom bẩn. Đến lúc cậu kể rằng bọn phản loạn còn định lôi cả leviathan vào trận chiến, cô chỉ biết ôm đầu hồi lâu rồi mới thốt lên nổi:"
     },
     {
       "type": "radio",
@@ -1199,7 +1199,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Dù sao đi nữa, mọi chuyện xoay quanh chiến dịch lại hóa thành một mớ hỗn độn khổng lồ. Cắn một miếng khoai tây bơ rồi nuốt xuống, Shin nói tiếp."
+      "text": "Dẫu sao thì mọi chuyện xoay quanh chiến dịch lại hóa thành một mớ hỗn độn khổng lồ. Cắn một miếng khoai tây bơ rồi nuốt xuống, Shin nói tiếp."
     },
     {
       "type": "dialogue",
@@ -1219,7 +1219,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Kẻ cầm đầu Trung đoàn Kính Mừng Maria—cô ta là người châm ngòi cho sự việc, nhưng khi đòi hỏi của cấp dưới ngày càng leo thang, còn cô ta thì cố gắng đáp ứng kỳ vọng của họ, tình hình đã hoàn toàn vượt khỏi tầm kiểm soát.”"
+      "text": "“Kẻ cầm đầu Trung đoàn Kính Mừng Maria — cô ta là người châm ngòi cho sự việc, nhưng khi đòi hỏi của cấp dưới ngày càng leo thang, còn cô ta thì cố gắng đáp ứng kỳ vọng của họ, tình hình đã hoàn toàn vượt khỏi tầm kiểm soát.”"
     },
     {
       "type": "narration",
@@ -1243,7 +1243,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "thought",
-      "text": "Trong tất cả mọi người, chính cậu lại là người nói câu đó sao, Shin? Tử Thần Không Đầu của tiền tuyến phía Đông? Cậu đâu chỉ là một vị vua—cậu chẳng khác nào vị thần cứu rỗi đối với họ."
+      "text": "Trong tất cả mọi người, chính cậu lại là người nói câu đó sao, Shin? Tử Thần Không Đầu của chiến trường phía Đông? Cậu đâu chỉ là một vị vua — cậu chẳng khác nào vị thần cứu rỗi đối với họ."
     },
     {
       "type": "dialogue",
@@ -1259,7 +1259,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cô cảm nhận được Shin khẽ nhếch môi cười chua chát, nhớ lại trận cãi vã của hai người hồi ở Vương quốc Liên hợp."
+      "text": "Cô cảm nhận được Shin khẽ nhếch môi cười chua chát, nhớ lại trận cãi vã của hai người hồi ở Liên hiệp Vương quốc."
     },
     {
       "type": "radio",
@@ -1329,7 +1329,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nếu không có câu nói đó của cô, mẹ của Dustin—một người phụ nữ di cư từ Đế quốc sang và chẳng có chút thế lực nào ở Cộng hòa—có lẽ đã không kịp sơ tán… và có khi đã chẳng còn sống sót."
+      "text": "Nếu không có câu nói đó của cô, mẹ của Dustin — một người phụ nữ di cư từ Đế quốc sang và chẳng có chút thế lực nào ở Cộng hòa — có lẽ đã không kịp sơ tán… và có khi đã chẳng còn sống sót."
     },
     {
       "type": "dialogue",
@@ -1381,7 +1381,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Frederica đã hạ quyết tâm—cô bé sẽ làm quân vương của chính mình, làm chủ vận mệnh của chính bản thân. Mà một vị quân vương như thế thì không được phép lộ vẻ ủ rũ. Nếu cứ mải bận tâm đến rắc rối của riêng mình, cô bé sẽ chẳng thể nào cứu giúp được người khác."
+      "text": "Frederica đã hạ quyết tâm — cô bé sẽ làm quân vương của chính mình, làm chủ vận mệnh của chính bản thân. Mà một vị quân vương như thế thì không được phép lộ vẻ ủ rũ. Nếu cứ mải bận tâm đến rắc rối của riêng mình, cô bé sẽ chẳng thể nào cứu giúp được người khác."
     },
     {
       "type": "narration",
@@ -1457,7 +1457,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Fido—nãy giờ vẫn đang thanh tao ngắm trăng ở bên ngoài—tiến lại gần khung cửa sổ đang mở. Michihi thích thú tò mò đưa cho nó một con dao gọt hoa quả, nhưng… xem ra ngay cả một Fido đa tài vốn giỏi kéo Juggernaut lẫn dọn tuyết cũng có những việc lực bất tòng tâm. Nó thử nhặt con dao lên mấy lần nhưng cứ hễ gắp được lại đánh rơi."
+      "text": "Fido — nãy giờ vẫn đang thanh tao ngắm trăng ở bên ngoài — tiến lại gần khung cửa sổ đang mở. Michihi thích thú tò mò đưa cho nó một con dao gọt hoa quả, nhưng… xem ra ngay cả một Fido đa tài vốn giỏi kéo Juggernaut lẫn dọn tuyết cũng có những việc lực bất tòng tâm. Nó thử nhặt con dao lên mấy lần nhưng cứ hễ gắp được lại đánh rơi."
     },
     {
       "type": "narration",
@@ -1501,11 +1501,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vika nhớ lại những gì mình từng nói với Frederica, cùng những lời mà công dân Cộng hòa và những người sống sót của Trung đoàn Kính Mừng Maria đã gào lên. Hãy cứu chúng tôi. Hãy bảo vệ chúng tôi. Hãy cứu rỗi chúng tôi. Họ bám víu, đòi hỏi và mù quáng đi theo—như một đàn cừu, xô đẩy cả chính mình lẫn cô gái thái thú dẫn đường lao thẳng xuống vực thẳm."
+      "text": "Vika nhớ lại những gì mình từng nói với Frederica, cùng những lời mà công dân Cộng hòa và những người sống sót của Trung đoàn Kính Mừng Maria đã gào lên. Hãy cứu chúng tôi. Hãy bảo vệ chúng tôi. Hãy cứu rỗi chúng tôi. Họ bám víu, đòi hỏi và mù quáng đi theo — như một đàn cừu, xô đẩy cả chính mình lẫn cô gái thái thú dẫn đường lao thẳng xuống vực thẳm."
     },
     {
       "type": "narration",
-      "text": "Vậy nên làm một vị vua—không phải vị vua của riêng bản thân, mà là vị vua của số đông, của vô vàn bầy cừu vừa bám theo vừa thúc ép người ta tiến bước—đồng nghĩa với việc…"
+      "text": "Vậy nên làm một vị vua — không phải vị vua của riêng bản thân, mà là vị vua của số đông, của vô vàn bầy cừu vừa bám theo vừa thúc ép người ta tiến bước — đồng nghĩa với việc…"
     },
     {
       "type": "dialogue",
@@ -1625,7 +1625,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Biến cố tại tiền tuyến Bắc thứ hai quả thực đã giúp họ hình thành một giả thuyết. Legion không hề cố gắng thu hồi số nhiên liệu hạt nhân kia. Điều đó chứng tỏ, chí ít thì lệnh cấm ngăn chúng sử dụng vũ khí hạt nhân là vô cùng nghiêm ngặt và bất di bất dịch."
+      "text": "Biến cố tại chiến tuyến phía Bắc thứ hai quả thực đã giúp họ hình thành một giả thuyết. Legion không hề cố gắng thu hồi số nhiên liệu hạt nhân kia. Điều đó chứng tỏ, chí ít thì lệnh cấm ngăn chúng sử dụng vũ khí hạt nhân là vô cùng nghiêm ngặt và bất di bất dịch."
     },
     {
       "type": "narration",
@@ -1637,11 +1637,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Thêm một chuyện nữa—cái này thuần túy chỉ vì tò mò thôi. Nếu không muốn trả lời thì ngươi không cần nói đâu.”"
+      "text": "“Thêm một chuyện nữa — cái này thuần túy chỉ vì tò mò thôi. Nếu không muốn trả lời thì ngươi không cần nói đâu.”"
     },
     {
       "type": "narration",
-      "text": "Hắn cảm nhận được ánh nhìn của cô ta dán chặt vào mình từ chiếc túi giấy đặt trên nóc hộp giam—chiếc túi có vẽ khuôn mặt người lên đó. Yatrai vừa nói vừa nhìn thẳng vào chiếc camera rẻ tiền duy nhất cho phép Zelene dòm ra thế giới bên ngoài chiếc hộp."
+      "text": "Hắn cảm nhận được ánh nhìn của cô ta dán chặt vào mình từ chiếc túi giấy đặt trên nóc hộp giam — chiếc túi có vẽ khuôn mặt người lên đó. Yatrai vừa nói vừa nhìn thẳng vào chiếc camera rẻ tiền duy nhất cho phép Zelene dòm ra thế giới bên ngoài chiếc hộp."
     },
     {
       "type": "dialogue",
@@ -1649,7 +1649,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trong lòng núi Long Nha tại Vương quốc Liên hợp, ngay tại ngai vàng của đơn vị chỉ huy Legion mang tên Nữ Hoàng Tàn Nhẫn, quả thực có một lối đi dẫn xuống hồ dung nham. Đó là một nơi vô cùng bất thường nếu xuất hiện trong dinh thự của một đơn vị chỉ huy."
+      "text": "Trong lòng Núi Răng Rồng tại Liên hiệp Vương quốc, ngay tại ngai vàng của đơn vị chỉ huy Legion mang tên Nữ Hoàng Tàn Nhẫn, quả thực có một lối đi dẫn xuống hồ dung nham. Đó là một nơi vô cùng bất thường nếu xuất hiện trong dinh thự của một đơn vị chỉ huy."
     },
     {
       "type": "dialogue",
@@ -1661,7 +1661,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Không nhất thiết phải là ngay bây giờ. Nhưng nếu ngươi không thể chịu đựng nổi nỗi nhục phải tiếp tục sống sót nữa, bọn ta sẵn lòng xử lý giúp ngươi—hậu duệ cuối cùng của gia tộc chiến binh Đế quốc Birkenbaum.”"
+      "text": "“Không nhất thiết phải là ngay bây giờ. Nhưng nếu ngươi không thể chịu đựng nổi nỗi nhục phải tiếp tục sống sót nữa, bọn ta sẵn lòng xử lý giúp ngươi — hậu duệ cuối cùng của gia tộc chiến binh Đế quốc Birkenbaum.”"
     },
     {
       "type": "narration",
@@ -1681,7 +1681,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "telepathy",
-      "text": "<<Không. Ta sẽ không chết. Ta chưa thể chọn cái chết được. Bởi vì hai thằng nhóc đó—Shinei Nouzen và Viktor Idinarohk—vẫn chưa hề bỏ cuộc.>>"
+      "text": "<<Không. Ta sẽ không chết. Ta chưa thể chọn cái chết được. Bởi vì hai thằng nhóc đó — Shinei Nouzen và Viktor Idinarohk — vẫn chưa hề bỏ cuộc.>>"
     },
     {
       "type": "narration",
@@ -1757,7 +1757,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ngay cả những lời bình luận như vậy cũng chẳng bị ai ngăn lại. “Lũ khốn ở Cộng hòa đối xử với bọn trẻ tàn nhẫn đến mức chúng quyết định bắt tay với Legion để trả thù bọn chúng”—một giọng nói đầy phẫn uất giữa đám đông cất lên."
+      "text": "Ngay cả những lời bình luận như vậy cũng chẳng bị ai ngăn lại. “Lũ khốn ở Cộng hòa đối xử với bọn trẻ tàn nhẫn đến mức chúng quyết định bắt tay với Legion để trả thù bọn chúng” — một giọng nói đầy phẫn uất giữa đám đông cất lên."
     },
     {
       "type": "thought",
@@ -1793,7 +1793,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Chẳng buồn cười chút nào, nhưng cũng chẳng đáng để nổi giận. Người đồng nghiệp rối rít xin lỗi, nhưng Theo chỉ lắc đầu bảo không sao, rồi áp lại chiếc điện thoại di động—nãy giờ cậu vẫn giữ cách xa miệng khi nói chuyện với anh ta—lên tai."
+      "text": "Chẳng buồn cười chút nào, nhưng cũng chẳng đáng để nổi giận. Người đồng nghiệp rối rít xin lỗi, nhưng Theo chỉ lắc đầu bảo không sao, rồi áp lại chiếc điện thoại di động — nãy giờ cậu vẫn giữ cách xa miệng khi nói chuyện với anh ta — lên tai."
     },
     {
       "type": "narration",
@@ -1809,15 +1809,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cậu đang gọi từ Sankt Jeder cho một cậu bé sống tại vùng lãnh thổ biên giới phía Tây, một trong những khu sơ tán dành cho người tị nạn Cộng hòa—Miel Renard, đứa con trai mồ côi của vị đại đội trưởng cũ của Theo."
+      "text": "Cậu đang gọi từ Sankt Jeder cho một cậu bé sống tại vùng lãnh thổ biên giới phía Tây, một trong những khu sơ tán dành cho người tị nạn Cộng hòa — Miel Renard, đứa con trai mồ côi của vị đại đội trưởng cũ của Theo."
     },
     {
       "type": "narration",
-      "text": "Đúng rồi, Renard—nghĩa là “cáo”."
+      "text": "Đúng rồi, Renard — nghĩa là “cáo”."
     },
     {
       "type": "narration",
-      "text": "Mãi đến bây giờ, nhiều năm sau đó, Theo mới nhận ra lý do người đàn ông ấy dùng hình con cáo làm Dấu Ấn Cá Nhân của mình. Nhân tiện, tên của vị đại đội trưởng là Sylvain, tức cả tên ông mang nghĩa “con cáo trong rừng”. Còn tên con trai ông, Miel, nghĩa là “mật ong”—“con cáo màu mật ong”. Xem ra cả gia đình họ đều có duyên nợ gì đó với loài cáo."
+      "text": "Mãi đến bây giờ, nhiều năm sau đó, Theo mới nhận ra lý do người đàn ông ấy dùng hình con cáo làm Dấu ấn Cá nhân của mình. Nhân tiện, tên của vị đại đội trưởng là Sylvain, tức cả tên ông mang nghĩa “con cáo trong rừng”. Còn tên con trai ông, Miel, nghĩa là “mật ong” — “con cáo màu mật ong”. Xem ra cả gia đình họ đều có duyên nợ gì đó với loài cáo."
     },
     {
       "type": "dialogue",
@@ -1933,7 +1933,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Thế nhưng hôm đó, mặt Primevére cắt không còn giọt máu lại vì một lý do hoàn toàn không liên quan đến quân cảnh. Các chương trình thời sự của Liên bang cũng phát sóng tới tận Laka Mifaka. Một đồng sự của bà ta xem bản tin và gọi bà ta tới xem—trên màn hình là ảnh hồ sơ truy nã của một cô gái Tám Sáu đào thoát."
+      "text": "Thế nhưng hôm đó, mặt Primevére cắt không còn giọt máu lại vì một lý do hoàn toàn không liên quan đến quân cảnh. Các chương trình thời sự của Liên bang cũng phát sóng tới tận Laka Mifaka. Một đồng sự của bà ta xem bản tin và gọi bà ta tới xem — trên màn hình là ảnh hồ sơ truy nã của một cô gái Tám Sáu đào thoát."
     },
     {
       "type": "dialogue",
@@ -1941,11 +1941,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trong quân đội Liên bang, nhiều binh sĩ chỉ được học hành sơ sài nên không nắm rõ thông tin chi tiết về bản chất của vũ khí hạt nhân. Tin tức mơ hồ về vụ náo loạn tại Sư đoàn Thiết giáp số 37 ở tiền tuyến Bắc thứ hai lan truyền tới phần còn lại của tiền tuyến phía Bắc cũng như các mặt trận khác kèm theo ít nhiều sự hiểu lầm."
+      "text": "Trong quân đội Liên bang, nhiều binh sĩ chỉ được học hành sơ sài nên không nắm rõ thông tin chi tiết về bản chất của vũ khí hạt nhân. Tin tức mơ hồ về vụ náo loạn tại Sư đoàn Thiết giáp số 37 ở chiến tuyến phía Bắc thứ hai lan truyền tới phần còn lại của chiến tuyến phía Bắc cũng như các mặt trận khác kèm theo ít nhiều sự hiểu lầm."
     },
     {
       "type": "narration",
-      "text": "Nào là một thứ vũ khí hạt nhân nguy hiểm suýt chút nữa đã hủy diệt tiền tuyến Bắc thứ hai, và chính Lữ đoàn Biệt kích đã ngăn chặn thảm họa đó. Nào là người của Các Quốc Gia Hạm Đội đã triệu hồi một con quái vật gọi là leviathan để bảo vệ tiền tuyến Bắc thứ hai khỏi vũ khí hạt nhân. Hoặc vũ khí hạt nhân có thể tiêu diệt sạch Legion, nhưng lũ phản quốc đã cố tình giấu giếm nó đi. Hoặc lẽ ra Liên bang đã thắng nhờ siêu vũ khí gọi là bom hạt nhân, nhưng lũ leviathan lại cản đường. Hoặc lũ phản quốc định bắt tay với Legion bằng vũ khí hạt nhân, nhưng đã bị Lữ đoàn Biệt kích chặn đứng."
+      "text": "Nào là một thứ vũ khí hạt nhân nguy hiểm suýt chút nữa đã hủy diệt chiến tuyến phía Bắc thứ hai, và chính Lữ đoàn Biệt kích đã ngăn chặn thảm họa đó. Nào là người của Các Quốc gia Hạm đội đã triệu hồi một con quái vật gọi là leviathan để bảo vệ chiến tuyến phía Bắc thứ hai khỏi vũ khí hạt nhân. Hoặc vũ khí hạt nhân có thể tiêu diệt sạch Legion, nhưng lũ phản quốc đã cố tình giấu giếm nó đi. Hoặc lẽ ra Liên bang đã thắng nhờ siêu vũ khí gọi là bom hạt nhân, nhưng lũ leviathan lại cản đường. Hoặc lũ phản quốc định bắt tay với Legion bằng vũ khí hạt nhân, nhưng đã bị Lữ đoàn Biệt kích chặn đứng."
     },
     {
       "type": "narration",
@@ -1957,7 +1957,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nhìn đầm lầy bùn đất trải dài bên kia dòng nước cuồn cuộn của phòng tuyến Roginia, Vyov Katou, một lính bộ binh thiết giáp, thì thầm trong nỗi kinh ngạc bàng hoàng. Dù đã rút lui, chiến trường của tiền tuyến Bắc thứ hai vẫn nằm gọn trong phạm vi các vùng lãnh thổ giao tranh. Tuy nhiều binh sĩ và sĩ quan thực địa từng là công dân của các vùng lãnh thổ này, họ không xuất thân từ chính mảnh đất này. Dẫu vậy, kết cục mà Lữ đoàn Biệt kích giáng xuống nơi đây vẫn là một cú sốc khủng khiếp đối với các binh sĩ."
+      "text": "Nhìn đầm lầy bùn đất trải dài bên kia dòng nước cuồn cuộn của phòng tuyến Roginia, Vyov Katou, một lính bộ binh thiết giáp, thì thầm trong nỗi kinh ngạc bàng hoàng. Dù đã rút lui, chiến trường của chiến tuyến phía Bắc thứ hai vẫn nằm gọn trong phạm vi các vùng lãnh thổ giao tranh. Tuy nhiều binh sĩ và sĩ quan thực địa từng là công dân của các vùng lãnh thổ này, họ không xuất thân từ chính mảnh đất này. Dẫu vậy, kết cục mà Lữ đoàn Biệt kích giáng xuống nơi đây vẫn là một cú sốc khủng khiếp đối với các binh sĩ."
     },
     {
       "type": "narration",
@@ -1977,7 +1977,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Họ là anh hùng cơ mà. Là tinh nhuệ cơ mà. Lẽ ra họ phải cứu Vyov và tiền tuyến Bắc thứ hai này chứ?!"
+      "text": "Họ là anh hùng cơ mà. Là tinh nhuệ cơ mà. Lẽ ra họ phải cứu Vyov và chiến tuyến phía Bắc thứ hai này chứ?!"
     },
     {
       "type": "dialogue",
@@ -2001,7 +2001,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tất cả bọn họ đều mang cùng một gương mặt. Dù đáng lẽ mỗi người phải có diện mạo khác nhau, nhưng khi họ vứt bỏ hoàn toàn cá tính của mình để hòa làm một, khi họ thốt ra cùng những lời lẽ, mang cùng những suy nghĩ, và nhuốm cùng một thứ cảm xúc—gương mặt của tất cả bọn họ bỗng trở nên giống hệt nhau trong mắt cậu."
+      "text": "Tất cả bọn họ đều mang cùng một gương mặt. Dù đáng lẽ mỗi người phải có diện mạo khác nhau, nhưng khi họ vứt bỏ hoàn toàn cá tính của mình để hòa làm một, khi họ thốt ra cùng những lời lẽ, mang cùng những suy nghĩ, và nhuốm cùng một thứ cảm xúc — gương mặt của tất cả bọn họ bỗng trở nên giống hệt nhau trong mắt cậu."
     },
     {
       "type": "narration",
@@ -2061,7 +2061,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Thay cho tiệc chia tay, tiền tuyến Bắc thứ hai đã tổ chức một bữa tiệc Halloween hơi muộn một chút, nhưng vì tuyến hậu cần khó lòng cung cấp đủ trang phục hóa trang cho cả một lữ đoàn giữa tình hình chiến sự, mọi người đành phải tự chế bằng quần áo cá nhân và bất cứ vật liệu nào có sẵn trong tay. Phần lớn chỉ dừng ở mức trùm ga giường giả ma, vẽ vết khâu lên mặt, dùng khăn tay buộc tai người sói, hoặc trang điểm thật đậm để trông giống phù thủy."
+      "text": "Thay cho tiệc chia tay, chiến tuyến phía Bắc thứ hai đã tổ chức một bữa tiệc Halloween hơi muộn một chút, nhưng vì tuyến hậu cần khó lòng cung cấp đủ trang phục hóa trang cho cả một lữ đoàn giữa tình hình chiến sự, mọi người đành phải tự chế bằng quần áo cá nhân và bất cứ vật liệu nào có sẵn trong tay. Phần lớn chỉ dừng ở mức trùm ga giường giả ma, vẽ vết khâu lên mặt, dùng khăn tay buộc tai người sói, hoặc trang điểm thật đậm để trông giống phù thủy."
     },
     {
       "type": "narration",
@@ -2077,7 +2077,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một ví dụ nổi bật cho sự đơn giản bá đạo: Vài thành viên gốc Orienta, trong đó có Michihi, dán bùa giấy lên trán để giả làm ma cương thi phương Đông—một ý tưởng khá thành công. Marcel cũng được khen nức nở khi viết thẳng hai chữ “ma quỷ” lên trán rồi đi lại khắp nơi với vẻ mặt nghiêm túc không chớp mắt."
+      "text": "Một ví dụ nổi bật cho sự đơn giản bá đạo: Vài thành viên gốc Orienta, trong đó có Michihi, dán bùa giấy lên trán để giả làm ma cương thi phương Đông — một ý tưởng khá thành công. Marcel cũng được khen nức nở khi viết thẳng hai chữ “ma quỷ” lên trán rồi đi lại khắp nơi với vẻ mặt nghiêm túc không chớp mắt."
     },
     {
       "type": "dialogue",
@@ -2117,7 +2117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“…Hay là bộ đồ cô bé phép thuật mà Frederica thích nhỉ?”"
+      "text": "“…Hay là bộ đồ thiếu nữ phép thuật mà Frederica thích nhỉ?”"
     },
     {
       "type": "dialogue",
@@ -2161,7 +2161,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nghe Shin rên lên một tiếng ngán ngẩm chưa từng thấy hồi còn ở Khu Tám Mươi Sáu, Lena liền bật cười giòn tan."
+      "text": "Nghe Shin rên lên một tiếng ngán ngẩm chưa từng thấy hồi còn ở Khu 86, Lena liền bật cười giòn tan."
     }
   ]
 });

@@ -2,7 +2,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
   "id": "intro",
   "badge": "Mở Tập",
   "title": "Bìa, Tranh Màu & Hồ Sơ Kỹ Thuật",
-  "epigraph": "“Lợi thế thứ hai khi đưa các Tinh linh Nhân tạo ra chiến trường là: Chúng không hành động vượt quá phạm vi mệnh lệnh. Không hèn nhát, không đào ngũ, không có tạp chất ý chí cá nhân làm cản trở tác chiến. Nói cách khác, sự hiện diện của chúng giúp ta vén bớt một tầng sương mù đang bao phủ chiến trường.” — Viktor Idinarohk, Phác Thảo Tinh Linh Nhân Tạo",
+  "epigraph": "“Lợi thế thứ hai khi đưa các Tiên Nhân Tạo ra chiến trường là: chúng không hành động vượt quá phạm vi mệnh lệnh. Không hèn nhát, không đào ngũ, không có tạp chất ý chí cá nhân làm cản trở tác chiến. Nói cách khác, sự hiện diện của chúng giúp ta vén bớt một tầng sương mù đang bao phủ chiến trường.” — Viktor Idinarohk, Phác Thảo Tiên Nhân Tạo",
   "content": [
     {
       "type": "image",

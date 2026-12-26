@@ -41,7 +41,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nữ tham mưu trưởng khẽ nghiêng đầu đầy thanh lịch như một con thiên nga. Mái tóc dài của cô, dù đã được búi gọn, vẫn khẽ lướt sột soạt như lụa trên lưng áo quân phục."
+      "text": "Nữ tham mưu trưởng khẽ nghiêng đầu thanh lịch tựa một con thiên nga. Mái tóc dài của cô, dù đã được búi gọn, vẫn khẽ lướt sột soạt như lụa trên lưng áo quân phục."
     },
     {
       "type": "dialogue",
@@ -89,7 +89,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Cả hai câu hỏi đó đều có chung một câu trả lời—bọn họ không đủ năng lực để đạt tới cấp bậc hay vai trò đó. Họ không theo nổi chương trình huấn luyện sau khi nhập ngũ, nên không được biên chế vào đơn vị chiến đấu hay thăng cấp làm hạ sĩ quan.”"
+      "text": "“Cả hai câu hỏi đó đều chung một đáp án—bọn họ không đủ năng lực để đạt tới cấp bậc hay vai trò đó. Họ không theo nổi chương trình huấn luyện sau khi nhập ngũ, nên không được biên chế vào đơn vị chiến đấu hay thăng cấp làm hạ sĩ quan.”"
     },
     {
       "type": "narration",
@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tuy nhiên, không thể đổ hết lỗi cho bản thân đám lính đào ngũ đó. Dưới thời Đế quốc, giáo dục là đặc quyền độc chiếm của giới quý tộc, thuộc hạ của họ và các viện nghiên cứu dưới trướng. Dân làng trong lãnh địa hoàn toàn không có quyền được học hành. Bao thế hệ nông nô sống trọn một đời mà đến tên mình còn chẳng biết viết, cả đời chưa từng nhìn thấy mặt chữ. Điều đó đã ăn sâu vào hệ giá trị của tầng lớp hạ lưu—thứ giá trị mà khoảng thời gian vỏn vẹn mười năm kể từ khi Cộng hòa Liên bang thành lập vẫn chưa đủ sức xóa bỏ."
+      "text": "Tuy nhiên, cũng không thể đổ hết lỗi lên đầu đám lính đào ngũ đó. Dưới thời Đế quốc, giáo dục là đặc quyền độc chiếm của giới quý tộc, thuộc hạ của họ và các viện nghiên cứu dưới trướng. Dân làng trong lãnh địa hoàn toàn không có quyền được học hành. Bao thế hệ nông nô sống trọn một đời mà đến tên mình còn chẳng biết viết, cả đời chưa từng nhìn thấy mặt chữ. Điều đó đã ăn sâu vào hệ giá trị của tầng lớp hạ lưu—thứ giá trị mà khoảng thời gian vỏn vẹn mười năm kể từ khi Cộng hòa Liên bang thành lập vẫn chưa đủ sức xóa bỏ."
     },
     {
       "type": "narration",
@@ -129,7 +129,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nữ tham mưu trưởng nhếch mép cười khẩy đầy kiêu ngạo và tự tôn, đúng chất một người tộc Deseria có gia tộc vươn lên hàng đại quý tộc bất chấp sự hiếm hoi tột độ của chủng tộc mình trong lòng Đế quốc."
+      "text": "Nữ tham mưu trưởng nhếch mép cười khẩy đầy kiêu hãnh—cái vẻ tự tôn của một người tộc Deseria có gia tộc vươn lên hàng đại quý tộc bất chấp sự hiếm hoi tột độ của chủng tộc mình trong lòng Đế quốc."
     },
     {
       "type": "dialogue",
@@ -137,7 +137,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một người lính bộ binh thiết giáp liếc nhìn chiếc máy vô tuyến với vẻ đầy ngờ vực khi nó đột ngột phát ra tiếng rè sắc lẹm. Anh ta đang đóng quân trong một chiến hào thuộc vùng tranh chấp của Mặt trận phía Bắc số 2."
+      "text": "Một người lính bộ binh thiết giáp liếc nhìn chiếc máy vô tuyến đầy ngờ vực khi nó bất ngờ phát ra tiếng rè sắc lẹm. Anh ta đang đóng quân trong một chiến hào thuộc vùng tranh chấp của Mặt trận phía Bắc số 2."
     },
     {
       "type": "dialogue",
@@ -313,7 +313,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một sĩ quan tham mưu sư đoàn thiết giáp bộ binh hỏi với vẻ đầy hoài nghi. Làm chuyện như thế về mặt kỹ thuật không hẳn là bất khả thi, nhưng…"
+      "text": "Một sĩ quan tham mưu sư đoàn bộ binh thiết giáp hỏi đầy hoài nghi. Làm chuyện như thế về mặt kỹ thuật không hẳn là bất khả thi, nhưng…"
     },
     {
       "type": "dialogue",
@@ -405,7 +405,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Dãy núi Shihano chạy xuyên qua Mặt trận phía Bắc số 1 kế bên và nối liền với dãy núi Xác Rồng, tạo thành biên giới của Vương quốc Liên hiệp. Các Quốc gia Hạm đội nằm ở phía bên kia vùng núi phía bắc. Và nhân tiện…”"
+      "text": "“Dãy núi Shihano chạy xuyên qua Mặt trận phía Bắc số 1 kế bên và nối liền với Núi Răng Rồng, tạo thành biên giới của Liên hiệp Vương quốc. Các Quốc gia Hạm đội nằm ở phía bên kia vùng núi phía bắc. Và nhân tiện…”"
     },
     {
       "type": "narration",
@@ -417,7 +417,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Địa hình trống trải là môi trường ưa thích của các đơn vị giáp nặng thuộc Legion—Loại Thiết giáp Löwe và Loại Thiết giáp hạng nặng Dinosauria. Đợt oanh tạc bằng tên lửa vệ tinh đã buộc toàn bộ các chiến tuyến phải từ bỏ vị trí phòng ngự và rút lui, nhưng trong trường hợp này, họ lại phải rút về vùng đất nông nghiệp bằng phẳng trống trải, thứ cực kỳ khó phòng thủ."
+      "text": "Địa hình trống trải là môi trường ưa thích của các đơn vị giáp nặng thuộc Legion—cỗ Löwe và cỗ Dinosauria hạng nặng. Đợt oanh tạc bằng tên lửa vệ tinh đã buộc toàn bộ các chiến tuyến phải từ bỏ vị trí phòng ngự và rút lui, nhưng trong trường hợp này, họ lại phải rút về vùng đất nông nghiệp bằng phẳng trống trải, thứ cực kỳ khó phòng thủ."
     },
     {
       "type": "dialogue",
@@ -429,7 +429,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cũng theo lẽ đó, họ không thể để một đơn vị thiết giáp ngoại quốc ngồi không, ngay cả khi đơn vị đó nằm dưới quyền chỉ huy trực tiếp của hoàng tộc, và bản thân Vika cũng chẳng có ý định đứng ngoài cuộc. Tương tự, Olivia cùng đơn vị huấn luyện do Liên minh cử tới một lần nữa gia nhập Lữ đoàn Biệt kích với tư cách lực lượng tác chiến thực thụ kể từ nhiệm vụ này trở đi."
+      "text": "Cũng theo lẽ đó, họ không thể để một đơn vị thiết giáp ngoại quốc ngồi không, ngay cả khi đơn vị đó nằm dưới quyền chỉ huy trực tiếp của hoàng tộc, và bản thân Vika cũng chẳng có ý định đứng ngoài cuộc. Tương tự, Olivia cùng đơn vị huấn luyện do Đồng minh cử tới một lần nữa gia nhập Lữ đoàn Biệt kích với tư cách lực lượng tác chiến thực thụ kể từ nhiệm vụ này trở đi."
     },
     {
       "type": "narration",
@@ -861,7 +861,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ông đang nhắc đến Anju. Hóa ra cô ấy là người đã đưa long diên hương cho Lena à? Dù sao đi nữa, Shin khựng lại một nhịp rồi đáp:"
+      "text": "Ông đang nhắc đến Anju. Hóa ra chính cô là người đã đưa long diên hương cho Lena sao? Dù sao đi nữa, Shin khựng lại một nhịp rồi đáp:"
     },
     {
       "type": "dialogue",
@@ -1021,11 +1021,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Giờ đây khi hoàng gia không chỉ để mất dãy núi Xác Rồng mà còn mất luôn cả vùng đất nông nghiệp vốn là mạch máu sinh tồn của Vương quốc Liên hiệp, họ cần một bi kịch đẹp đẽ để tự minh oan—để Legion cướp đi sinh mạng của một người trong hoàng tộc. Một cái cớ để họ lấp liếm nỗi lo âu và sợ hãi do chiến tranh gây ra bằng lòng căm thù nhắm vào hiểm họa máy móc."
+      "text": "Giờ đây khi hoàng gia không chỉ để mất Núi Răng Rồng mà còn mất luôn cả vùng đất nông nghiệp vốn là mạch máu sinh tồn của Liên hiệp Vương quốc, họ cần một bi kịch đẹp đẽ để tự minh oan—để Legion cướp đi sinh mạng của một người trong hoàng tộc. Một cái cớ để họ lấp liếm nỗi lo âu và sợ hãi do chiến tranh gây ra bằng lòng căm thù nhắm vào hiểm họa máy móc."
     },
     {
       "type": "narration",
-      "text": "Cộng hòa Liên bang, quốc gia mới thành lập vỏn vẹn một thập kỷ, không thể làm được điều này. Nhưng Vương quốc Liên hiệp cùng hoàng tộc Kỳ Lân, vốn đã đối mặt với ngoại xâm suốt cả thiên niên kỷ, tuyệt đối sẽ không thất bại."
+      "text": "Cộng hòa Liên bang, quốc gia mới thành lập vỏn vẹn một thập kỷ, không thể làm được điều này. Nhưng Liên hiệp Vương quốc cùng hoàng tộc Kỳ Lân, vốn đã đối mặt với ngoại xâm suốt cả thiên niên kỷ, tuyệt đối sẽ không thất bại."
     },
     {
       "type": "dialogue",
@@ -1113,7 +1113,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trong số những đứa nhỏ tuổi hơn ở đây, cậu ta là người nhỏ con và mảnh khảnh nhất."
+      "text": "Trong số những người cùng lứa ở đây, cậu ta nhỏ con và mảnh khảnh nhất."
     },
     {
       "type": "dialogue",
@@ -1233,7 +1233,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Shin nhìn thấy thi thể đứa trẻ vẫn đang ôm chặt một con thú nhồi bông nhỏ và liền ngoảnh mặt đi. Đứa bé đã nhất quyết không chịu buông món đồ chơi yêu thích của mình ngay cả khi cả gia đình ba người đang chạy trốn tìm đường sống. Một đứa trẻ ngây thơ như thế, ở độ tuổi non nớt đến thế, lại bị giết chết mà chẳng có ai giúp đỡ hay bảo vệ. Sự thật phũ phàng ấy khiến lòng Shin trĩu nặng nỗi khổ sở."
+      "text": "Shin thấy thi thể đứa trẻ vẫn ôm chặt một con thú nhồi bông nhỏ, liền ngoảnh mặt đi. Đứa bé đã nhất quyết không chịu buông món đồ chơi yêu thích của mình ngay cả khi cả gia đình ba người đang chạy trốn tìm đường sống. Một đứa trẻ ngây thơ như thế, ở độ tuổi non nớt đến thế, lại bị giết chết mà chẳng có ai giúp đỡ hay bảo vệ. Sự thật phũ phàng ấy khiến lòng Shin trĩu nặng nỗi xót xa."
     },
     {
       "type": "narration",
@@ -1253,7 +1253,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Tử Thần Không Đầu của chiến tuyến phía tây. Át chủ bài của Tám Sáu, Đại úy Shinei Nouzen."
+      "text": "Tử Thần Không Đầu của chiến tuyến phía tây. Át chủ bài của nhóm Eighty-Six, Đại úy Shinei Nouzen."
     },
     {
       "type": "narration",
@@ -1261,7 +1261,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đơn vị ấy từng được phái tới những đại đội đang đứng bên bờ vực diệt vong và cứu sống tất cả. Trong hàng ngũ của họ quy tụ những chiến binh hàng đầu đến từ Liên bang, Liên minh và Vương quốc Liên hiệp. Cậu lính mới từng nghe vô số lời đồn đại, nhưng khi tận mắt chứng kiến Lữ đoàn Biệt kích bằng xương bằng thịt, ấn tượng trong cậu chỉ gói gọn trong một câu…"
+      "text": "Đơn vị ấy từng được phái tới những đại đội đang đứng bên bờ vực diệt vong và cứu sống tất cả. Trong hàng ngũ của họ quy tụ những chiến binh hàng đầu đến từ Liên bang, Đồng minh và Liên hiệp Vương quốc. Cậu lính mới từng nghe vô số lời đồn đại, nhưng khi tận mắt chứng kiến Lữ đoàn Biệt kích bằng xương bằng thịt, ấn tượng trong cậu chỉ gói gọn trong một câu…"
     },
     {
       "type": "dialogue",
@@ -1269,7 +1269,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Chiến tuyến phía bắc cũng đang bị đạo quân sắt vụn dồn ép tới mức chực chờ sụp đổ. Nhưng giờ Lữ đoàn Biệt kích đã có mặt, chắc chắn họ sẽ được cứu. Dù sao họ cũng là những người hùng, và họ sẽ giải quyết mọi chuyện một cách hoàn hảo."
+      "text": "Chiến tuyến phía bắc cũng đang bị đạo quân sắt vụn dồn ép tới mức chực chờ sụp đổ. Nhưng giờ Lữ đoàn Biệt kích đã có mặt, chắc chắn họ sẽ được cứu. Dù sao họ cũng là những người hùng, và họ sẽ giải quyết mọi chuyện thật hoàn hảo."
     },
     {
       "type": "dialogue",
@@ -1277,7 +1277,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cục diện đang nghiêng dần về phía Legion, và để lật ngược tình thế, quân đội buộc phải mở một chiến dịch thọc sâu vào lãnh thổ địch. Nói cách khác, áp lực từ Legion đang ép họ phải hành động, chẳng khác nào cuộc tấn công liều lĩnh hồi sáu tháng trước nhằm chiếm lấy núi Long Nha giữa mùa hè tuyết phủ tại Vương quốc Liên hiệp."
+      "text": "Cục diện đang nghiêng dần về phía Legion, và để lật ngược tình thế, quân đội buộc phải mở một chiến dịch thọc sâu vào lãnh thổ địch. Nói cách khác, áp lực từ Legion đang ép họ phải hành động, chẳng khác nào cuộc tấn công liều lĩnh hồi sáu tháng trước nhằm chiếm lấy Núi Răng Rồng giữa mùa hè tuyết phủ tại Liên hiệp Vương quốc."
     },
     {
       "type": "dialogue",
@@ -1285,11 +1285,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đúng lúc đang quay về, Shin chạm mặt Vika và Lerche ở hành lang nối khu nhà chứa máy bay của Vương quốc Liên hiệp với doanh trại. Xem ra cả hai vừa đi tiếp tế và đổi ca về."
+      "text": "Đúng lúc đang quay về, Shin chạm mặt Vika và Lerche ở hành lang nối khu nhà chứa máy bay của Liên hiệp Vương quốc với doanh trại. Xem ra cả hai vừa đi tiếp tế và đổi ca về."
     },
     {
       "type": "narration",
-      "text": "Để chọc thủng phòng tuyến nhân loại, Legion thường tung ra các phi đội giáp nặng lấy Dinosauria và Löwe làm chủ lực. Tại Vương quốc Liên hiệp, chúng từng ẩn mình giữa các đơn vị tiếp vận ở hậu phương nhằm lẻn vào tiêu diệt lực lượng thiết giáp Vương quốc và cô lập Lữ đoàn Biệt kích. Vì thế, cả Shin lẫn Vika đều hết sức cảnh giác với ngón đòn này. Họ chẳng đời nào chịu sập cùng một cái bẫy hai lần."
+      "text": "Để chọc thủng phòng tuyến nhân loại, Legion thường tung ra các phi đội giáp nặng lấy Dinosauria và Löwe làm chủ lực. Tại Liên hiệp Vương quốc, chúng từng ẩn mình giữa các đơn vị tiếp vận ở hậu phương nhằm lẻn vào tiêu diệt lực lượng thiết giáp Vương quốc và cô lập Lữ đoàn Biệt kích. Vì thế, cả Shin lẫn Vika đều hết sức cảnh giác với ngón đòn này. Họ chẳng đời nào chịu sập cùng một cái bẫy hai lần."
     },
     {
       "type": "dialogue",
@@ -1393,7 +1393,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cậu buộc phải học. Là một quân nhân của Liên bang, bất chấp việc bản thân là một Tám Sáu chẳng bao giờ hòa nhập hay chia sẻ cùng hệ giá trị với họ. Ngay cả khi không thể dùng cả lối sống của mình để đáp lại, cậu vẫn phải học cách sinh tồn trong quân đội và đất nước này. Học cách tránh những bất hòa vô ích, nhẫn nhịn trước những xung đột không thể né tránh, và biết cách đàm phán, điều chỉnh, thỏa hiệp để ngăn ngừa đổ vỡ chí mạng nhằm tìm ra tiếng nói chung. Cậu cần học cách vận hành chính trị, cả trong một tổ chức lẫn ngoài xã hội rộng lớn."
+      "text": "Cậu buộc phải học. Là một quân nhân của Liên bang, bất chấp việc bản thân là một Eighty-Six chẳng bao giờ hòa nhập hay chia sẻ cùng hệ giá trị với họ. Ngay cả khi không thể dùng cả lối sống của mình để đáp lại, cậu vẫn phải học cách sinh tồn trong quân đội và đất nước này. Học cách tránh những bất hòa vô ích, nhẫn nhịn trước những xung đột không thể né tránh, và biết cách đàm phán, điều chỉnh, thỏa hiệp để ngăn ngừa đổ vỡ chí mạng nhằm tìm ra tiếng nói chung. Cậu cần học cách vận hành chính trị, cả trong một tổ chức lẫn ngoài xã hội rộng lớn."
     },
     {
       "type": "narration",
@@ -1487,11 +1487,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Điều đó có nghĩa phần lớn trinh sát viên được phái đi sẽ là lính tình nguyện từ Các Quốc Gia Hạm Đội, chứ không phải binh sĩ Liên bang."
+      "text": "Điều đó có nghĩa phần lớn trinh sát viên được phái đi sẽ là lính tình nguyện từ Các Quốc gia Hạm đội, chứ không phải binh sĩ Liên bang."
     },
     {
       "type": "narration",
-      "text": "Grethe thấy đắng lòng trước thực tế này, nhưng bà thừa hiểu không nên thốt ra thành lời. Chỉ trích quyết định của vị tham mưu trưởng chẳng giải quyết được gì, và bản thân binh sĩ Các Quốc Gia Hạm Đội cũng hiểu rõ đây là cái giá họ phải trả để đổi lấy việc cả dân tộc mình được Liên bang dang tay che chở."
+      "text": "Grethe thấy đắng lòng trước thực tế này, nhưng bà thừa hiểu không nên thốt ra thành lời. Chỉ trích quyết định của vị tham mưu trưởng chẳng giải quyết được gì, và bản thân binh sĩ Các Quốc gia Hạm đội cũng hiểu rõ đây là cái giá họ phải trả để đổi lấy việc cả dân tộc mình được Liên bang dang tay che chở."
     },
     {
       "type": "dialogue",
@@ -1531,7 +1531,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Shin và Raiden, cùng các đội trưởng khác như Michihi và Rito, được mời ngồi chung bàn với đơn vị bộ binh thiết giáp hộ tống họ. Nghe loáng thoáng thì có vẻ họ đang bàn bạc kế hoạch cho những chiến dịch sắp tới. Viên đại úy trẻ đeo kính của đơn vị bộ binh đang hào hứng hỏi han các Tám Sáu đủ điều—họ có yêu cầu gì về đội hình di chuyển hay đề xuất nào cho chiến thuật tương lai không. Trong lúc đó, mấy gã lính bộ binh vạm vỡ cứ chất thêm thịt vào đĩa của họ, khăng khăng rằng tụi nhóc đang tuổi ăn tuổi lớn cần nạp thật nhiều đạm."
+      "text": "Shin và Raiden, cùng các đội trưởng khác như Michihi và Rito, được mời ngồi chung bàn với đơn vị bộ binh thiết giáp hộ tống họ. Nghe loáng thoáng thì có vẻ họ đang bàn bạc kế hoạch cho những chiến dịch sắp tới. Viên đại úy trẻ đeo kính của đơn vị bộ binh đang hào hứng hỏi han nhóm Eighty-Six đủ điều—họ có yêu cầu gì về đội hình di chuyển hay đề xuất nào cho chiến thuật tương lai không. Trong lúc đó, mấy gã lính bộ binh vạm vỡ cứ chất thêm thịt vào đĩa của họ, khăng khăng rằng tụi nhóc đang tuổi ăn tuổi lớn cần nạp thật nhiều đạm."
     },
     {
       "type": "narration",
@@ -1547,15 +1547,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đây là chiến dịch đầu tiên kể từ khi đặt chân tới Liên bang mà họ chẳng thu được lợi lộc gì. Tại đây, họ chiến đấu đơn thuần chỉ để duy trì một mặt trận đang chực chờ tan rã. Ngay cả Lữ đoàn Biệt kích—đơn vị được thành lập với vai trò mũi nhọn tấn công thọc sâu vào lãnh thổ địch nhằm đánh phá các cứ điểm trọng yếu—giờ cũng bị đẩy đi làm nhiệm vụ phòng ngự. Tình hình đã tệ đến mức ấy rồi, và ngay tại nơi đây, Tohru cùng các Tám Sáu buộc phải đối diện trực diện với sự thật phũ phàng đó."
+      "text": "Đây là chiến dịch đầu tiên kể từ khi đặt chân tới Liên bang mà họ chẳng thu được lợi lộc gì. Tại đây, họ chiến đấu đơn thuần chỉ để duy trì một mặt trận đang chực chờ tan rã. Ngay cả Lữ đoàn Biệt kích—đơn vị được thành lập với vai trò mũi nhọn tấn công thọc sâu vào lãnh thổ địch nhằm đánh phá các cứ điểm trọng yếu—giờ cũng bị đẩy đi làm nhiệm vụ phòng ngự. Tình hình đã tệ đến mức ấy rồi, và ngay tại nơi đây, Tohru cùng các Eighty-Six buộc phải đối diện trực diện với sự thật phũ phàng đó."
     },
     {
       "type": "narration",
-      "text": "Không chỉ riêng Liên bang. Vương quốc Liên hiệp đã mất dãy núi Long Hài, còn Liên minh phải rút về phòng tuyến cuối cùng. Liên lạc với các quốc gia phương nam, vùng Viễn Đông và Thần quyền quốc đều đã bị cắt đứt; còn Cộng hòa—lần này hẳn đã sụp đổ hoàn toàn—giờ chỉ còn là sự im lặng tuyệt đối. Những người tị nạn từ Các Quốc Gia Hạm Đội mà họ tìm thấy cũng chỉ toàn là xác chết."
+      "text": "Không chỉ riêng Liên bang. Liên hiệp Vương quốc đã mất Núi Răng Rồng, còn Đồng minh phải rút về phòng tuyến cuối cùng. Liên lạc với các quốc gia phương nam, vùng Viễn Đông và Thánh Quốc đều đã bị cắt đứt; còn Cộng hòa—lần này hẳn đã sụp đổ hoàn toàn—giờ chỉ còn là sự im lặng tuyệt đối. Những người tị nạn từ Các Quốc gia Hạm đội mà họ tìm thấy cũng chỉ toàn là xác chết."
     },
     {
       "type": "narration",
-      "text": "Cảm giác như toàn bộ những trận chiến của cậu—của cả Lữ đoàn Biệt kích từ trước tới nay—đều trở nên vô nghĩa. Họ từng ngỡ rằng sau khi sống sót qua Khu Tám Sáu, mình đã nắm trong tay sức mạnh để tự khai phá tương lai. Nhưng đó chỉ là sự ngạo mạn—thực tế tàn khốc hơn thế nhiều."
+      "text": "Cảm giác như toàn bộ những trận chiến của cậu—của cả Lữ đoàn Biệt kích từ trước tới nay—đều trở nên vô nghĩa. Họ từng ngỡ rằng sau khi sống sót qua Khu 86, mình đã nắm trong tay sức mạnh để tự khai phá tương lai. Nhưng đó chỉ là sự ngạo mạn—thực tế tàn khốc hơn thế nhiều."
     },
     {
       "type": "dialogue",
@@ -1651,11 +1651,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Kiểu như… Khu Tám Sáu ngày trước ấy, biết không? Nhớ mấy căn phòng mái dột suốt ngày, tụi mình cứ phải chạy quanh đặt xô hứng nước không? Đánh mãi, đánh mãi mà Legion vẫn tràn tới không ngừng. Lúc nào cũng thế. Y hệt hồi ở Khu Tám Sáu, tụi mình chỉ biết chiến đấu tiếp mà chẳng có lấy một tia hy vọng thay đổi.”"
+      "text": "“Kiểu như… Khu 86 ngày trước ấy, biết không? Nhớ mấy căn phòng mái dột suốt ngày, tụi mình cứ phải chạy quanh đặt xô hứng nước không? Đánh mãi, đánh mãi mà Legion vẫn tràn tới không ngừng. Lúc nào cũng thế. Y hệt hồi ở Khu 86, tụi mình chỉ biết chiến đấu tiếp mà chẳng có lấy một tia hy vọng thay đổi.”"
     },
     {
       "type": "narration",
-      "text": "Chỉ biết lay lắt sống qua ngày, không có bất kỳ hy vọng nào cho tương lai. Một cuộc chiến không có giải pháp căn cơ rõ ràng. Những trận đụng độ chỉ đủ cầm chân Legion chứ chẳng thể đánh bại chúng dứt điểm, nơi họ chỉ có thể ngồi chờ ngày mình bị nghiền nát. Y hệt như ở Khu Tám Sáu."
+      "text": "Chỉ biết lay lắt sống qua ngày, không có bất kỳ hy vọng nào cho tương lai. Một cuộc chiến không có giải pháp căn cơ rõ ràng. Những trận đụng độ chỉ đủ cầm chân Legion chứ chẳng thể đánh bại chúng dứt điểm, nơi họ chỉ có thể ngồi chờ ngày mình bị nghiền nát. Y hệt như ở Khu 86."
     },
     {
       "type": "narration",
@@ -1667,7 +1667,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cuộc sống ở Khu Tám Sáu đáng lẽ phải khiến họ chai sạn trước nỗi tuyệt vọng này rồi mới phải, thế nhưng…"
+      "text": "Cuộc sống ở Khu 86 đáng lẽ phải khiến họ chai sạn trước nỗi tuyệt vọng này rồi mới phải, thế nhưng…"
     },
     {
       "type": "narration",
@@ -1695,7 +1695,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Gã có mái tóc ngắn màu sô-cô-la và là thành viên duy nhất của Trung đoàn Hail Mary mang dòng dõi hiệp sĩ cha truyền con nối."
+      "text": "Gã có mái tóc ngắn màu sô-cô-la và là thành viên duy nhất của Trung đoàn Hail Mary mang dòng dõi kỵ sĩ cha truyền con nối."
     },
     {
       "type": "narration",
@@ -1851,7 +1851,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nghe được tin này, các Tám Sáu càng thêm chán nản. Họ chẳng hiểu biết hay bận tâm mấy về thứ “vũ khí hạt nhân” kia, nhưng việc để mất đất vào tay Legion rồi trơ mắt nhìn chúng dựng căn cứ ngay tại đó thì họ hiểu quá rõ. Họ đang phải căng mình chiến đấu để giữ vững phòng tuyến, vậy mà hành động xốc nổi của kẻ khác lại đẩy cả chiến trường vào thế hiểm nghèo."
+      "text": "Nghe được tin này, nhóm Eighty-Six càng thêm chán nản. Họ chẳng hiểu biết hay bận tâm mấy về thứ “vũ khí hạt nhân” kia, nhưng việc để mất đất vào tay Legion rồi trơ mắt nhìn chúng dựng căn cứ ngay tại đó thì họ hiểu quá rõ. Họ đang phải căng mình chiến đấu để giữ vững phòng tuyến, vậy mà hành động xốc nổi của kẻ khác lại đẩy cả chiến trường vào thế hiểm nghèo."
     },
     {
       "type": "narration",
@@ -1955,7 +1955,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ngay khi phát hiện ra sinh vật lạ mặt, lũ Legion lập tức truy đuổi con Leuca. Nó lặn sâu xuống dưới làn nước để né tránh, bơi ngược dòng sông Hiyano tiến vào tuyến kênh nhân tạo rồi dừng chân tại cửa kênh xả lũ Kadunan."
+      "text": "Ngay khi phát hiện ra sinh vật lạ mặt, lũ Legion lập tức truy đuổi con Leuca. Nó lặn sâu xuống dưới làn nước để né tránh, bơi ngược dòng sông Hiyano tiến vào tuyến kênh nhân tạo rồi dừng chân tại cửa kênh thoát lũ Kadunan."
     },
     {
       "type": "narration",
@@ -2007,7 +2007,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trên đường quay về doanh trại, Trung tá Mialona đã dặn họ phải chờ trong căn cứ và giữ lũ Reginleif tránh xa khu vực nhiễm xạ; cả Raiden lẫn Shin đều gật đầu răm rắp cứ như chẳng hề thắc mắc gì về lập luận của bà ta. Chính vì thế, Rito cũng đành hùa theo cho qua chuyện dù cậu chẳng hiểu tại sao lại có chỉ thị và lời cảnh báo đó."
+      "text": "Trên đường quay về doanh trại, Trung tá Mialona đã dặn họ phải chờ trong căn cứ và giữ lũ Reginleif tránh xa khu vực nhiễm xạ; cả Raiden lẫn Shin đều gật đầu răm rắp cứ như chẳng hề thắc mắc gì về lập luận của cô. Chính vì thế, Rito cũng đành hùa theo cho qua chuyện dù cậu chẳng hiểu tại sao lại có chỉ thị và lời cảnh báo đó."
     },
     {
       "type": "dialogue",
@@ -2019,7 +2019,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Cũng như phần lớn các Tám Sáu khác, Shiden chẳng biết mấy về vũ khí hạt nhân, nên cô có thừa lý do để ở lại nghe giải thích. Michihi có vẻ rất muốn hóng chuyện nên thậm chí còn bước ra ngoài gọi thêm mấy thành viên đang rảnh trong đội vào nghe cùng."
+      "text": "Cũng như phần lớn các Eighty-Six khác, Shiden chẳng biết mấy về vũ khí hạt nhân, nên cô có thừa lý do để ở lại nghe giải thích. Michihi có vẻ rất muốn hóng chuyện nên thậm chí còn bước ra ngoài gọi thêm mấy thành viên đang rảnh trong đội vào nghe cùng."
     },
     {
       "type": "narration",
@@ -2031,7 +2031,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nhưng ý nghĩ đó vừa lóe lên trong đầu, cô liền bắt gặp Trung tá Mialona đang trên đường quay về. Bà ta vừa mới chỉ thị cho họ cách xử lý tình huống liên quan tới vũ khí hạt nhân, hẳn phải rành rẽ chuyện này lắm. Shiden có thể hỏi thẳng bà ta."
+      "text": "Nhưng ý nghĩ đó vừa lóe lên trong đầu, cô liền bắt gặp Trung tá Mialona đang trên đường quay về. Nữ trung tá vừa mới chỉ thị cho họ cách xử lý tình huống liên quan tới vũ khí hạt nhân, hẳn phải rành rẽ chuyện này lắm. Shiden có thể hỏi thẳng bà."
     },
     {
       "type": "dialogue",
@@ -2043,7 +2043,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Shiden tròn mắt ngạc nhiên. Trung tá Mialona trước giờ chỉ làm việc với lữ đoàn trưởng Grethe hoặc các sĩ quan tham mưu, hoặc chí ít cũng là chỉ huy các sư đoàn thiết giáp như Shin hay Siri. Bà ta chưa từng bắt chuyện với những trung đội trưởng như Shiden bao giờ. Việc bà ta nhớ chính xác mặt và tên cô khiến Shiden không khỏi bất ngờ."
+      "text": "Shiden tròn mắt ngạc nhiên. Trung tá Mialona trước giờ chỉ làm việc với lữ đoàn trưởng Grethe hoặc các sĩ quan tham mưu, hoặc chí ít cũng là chỉ huy các sư đoàn thiết giáp như Shin hay Siri. Bà chưa từng bắt chuyện với những trung đội trưởng như Shiden bao giờ. Việc nữ trung tá nhớ chính xác mặt và tên cô khiến Shiden không khỏi bất ngờ."
     },
     {
       "type": "dialogue",
@@ -2079,7 +2079,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Đáng tiếc là Shiden đã hoảng sẵn rồi. Cơ mà Trung tá Mialona có vẻ chẳng mảy may bận tâm; xem ra chuyện này xảy ra với bà ta như cơm bữa."
+      "text": "Đáng tiếc là Shiden đã hoảng sẵn rồi. Cơ mà Trung tá Mialona có vẻ chẳng mảy may bận tâm; xem ra chuyện này xảy ra với bà như cơm bữa."
     },
     {
       "type": "dialogue",
@@ -2087,7 +2087,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Bà ta ra hiệu về phía viên sĩ quan trẻ đứng sau lưng kèm một tiếng thì thầm, rồi dùng Para-RAID gọi ai đó mang đoạn phim tới. Sau đó bà ta liệt kê thêm vài cái tên nữa, có lẽ là tên sách chuyên ngành về chủ đề này."
+      "text": "Nữ trung tá ra hiệu về phía viên sĩ quan trẻ đứng sau lưng kèm một tiếng thì thầm, rồi dùng Para-RAID gọi ai đó mang đoạn phim tới. Sau đó bà liệt kê thêm vài cái tên nữa, có lẽ là tên sách chuyên ngành về chủ đề này."
     },
     {
       "type": "narration",
@@ -2107,7 +2107,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Trung tá Mialona nhoẻn miệng cười. Bà ta trông hân hoan ra mặt khi nói tiếp:"
+      "text": "Trung tá Mialona nhoẻn miệng cười. Bà trông hân hoan ra mặt khi nói tiếp:"
     },
     {
       "type": "dialogue",
@@ -2127,11 +2127,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Thật đáng mến. Cô gái đó thông minh lắm. Tôi tin những Tám Sáu khác cũng vậy cả thôi. Mình nên lên kế hoạch tổ chức một chuyến tham quan lò phản ứng nhiệt hạch mới, biết đâu sau chiến tranh lại nhận được một trong số họ vào thực tập ở viện nghiên cứu của nhà mình…”"
+      "text": "“Thật đáng mến. Cô gái đó thông minh lắm. Tôi tin những Eighty-Six khác cũng vậy cả thôi. Mình nên lên kế hoạch tổ chức một chuyến tham quan lò phản ứng nhiệt hạch mới, biết đâu sau chiến tranh lại nhận được một trong số họ vào thực tập ở viện nghiên cứu của nhà mình…”"
     },
     {
       "type": "narration",
-      "text": "Thuộc cấp của cô nở một nụ cười gượng gạo. Anh ta lớn tuổi hơn cô, là một phi công lái Vánagandr. Xuất thân từ dòng dõi hiệp sĩ địa phương tại lãnh địa Shemno của Gia tộc Mialona, chính nhờ trí tuệ và tài năng xuất chúng mà anh ta lọt vào mắt xanh của anh trai cô. Cả hai trở thành bạn đồng môn rồi tri kỷ, để rồi sau này anh ta trở thành phó tướng cho anh trai cô."
+      "text": "Thuộc cấp của cô nở một nụ cười gượng gạo. Anh ta lớn tuổi hơn cô, là một phi công lái Vánagandr. Xuất thân từ dòng dõi kỵ sĩ địa phương tại lãnh địa Shemno của Gia tộc Mialona, chính nhờ trí tuệ và tài năng xuất chúng mà anh ta lọt vào mắt xanh của anh trai cô. Cả hai trở thành bạn đồng môn rồi tri kỷ, để rồi sau này anh ta trở thành phó tướng cho anh trai cô."
     },
     {
       "type": "narration",
@@ -2147,7 +2147,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Nếu không có phẩm chất ấy, các Tám Sáu đã chẳng thể nào sống sót qua địa ngục Khu Tám Sáu, Trung tá Mialona cay đắng thầm nghĩ. Họ buộc phải học hỏi và suy ngẫm, phải tự đưa ra quyết định rồi tự gánh lấy trách nhiệm cho lựa chọn của mình. Chính nhờ làm được tất cả những điều đó mà họ mới sống sót… trong khi những kẻ thất bại đều đã bỏ mạng xung quanh họ."
+      "text": "Nếu không có phẩm chất ấy, các Eighty-Six đã chẳng thể nào sống sót qua địa ngục Khu 86, Trung tá Mialona cay đắng thầm nghĩ. Họ buộc phải học hỏi và suy ngẫm, phải tự đưa ra quyết định rồi tự gánh lấy trách nhiệm cho lựa chọn của mình. Chính nhờ làm được tất cả những điều đó mà họ mới sống sót… trong khi những kẻ thất bại đều đã bỏ mạng xung quanh họ."
     },
     {
       "type": "narration",
@@ -2183,7 +2183,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Ngược lại, binh sĩ Trung đoàn Hail Mary chỉ coi năng lượng hạt nhân như một thứ phép màu mộng mơ, nên đã phơi thân thể trước lượng phóng xạ khổng lồ mà không hề có đồ bảo hộ. Xét cho cùng, tia phóng xạ vô hình trước mắt thường, cũng chẳng gây bỏng rát hay đau đớn tức thì. Thế nên chúng bị nhiễm xạ ở liều tử vong mà chẳng mảy may hay biết."
+      "text": "Ngược lại, binh sĩ Trung đoàn Hail Mary chỉ coi năng lượng hạt nhân như một thứ phép màu mộng mơ, nên đã phơi thân thể trước lượng phóng xạ khổng lồ mà không hề có đồ bảo hộ. Dẫu sao thì, tia phóng xạ vô hình trước mắt thường, cũng chẳng gây bỏng rát hay đau đớn tức thì. Thế nên chúng bị nhiễm xạ ở liều tử vong mà chẳng mảy may hay biết."
     },
     {
       "type": "narration",
@@ -2191,7 +2191,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Tên này cũng gục vì nhiễm xạ rồi. Không ngờ ngay cả một hiệp sĩ địa phương của Shemno cũng dính chưởng.”"
+      "text": "“Tên này cũng gục vì nhiễm xạ rồi. Không ngờ ngay cả một kỵ sĩ địa phương của Shemno cũng dính chưởng.”"
     },
     {
       "type": "narration",
@@ -2207,11 +2207,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Là công chúa của đại tổng đốc, Trung tá Mialona từ thuở nhỏ vẫn giữ mối giao hảo với con cái các hiệp sĩ và vệ binh địa phương. Bà ta làm thế cốt để tuyển chọn những đứa trẻ triển vọng nhất cho đi học ưu đãi, và trong danh sách đó tuyệt nhiên chưa từng có tên Noele. Ngay từ hồi ấy, bà ta đã chẳng thấy Noele xứng đáng làm một vệ binh địa phương, chứ đừng nói tới danh hiệu hiệp sĩ."
+      "text": "Là công chúa của đại tổng đốc, Trung tá Mialona từ thuở nhỏ vẫn giữ mối giao hảo với con cái các kỵ sĩ và vệ binh địa phương. Cô làm thế cốt để tuyển chọn những đứa trẻ triển vọng nhất cho đi học ưu đãi, và trong danh sách đó tuyệt nhiên chưa từng có tên Noele. Ngay từ hồi ấy, cô đã chẳng thấy Noele xứng đáng làm một vệ binh địa phương, chứ đừng nói tới danh hiệu kỵ sĩ."
     },
     {
       "type": "narration",
-      "text": "Và y như ấn tượng của bà ta về cô ả, khi thu hồi thứ “vũ khí hạt nhân” mà cô ta chế tạo, nó chẳng qua chỉ là mấy viên nhiên liệu nhồi trong cái xô kim loại đặt sau thùng xe tải mà chẳng có lấy một lớp che chắn hay bảo vệ nào."
+      "text": "Và y như ấn tượng của cô về ả, khi thu hồi thứ “vũ khí hạt nhân” mà cô ta chế tạo, nó chẳng qua chỉ là mấy viên nhiên liệu nhồi trong cái xô kim loại đặt sau thùng xe tải mà chẳng có lấy một lớp che chắn hay bảo vệ nào."
     },
     {
       "type": "dialogue",
@@ -2223,7 +2223,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Một trường hợp như thế—thuộc cấp của bà ta, một nữ thiếu úy—lạnh lùng tiếp tục bản báo cáo. Cô xuất thân từ Marylazulia, và Trung tá Mialona từng hỏi xem cô có muốn được miễn tham gia chiến dịch này không, nhưng cô nhất quyết đòi ở lại."
+      "text": "Một trường hợp như thế—thuộc cấp của cô, một nữ thiếu úy—lạnh lùng tiếp tục bản báo cáo. Cô xuất thân từ Marylazulia, và Trung tá Mialona từng hỏi xem cô có muốn được miễn tham gia chiến dịch này không, nhưng cô nhất quyết đòi ở lại."
     },
     {
       "type": "dialogue",
@@ -2243,7 +2243,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Vắt kiệt thông tin về tung tích của Noele Rohi và Ninha Lekaf từ chúng đi. Xong việc thì xử lý ả ta luôn.”"
+      "text": "“Vắt kiệt thông tin về tung tích của Noele Rohi và Ninha Lekaf từ chúng đi. Xong việc thì xử lý hắn luôn.”"
     },
     {
       "type": "narration",
@@ -2315,7 +2315,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Chưa kịp nhận ra, trước mặt chúng đã là một con sông. Noele đứng chôn chân tại chỗ, đường lui đã bị cắt đứt. Đây là tuyến kênh xả lũ Tataswa mới đào, một con sông nhân tạo chạy dọc chân núi Shihano rồi đổ ra sông Hiyano. Dòng nước trông có vẻ êm đềm, nhưng lòng sông rộng tới vài trăm mét. Không đời nào bơi qua nổi. Đang độ giữa thu, nhiệt độ nước rất thấp, cái lạnh cắt da của dòng sông sẽ rút cạn thân nhiệt một người chỉ trong vài giây."
+      "text": "Chưa kịp nhận ra, trước mặt chúng đã là một con sông. Noele đứng chôn chân tại chỗ, đường lui đã bị cắt đứt. Đây là tuyến kênh thoát lũ Tataswa mới đào, một con sông nhân tạo chạy dọc chân núi Shihano rồi đổ ra sông Hiyano. Dòng nước trông có vẻ êm đềm, nhưng lòng sông rộng tới vài trăm mét. Không đời nào bơi qua nổi. Đang độ giữa thu, nhiệt độ nước rất thấp, cái lạnh cắt da của dòng sông sẽ rút cạn thân nhiệt một người chỉ trong vài giây."
     },
     {
       "type": "narration",
@@ -2387,7 +2387,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "dialogue",
-      "text": "“Họ bị xóa sổ bởi đòn tấn công… từ một con thủy quái Leviathan xuất hiện dưới kênh xả lũ Tataswa.”"
+      "text": "“Họ bị xóa sổ bởi đòn tấn công… từ một con thủy quái Leviathan xuất hiện dưới kênh thoát lũ Tataswa.”"
     }
   ]
 });

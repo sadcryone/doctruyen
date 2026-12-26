@@ -13,7 +13,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Sau Tập 11, hai biên tập viên của tôi là anh Kiyose và anh Tsuchiya đã phải rút lui khỏi dự án. Trong suốt năm năm kể từ tập đầu tiên của *86*, các anh đã chỉ dạy cho tôi biết bao điều. Tôi hy vọng mình có thể viết nên một tác phẩm thật xuất sắc—một tác phẩm khiến các anh phải tiếc hùi hụi vì đã rời đi, phải ước rằng giá mà mình vẫn được cùng tôi thực hiện nó. Cứ chống mắt lên mà xem tôi làm được nhé!"
+      "text": "Sau Tập 11, hai biên tập viên của tôi là anh Kiyose và anh Tsuchiya đã phải rút lui khỏi dự án. Trong suốt năm năm kể từ tập đầu tiên của *86*, các anh đã chỉ dạy cho tôi biết bao điều. Tôi hy vọng mình có thể viết nên một tác phẩm thật xuất sắc — một tác phẩm khiến các anh phải tiếc hùi hụi vì đã rời đi, phải ước rằng giá mà mình vẫn được cùng tôi thực hiện nó. Cứ chống mắt lên mà xem tôi làm được nhé!"
     },
     {
       "type": "narration",
@@ -45,7 +45,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Gửi tới biên tập viên Tabata. Bản thảo đầu tiên lần này lập kỷ lục về số trang dày nhất từ trước tới nay. Những ngày tháng hai đứa căng thẳng, vò đầu bứt tai vì chuyện này chắc chắn chẳng dễ chịu gì để nhớ lại đâu. (Xin lỗi nhé!) Giờ nghĩ lại tôi vẫn còn thấy rùng mình—riêng Chương 2 thôi đã dài gấp đôi số trang dự kiến ban đầu rồi…"
+      "text": "Gửi tới biên tập viên Tabata. Bản thảo đầu tiên lần này lập kỷ lục về số trang dày nhất từ trước tới nay. Những ngày tháng hai đứa căng thẳng, vò đầu bứt tai vì chuyện này chắc chắn chẳng dễ chịu gì để nhớ lại đâu. (Xin lỗi nhé!) Giờ nghĩ lại tôi vẫn còn thấy rùng mình — riêng Chương 2 thôi đã dài gấp đôi số trang dự kiến ban đầu rồi…"
     },
     {
       "type": "narration",
@@ -77,7 +77,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Và như mọi khi, xin gửi lời cảm ơn chân thành nhất tới tất cả quý độc giả đã đồng hành cùng bộ truyện suốt chặng đường vừa qua. Tôi đã chốt xong tên cho Tập 13 rồi—và tôi chọn luôn cái tên gắn liền với Dustin cho mục đích này. Cuối cùng cũng tới lượt câu chuyện của cậu ấy. Vậy nên, xin hãy cùng đón chờ *Tập 13: Thợ Săn Hươu (Deer Hunter)* nhé!"
+      "text": "Và như mọi khi, xin gửi lời cảm ơn chân thành nhất tới tất cả quý độc giả đã đồng hành cùng bộ truyện suốt chặng đường vừa qua. Tôi đã chốt xong tên cho Tập 13 rồi — và tôi chọn luôn cái tên gắn liền với Dustin cho mục đích này. Cuối cùng cũng tới lượt câu chuyện của cậu ấy. Vậy nên, xin hãy cùng đón chờ *Tập 13: Thợ Săn Hươu (Deer Hunter)* nhé!"
     },
     {
       "type": "narration",
