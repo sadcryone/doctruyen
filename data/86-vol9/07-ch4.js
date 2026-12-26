@@ -359,7 +359,8 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
       "type": "image",
       "src": "images/86-vol9/ch4_himmelnade.jpg",
       "caption": "Thánh Tướng thứ hai Himmelnåde Rèze của Thánh Quốc Noiryanaruse",
-      "alt": "Minh họa Chương 4: Himmelnåde Rèze"
+      "alt": "Minh họa Chương 4: Himmelnåde Rèze",
+      "text": ""
     },
     {
       "type": "scene-break",
@@ -635,7 +636,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Olivia nhanh chóng kết nối lại Cộng hưởng, và một lát sau Zashya cũng theo sau. Răng cô bé vẫn còn hơi lập cập, nhưng cô vẫn cất giọng đầy can đảm."
+      "text": "Olivia nhanh chóng kết nối lại Cộng hưởng, và một lát sau Zashya cũng theo sau. Răng cô vẫn còn hơi lập cập, nhưng cô vẫn cất giọng đầy can đảm."
     },
     {
       "type": "radio",
@@ -811,7 +812,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô bé Sirin gật đầu."
+      "text": "Nàng Sirin gật đầu."
     },
     {
       "type": "dialogue",

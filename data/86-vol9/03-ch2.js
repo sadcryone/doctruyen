@@ -85,7 +85,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô bé là Thánh Tướng thứ hai, Himmelnåde Rèze."
+      "text": "Cô là Thánh Tướng thứ hai, Himmelnåde Rèze."
     },
     {
       "type": "narration",
@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đành rằng cấp bậc của cô bé không cao bằng Vika, người nắm quyền chỉ huy toàn bộ lục quân mẫu quốc—vốn gồm nhiều quân đoàn gộp lại. Nhưng Liên hiệp Quốc là một nền quân chủ chuyên chế nơi quốc vương nắm quyền tối cao trong quân đội, và Vika là hoàng tử. Việc hoàng tử được giao phó một phần binh quyền của đức vua là lẽ đương nhiên."
+      "text": "Đành rằng cấp bậc của cô không cao bằng Vika, người nắm quyền chỉ huy toàn bộ lục quân mẫu quốc—vốn gồm nhiều quân đoàn gộp lại. Nhưng Liên hiệp Quốc là một nền quân chủ chuyên chế nơi quốc vương nắm quyền tối cao trong quân đội, và Vika là hoàng tử. Việc hoàng tử được giao phó một phần binh quyền của đức vua là lẽ đương nhiên."
     },
     {
       "type": "dialogue",
@@ -113,11 +113,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lena không giấu nổi vẻ lúng túng, khiến Hilnå bật ra một tràng cười lanh lảnh dễ mến. Mái tóc vàng suôn mượt của cô bé nhạt màu như tia nắng xuân. Đôi mắt cô mang sắc vàng kim dịu ngọt của buổi chạng vạng. Đôi bờ vai mảnh dẻ tựa cánh thiên nga cùng cánh tay thon nhỏ khuất sau lớp y phục trắng muốt. Cô bé cầm một cây trượng chỉ huy cao hơn cả người mình; đó là một ống thủy tinh gắn những chiếc chuông nhỏ, mỗi lần khẽ lay động lại ngân lên thanh âm trong trẻo."
+      "text": "Lena không giấu nổi vẻ lúng túng, khiến Hilnå bật ra một tràng cười lanh lảnh dễ mến. Mái tóc vàng suôn mượt của cô nhạt màu như tia nắng xuân. Đôi mắt cô mang sắc vàng kim dịu ngọt của buổi chạng vạng. Đôi bờ vai mảnh dẻ tựa cánh thiên nga cùng cánh tay thon nhỏ khuất sau lớp y phục trắng muốt. Cô bé cầm một cây trượng chỉ huy cao hơn cả người mình; đó là một ống thủy tinh gắn những chiếc chuông nhỏ, mỗi lần khẽ lay động lại ngân lên thanh âm trong trẻo."
     },
     {
       "type": "narration",
-      "text": "Giữ nguyên nụ cười khả ái trên môi, cô bé cất lời bằng giọng điệu hoàn toàn không chút ác ý."
+      "text": "Giữ nguyên nụ cười khả ái trên môi, cô cất lời bằng giọng điệu hoàn toàn không chút ác ý."
     },
     {
       "type": "dialogue",
@@ -149,7 +149,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đôi mắt vàng kim của cô bé đảo quanh đầy căng thẳng, chẳng khác nào chú mèo con vừa bị mắng. Phải, bất chấp những lời vừa thốt ra, Hilnå hoàn toàn không có ác ý gì. Chỉ là lối suy nghĩ của cô bé hơi khác—hay đúng hơn là khác từ gốc rễ—so với Lena mà thôi."
+      "text": "Đôi mắt vàng kim của cô đảo quanh đầy căng thẳng, chẳng khác nào chú mèo con vừa bị mắng. Phải, bất chấp những lời vừa thốt ra, Hilnå hoàn toàn không có ác ý gì. Chỉ là lối suy nghĩ của cô bé hơi khác—hay đúng hơn là khác từ gốc rễ—so với Lena mà thôi."
     },
     {
       "type": "narration",
@@ -161,7 +161,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Gương mặt Hilnå bừng sáng. Ở khía cạnh này, cô bé quả thực rất giống một thiếu nữ nhỏ hơn Lena ba tuổi."
+      "text": "Gương mặt Hilnå bừng sáng. Ở khía cạnh này, cô quả thực đúng là một thiếu nữ nhỏ hơn Lena ba tuổi."
     },
     {
       "type": "dialogue",
@@ -297,7 +297,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Có điều, cảm giác như họ đang tôn thờ vị tư lệnh quân đoàn của mình vậy. Họ mang theo chân dung của cô bé bên mình, hở chút là cầu nguyện trước bức ảnh hay ngâm nga tên cô. Những lá cờ in hình cô bé tung bay khắp nơi, còn tiếng kinh cầu của đám lính vô diện thì văng vẳng ở mọi ngóc ngách. Sự cuồng tín tôn giáo bao trùm toàn bộ cảnh tượng ấy khiến người ta thấy gai người, nhưng trên hết…"
+      "text": "Có điều, cảm giác như họ đang tôn thờ vị tư lệnh quân đoàn của mình vậy. Họ mang theo chân dung của cô bên mình, hở chút là cầu nguyện trước bức ảnh hay ngâm nga tên cô. Những lá cờ in hình cô bé tung bay khắp nơi, còn tiếng kinh cầu của đám lính vô diện thì văng vẳng ở mọi ngóc ngách. Sự cuồng tín tôn giáo bao trùm toàn bộ cảnh tượng ấy khiến người ta thấy gai người, nhưng trên hết…"
     },
     {
       "type": "dialogue",
@@ -417,7 +417,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hilnå nhỏ tuổi hơn Lena, nhưng tài lãnh đạo và khả năng chỉ huy của cô bé thật áp đảo. Phản ứng của binh sĩ chỉ có thể miêu tả bằng hai chữ sùng kính nhiệt thành—thậm chí là cuồng tín. Ánh mắt Hilnå vẫn dán chặt lên màn hình phía trước, chẳng hề liếc nhìn về phía Lena lấy một cái. Hiện lên trên màn hình là quân kỳ của Quân đoàn 3 Shiga Toura: hình một con tuấn mã xám đốm đang phi nước đại."
+      "text": "Hilnå nhỏ tuổi hơn Lena, nhưng tài lãnh đạo và khả năng chỉ huy của cô thật áp đảo. Phản ứng của binh sĩ chỉ có thể miêu tả bằng hai chữ sùng kính nhiệt thành—thậm chí là cuồng tín. Ánh mắt Hilnå vẫn dán chặt lên màn hình phía trước, chẳng hề liếc nhìn về phía Lena lấy một cái. Hiện lên trên màn hình là quân kỳ của Quân đoàn 3 Shiga Toura: hình một con tuấn mã xám đốm đang phi nước đại."
     },
     {
       "type": "dialogue",
@@ -449,11 +449,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhưng dẫu khi chiến tranh bùng nổ Hilnå còn quá nhỏ để đứng trên chiến trường, nghĩ tới cảnh cả gia tộc cô bé đều hy sinh… Cuộc chiến năm ấy hẳn phải khốc liệt vô cùng."
+      "text": "Nhưng dẫu khi chiến tranh bùng nổ Hilnå còn quá nhỏ để đứng trên chiến trường, nghĩ tới cảnh cả gia tộc cô đều hy sinh… Cuộc chiến năm ấy hẳn phải khốc liệt vô cùng."
     },
     {
       "type": "narration",
-      "text": "Đôi mắt vàng rực tựa nắng chiều của Hilnå thoáng lóe lên tia nhìn nghiêm nghị. Nhưng khi cô bé ngoảnh lại, gương mặt thanh tú đã lấy lại nụ cười dịu dàng như ban nãy."
+      "text": "Đôi mắt vàng rực tựa nắng chiều của Hilnå thoáng lóe lên tia nhìn nghiêm nghị. Nhưng khi cô ngoảnh lại, gương mặt thanh tú đã lấy lại nụ cười dịu dàng như ban nãy."
     },
     {
       "type": "dialogue",
@@ -1495,7 +1495,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Còn Kurena thì sao? Cậu chắc chắn muốn bỏ lại con bé chứ?”"
+      "text": "“Còn Kurena thì sao? Cậu chắc chắn muốn bỏ lại Kurena chứ?”"
     },
     {
       "type": "narration",
@@ -1887,7 +1887,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "*Là cô bé ấy, vị tướng nhỏ nhắn của Thánh Quốc.* Cô bé chỉ lớn hơn Frederica chừng hai, ba tuổi và nhỏ hơn Kurena vài tuổi. Cô bé thỉnh thoảng vẫn xuất hiện ở doanh trại của Lữ đoàn Biệt kích, nên Kurena khá quen mặt. Họ thậm chí còn từng nói chuyện với nhau đôi câu. Mới vài ngày trước thôi… Phải, ngay khoảng thời gian Shin bảo cô làm pháo thủ cho Trauerschwan."
+      "text": "*Là cô ấy, vị tướng nhỏ nhắn của Thánh Quốc.* Cô chỉ lớn hơn Frederica chừng hai, ba tuổi và nhỏ hơn Kurena vài tuổi. Cô thỉnh thoảng vẫn xuất hiện ở doanh trại của Lữ đoàn Biệt kích, nên Kurena khá quen mặt. Họ thậm chí còn từng nói chuyện với nhau đôi câu. Mới vài ngày trước thôi… Phải, ngay khoảng thời gian Shin bảo cô làm pháo thủ cho Trauerschwan."
     },
     {
       "type": "scene-break",
@@ -1915,7 +1915,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đứng nép dưới bóng bức tượng cột ấy là một cô gái thấp bé với mái tóc vàng dài. Cô bé mang nét đẹp mơ hồ tựa như một tiểu tiên."
+      "text": "Đứng nép dưới bóng bức tượng cột ấy là một cô gái thấp bé với mái tóc vàng dài. Cô mang nét đẹp mơ hồ tựa như một tiểu tiên."
     },
     {
       "type": "dialogue",
@@ -1923,11 +1923,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "cô bé luống cuống nói, hai má đỏ bừng lên tận mang tai."
+      "text": "cô luống cuống nói, hai má đỏ bừng lên tận mang tai."
     },
     {
       "type": "narration",
-      "text": "Chính lúc ấy Kurena mới hiểu ra cô bé trước mặt đang hiểu lầm mối quan hệ giữa mình và Shin."
+      "text": "Chính lúc ấy Kurena mới hiểu ra cô gái trước mặt đang hiểu lầm mối quan hệ giữa mình và Shin."
     },
     {
       "type": "dialogue",
@@ -1963,7 +1963,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Và rồi sau khi dường như đã trấn tĩnh lại, cô bé cất tiếng lần nữa—đôi mắt chân thành, vàng óng tựa ánh hoàng hôn."
+      "text": "Và rồi sau khi dường như đã trấn tĩnh lại, cô cất tiếng lần nữa—đôi mắt chân thành, vàng óng tựa ánh hoàng hôn."
     },
     {
       "type": "dialogue",
@@ -1991,11 +1991,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hẳn cô bé đang cố gồng gương mặt ngây thơ lên để ra vẻ nghiêm nghị nhất có thể, đứng thẳng lưng và vững chãi hết mức."
+      "text": "Hẳn cô đang cố gồng gương mặt ngây thơ lên để ra vẻ nghiêm nghị nhất có thể, đứng thẳng lưng và vững chãi hết mức."
     },
     {
       "type": "thought",
-      "text": "Xin hãy cứu chúng tôi khỏi cảnh lầm than, cô bé đã nói thế."
+      "text": "Xin hãy cứu chúng tôi khỏi cảnh lầm than, cô đã nói thế."
     },
     {
       "type": "dialogue",

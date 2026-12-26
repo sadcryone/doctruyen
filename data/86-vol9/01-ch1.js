@@ -1187,7 +1187,8 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
       "type": "image",
       "src": "images/86-vol9/ch1_mika_kurena.jpg",
       "caption": "Mika túm cổ áo Kurena trong cơn giận dữ",
-      "alt": "Minh họa Chương 1: Mika và Kurena"
+      "alt": "Minh họa Chương 1: Mika và Kurena",
+      "text": ""
     },
     {
       "type": "dialogue",
@@ -1259,11 +1260,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhìn cô bé cắm đầu chạy biến như một chú thỏ hoảng sợ, Lena ái ngại dõi theo. Đưa mắt nhìn thẳng về phía trước lần nữa, cô bắt gặp vị linh mục đang đứng lặng lẽ ở đó."
+      "text": "Nhìn Kurena cắm đầu chạy biến như một chú thỏ hoảng sợ, Lena ái ngại dõi theo. Đưa mắt nhìn thẳng về phía trước lần nữa, cô bắt gặp vị linh mục đang đứng lặng lẽ ở đó."
     },
     {
       "type": "dialogue",
-      "text": "“Con xin lỗi.” Lena vội bước tới chỗ ông. “Con bé thất lễ quá. Với tư cách chỉ huy, con xin thay mặt…”"
+      "text": "“Con xin lỗi.” Lena vội bước tới chỗ ông. “Em ấy thất lễ quá. Với tư cách chỉ huy, con xin thay mặt…”"
     },
     {
       "type": "dialogue",
@@ -1275,7 +1276,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Con bé… sợ ngài sao ạ?”"
+      "text": "“Em ấy… sợ ngài sao ạ?”"
     },
     {
       "type": "narration",
@@ -1283,7 +1284,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Ta nghĩ đúng là con bé sợ ta đấy. Một cô bé như nó bị cưỡng ép đưa vào trại tập trung từ khi còn rất nhỏ… Chừng bảy tuổi là cùng, theo phỏng đoán của ta. Một đứa trẻ bé tí như thế bị người lớn trưởng thành lôi đi, quát tháo. Chắc hẳn đã kinh khủng lắm. Ở cái tuổi ấy mà phải đối mặt với bạo lực áp đảo không cách nào chống cự được.”"
+      "text": "“Ta nghĩ đúng là cô gái ấy sợ ta đấy. Em ấy bị cưỡng ép đưa vào trại tập trung từ khi còn rất nhỏ… Chừng bảy tuổi là cùng, theo phỏng đoán của ta. Một đứa trẻ bé tí như thế bị người lớn trưởng thành lôi đi, quát tháo. Chắc hẳn đã kinh khủng lắm. Ở cái tuổi ấy mà phải đối mặt với bạo lực áp đảo không cách nào chống cự được.”"
     },
     {
       "type": "dialogue",
@@ -1295,7 +1296,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“…Ta hiểu rồi. Là tại chiều cao của ta. Hẳn là nó đã gợi cho con bé nhớ lại cảnh hồi nhỏ bị người lớn nhìn xuống từ trên cao, thế nên mới kích hoạt nỗi sợ. Lần sau ta phải chú ý không nhìn xuống lũ trẻ như vậy nữa.”"
+      "text": "“…Ta hiểu rồi. Là tại chiều cao của ta. Hẳn là nó đã gợi cho em ấy nhớ lại cảnh hồi nhỏ bị người lớn nhìn xuống từ trên cao, thế nên mới kích hoạt nỗi sợ. Lần sau ta phải chú ý không nhìn xuống lũ trẻ như vậy nữa.”"
     },
     {
       "type": "dialogue",
