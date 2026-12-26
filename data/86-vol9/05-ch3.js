@@ -385,7 +385,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Tận dụng mìn tự hành làm hệ thống báo động cũng là một cách hay đấy chứ… Khuyến mãi thêm quả chỗ nào mìn nổ là chỗ đó ăn trọn đạn nát bét luôn…”"
+      "text": "“Tận dụng mìn tự hành làm hệ thống báo động cũng sáng tạo ra phết đấy chứ… Khuyến mãi thêm quả chỗ nào mìn nổ là chỗ đó ăn trọn đạn nát bét luôn…”"
     },
     {
       "type": "narration",
@@ -1021,70 +1021,6 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "thought",
-      "text": "Vậy đôi mắt này là của ai?"
-    },
-    {
-      "type": "thought",
-      "text": "Lũ lợn trắng toàn là đồ rác rưởi."
-    },
-    {
-      "type": "thought",
-      "text": "Chẳng sai vào đâu được. Nhưng thế sao lúc đó mày không ngăn chúng lại? Sao mày không bám chặt lấy bố mẹ để cản đường bọn chúng…? Nếu mày yêu bố yêu mẹ đến thế, sao mày lại để mặc họ bị bắn chết thay vì đứng lên chống lại đám lính đó?"
-    },
-    {
-      "type": "narration",
-      "text": "Với chị gái cô cũng vậy. Kurena đáng lẽ có thể cào cấu lũ lợn trắng khi chúng tới bắt chị đi ra chiến trường. Nhưng cô đã im lặng không làm gì cả. Cô không hề chống cự. Cô cứ thế để mặc chúng lôi chị đi mất."
-    },
-    {
-      "type": "thought",
-      "text": "Nhưng mày đã không làm thế. Mày không làm nổi. Xét cho cùng… Xét cho cùng, mày chỉ là…"
-    },
-    {
-      "type": "narration",
-      "text": "Đôi mắt bạc nhìn cô cười khẩy. Không… đó không phải màu bạc. Hình như là màu vàng kim. Là mắt của ai vậy?"
-    },
-    {
-      "type": "thought",
-      "text": "Đúng thế. Xét cho cùng, mày chỉ là…"
-    },
-    {
-      "type": "thought",
-      "text": "Mày chỉ là một đứa nhóc bất lực, yếu ớt đến mức chẳng thể chống lại bất cứ thứ gì ập đến với mình."
-    },
-    {
-      "type": "dialogue",
-      "text": "“…!”"
-    },
-    {
-      "type": "narration",
-      "text": "Cô sợ con người. Cô co rúm trước thế giới này. Cô khiếp hãi tương lai. Và lý do quá rõ ràng. Cô biết rõ vì sao mình lại sợ hãi đến thế dù chỉ là bước lên một bước."
-    },
-    {
-      "type": "thought",
-      "text": "Bởi vì mình thực sự bất lực."
-    },
-    {
-      "type": "thought",
-      "text": "Hệt như hồi đó, khi cô nhận ra mình chẳng thể làm được bất cứ chuyện gì."
-    },
-    {
-      "type": "narration",
-      "text": "Ngay cả khi cô cố gắng bước tiếp, sẽ có ai đó chĩa mũi dùi ác ý về phía cô. Ngay cả khi cô cố gắng níu giữ hạnh phúc, sẽ có ai đó thò tay giật phăng nó khỏi tay cô."
-    },
-    {
-      "type": "narration",
-      "text": "Và khi chuyện đó xảy ra, cô lại chẳng thể nào chống cự được nữa. Cô sẽ lại bất lực, và chỉ biết trơ mắt để mặc người ta cướp sạch mọi thứ đi một lần nữa…"
-    },
-    {
-      "type": "narration",
-      "text": "Kurena có biểu hiện lạ từ ngay khoảnh khắc giọng của “Shana” vang lên. Điều đó khiến Lena lo lắng không yên dù đang chỉ huy cả lữ đoàn từ vị trí trong trung tâm chỉ huy quân đoàn."
-    },
-    {
-      "type": "narration",
-      "text": "Cộng hưởng Tri giác chia sẻ những gì họ nghe thấy bằng cách kết nối ý thức lại với nhau, nên Lena có thể cảm nhận được những cảm xúc đang cuộn trào lên cùng dòng suy nghĩ của họ."
-    },
-    {
-      "type": "thought",
       "text": "Thế đôi mắt đó là của ai?"
     },
     {
@@ -1101,7 +1037,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "thought",
-      "text": "Nhưng ngươi đã không làm thế. Ngươi không thể làm thế. Suy cho cùng… Suy cho cùng, ngươi chỉ là…"
+      "text": "Nhưng ngươi đã không làm thế. Ngươi không thể làm thế. Rốt cuộc… Rốt cuộc thì ngươi cũng chỉ là…"
     },
     {
       "type": "narration",
@@ -1109,7 +1045,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "thought",
-      "text": "Đúng thế. Suy cho cùng, ngươi chỉ là…"
+      "text": "Đúng thế. Rốt cuộc, ngươi cũng chỉ là…"
     },
     {
       "type": "thought",
@@ -1397,7 +1333,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đương nhiên là phải đau rồi. Nhưng biết được điều đó lại khiến Kurena thấy nhẹ lòng một cách kỳ lạ. Nếu vậy thì…"
+      "text": "Đương nhiên là phải đau rồi. Nhưng biết được điều đó lại khiến Kurena thấy nhẹ lòng kỳ lạ. Nếu vậy thì…"
     },
     {
       "type": "dialogue",
@@ -1421,7 +1357,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô thấy những ngón tay mình bắt đầu run rẩy, nên vội nắm chặt tay lại để giấu đi. Cô sợ chứ. Sợ phải nổ súng vào những kẻ không thể chết, không thể cứu, để họ khỏi bị đồng hóa vào Legion. Người ta có thể gọi đó là lòng nhân từ, nhưng suy cho cùng, việc đó vẫn là giết chết một con người khác. Cô sợ điều ấy. Cô chẳng hề muốn phải làm vậy. Nhưng chính vì thế, cô lại càng không thể để cậu gánh chịu nỗi đau đó một mình."
+      "text": "Cô thấy những ngón tay mình bắt đầu run rẩy, nên vội nắm chặt tay lại để giấu đi. Cô sợ chứ. Sợ phải nổ súng vào những kẻ không thể chết, không thể cứu, để họ khỏi bị đồng hóa vào Legion. Người ta có thể gọi đó là lòng nhân từ, nhưng rốt cuộc, việc đó vẫn là giết chết một con người khác. Cô sợ điều ấy. Cô chẳng hề muốn phải làm vậy. Nhưng chính vì thế, cô lại càng không thể để cậu gánh chịu nỗi đau đó một mình."
     },
     {
       "type": "narration",
@@ -1533,7 +1469,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Sau bữa ăn, đích thân bếp trưởng tươi cười bước vào, bưng theo những cốc cà phê đầy kem và đường. Đợi cả nhóm uống cạn cà phê, họ mới quay lại bàn bạc cách đối phó với Halcyon. Chẳng biết có phải do đường huyết tăng cao hay nhờ tác dụng thư giãn của giờ nghỉ mà họ nhanh chóng nhận ra cuộc thảo luận đang đi vào ngõ cụt. Suy cho cùng, nãy giờ họ đã lạc đề hơi xa."
+      "text": "Sau bữa ăn, đích thân bếp trưởng tươi cười bước vào, bưng theo những cốc cà phê đầy kem và đường. Đợi cả nhóm uống cạn cà phê, họ mới quay lại bàn bạc cách đối phó với Halcyon. Chẳng biết có phải do đường huyết tăng cao hay nhờ tác dụng thư giãn của giờ nghỉ mà họ nhanh chóng nhận ra cuộc thảo luận đang đi vào ngõ cụt. Dẫu sao, nãy giờ họ đã lạc đề hơi xa."
     },
     {
       "type": "dialogue",
@@ -1569,7 +1505,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Các Xử Lý Viên khác đồng loạt ồ lên vỡ lẽ. Họ có sẵn một thứ vũ khí như vậy. Một thứ vũ khí có thể đánh trúng cùng một điểm với độ chính xác tuyệt đối, mà chẳng gây hại gì cho Xử Lý Viên."
+      "text": "Các Processor khác đồng loạt ồ lên vỡ lẽ. Họ có sẵn một thứ vũ khí như vậy. Một thứ vũ khí có thể đánh trúng cùng một điểm với độ chính xác tuyệt đối, mà chẳng gây hại gì cho Processor."
     },
     {
       "type": "narration",
@@ -1657,7 +1593,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Họ không thể phát triển một loại vũ khí mới tinh trong khoảng thời gian ngắn ngủi như vậy, nhưng họ đã kịp chế cháo một món vũ khí ứng biến dựa trên trang bị có sẵn. Thật may mắn khi họ có dư phụ tùng để làm việc đó. Suy cho cùng, trong cả đơn vị chỉ có duy nhất một Xử Lý Viên sử dụng loại vũ khí *này*, nên kho phụ tùng vẫn còn thừa mứa."
+      "text": "Họ không thể phát triển một loại vũ khí mới tinh trong khoảng thời gian ngắn ngủi như vậy, nhưng họ đã kịp chế cháo một món vũ khí ứng biến dựa trên trang bị có sẵn. Thật may mắn khi họ có dư phụ tùng để làm việc đó. Dẫu sao, trong cả đơn vị chỉ có duy nhất một Processor sử dụng loại vũ khí *này*, nên kho phụ tùng vẫn còn thừa mứa."
     },
     {
       "type": "narration",
@@ -1669,7 +1605,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Trong khi đó, bản thân các búa đóng cọc bị bung ra như thể bị hất văng, và vì không còn gì giữ cố định, các thanh cọc bị bẻ ngoặt sang một bên. Trông chẳng khác nào loại lao pilum mà binh lính của một đế chế cổ đại từng dùng để vô hiệu hóa khiên của quân địch. Các thanh cọc uốn cong hệt như ngọn lao pilum, dồn áp lực lên phần chuôi đang giữ lưỡi dao cao tần và ép nó lún sâu hơn nữa vào lớp giáp tháp pháo… Dẫu vậy, đây lại là hiệu ứng ngoài dự kiến của các Xử Lý Viên."
+      "text": "Trong khi đó, bản thân các búa đóng cọc bị bung ra như thể bị hất văng, và vì không còn gì giữ cố định, các thanh cọc bị bẻ ngoặt sang một bên. Trông chẳng khác nào loại lao pilum mà binh lính của một đế chế cổ đại từng dùng để vô hiệu hóa khiên của quân địch. Các thanh cọc uốn cong hệt như ngọn lao pilum, dồn áp lực lên phần chuôi đang giữ lưỡi dao cao tần và ép nó lún sâu hơn nữa vào lớp giáp tháp pháo… Dẫu vậy, đây lại là hiệu ứng ngoài dự kiến của các Processor."
     },
     {
       "type": "dialogue",
@@ -1997,7 +1933,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Tôi cần phải dâng hoa và khóc cho cô ấy một cách đàng hoàng, vào mỗi dịp sinh nhật và mỗi ngày giỗ. Hằng năm, cho tới khi tôi nhắm mắt xuôi tay… Vậy nên tôi chưa thể chết được. Chưa thể, cho tới khi tôi làm được điều đó.”"
+      "text": "“Tôi cần phải dâng hoa và khóc cho cô ấy cho tử tế đàng hoàng, vào mỗi dịp sinh nhật và mỗi ngày giỗ. Hằng năm, cho tới khi tôi nhắm mắt xuôi tay… Vậy nên tôi chưa thể chết được. Chưa thể, cho tới khi tôi làm được điều đó.”"
     },
     {
       "type": "narration",
@@ -2035,7 +1971,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhưng tên Tử Thần đó đã thoát khỏi địa ngục ấy. Vậy nên cô cũng phải tự tìm lối thoát cho mình thôi. Suy cho cùng, đến thằng ngốc đó còn làm được, thì chẳng có lý nào cô lại không làm được cả."
+      "text": "Nhưng tên Tử Thần đó đã thoát khỏi địa ngục ấy. Vậy nên cô cũng phải tự tìm lối thoát cho mình thôi. Dẫu sao, đến thằng ngốc đó còn làm được, thì chẳng có lý nào cô lại không làm được cả."
     },
     {
       "type": "dialogue",

@@ -77,7 +77,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Con đã thuyết phục được các Eighty-Six hợp tác với mình. Con sẽ dẫn dắt họ và chặn đánh Legion. Với tư cách là Handler của họ, con sẽ chỉ huy—”"
+      "text": "“Con đã thuyết phục được các Eighty-Six hợp tác với mình. Con sẽ dẫn dắt họ và chặn đánh Legion. Đứng trên cương vị Handler của họ, con sẽ chỉ huy—”"
     },
     {
       "type": "dialogue",

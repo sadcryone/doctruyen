@@ -33,7 +33,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Suy cho cùng, cô cũng chỉ là một Linh vật thôi mà. Tại sao cô lại thấy mình phải chịu trách nhiệm cho lũ Eighty-Six, cho những kẻ đơn thuần chỉ là binh lính chứ?”"
+      "text": "“Cô rốt cuộc cũng chỉ là một Linh vật thôi mà. Tại sao cô lại thấy mình phải chịu trách nhiệm cho lũ Eighty-Six, cho những kẻ đơn thuần chỉ là binh lính chứ?”"
     },
     {
       "type": "scene-break",
@@ -53,7 +53,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ông ta kiềm nén và che giấu cảm xúc lẫn biểu cảm của mình một cách hoàn hảo, đến mức ngay cả trái tim ông cũng chẳng nhận ra những biến chuyển ấy. Tất cả những gì ông luôn trưng ra trước người khác, và có lẽ cả trước chính bản thân mình, chỉ là một lớp vỏ bọc của lý trí tỉnh táo và sự lạnh lùng tàn nhẫn."
+      "text": "Ông ta kiềm nén và che giấu cảm xúc lẫn nét mặt kín kẽ tuyệt đối, đến mức ngay cả trái tim ông cũng chẳng nhận ra những biến chuyển ấy. Tất cả những gì ông luôn trưng ra trước người khác, và có lẽ cả trước chính bản thân mình, chỉ là một lớp vỏ bọc của lý trí tỉnh táo và sự lạnh lùng tàn nhẫn."
     },
     {
       "type": "narration",
@@ -133,7 +133,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Kẻ đồ sát Legion chiến đấu một cách liều mạng bất chấp bản thân vì người chồng quá cố, tựa như thể cô lúc nào cũng khoác trên mình bộ tang phục."
+      "text": "Kẻ đồ sát Legion lao vào chiến đấu bất chấp mạng sống vì người chồng quá cố, tựa như thể cô lúc nào cũng khoác trên mình bộ tang phục."
     },
     {
       "type": "narration",

@@ -429,7 +429,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Xét cho cùng, Frederica từng có tiền án lẻn theo các chiến dịch sinh tử rồi mà. Cô bé phồng má lên đầy hờn dỗi. Fido đang trốn sau lưng cô bé thì run lên bần bật thấy rõ, khẽ phát ra một tiếng \"Pi...\" đầy lo lắng. Ngay cả Kurena cũng hiểu được nó đang cố nói rằng tất nhiên nó sẽ không làm thế đâu. Cái run rẩy đó chắc là cách gật đầu đầy căng thẳng theo kiểu của nó."
+      "text": "Mà cũng phải thôi, Frederica từng có tiền án lẻn theo các chiến dịch sinh tử rồi mà. Cô bé phồng má lên đầy hờn dỗi. Fido đang trốn sau lưng cô bé thì run lên bần bật thấy rõ, khẽ phát ra một tiếng \"Pi...\" đầy lo lắng. Ngay cả Kurena cũng hiểu được nó đang cố nói rằng tất nhiên nó sẽ không làm thế đâu. Cái run rẩy đó chắc là cách gật đầu đầy căng thẳng theo kiểu của nó."
     },
     {
       "type": "dialogue",

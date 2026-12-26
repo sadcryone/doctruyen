@@ -101,7 +101,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Thế hệ nào cũng có vài đứa trẻ không thể bật tắt dị năng của mình một cách thuần thục. Và những đứa trẻ như vậy thường sẽ học cách làm điều đó từ cha mẹ hoặc những người họ hàng lớn tuổi hơn.”"
+      "text": "“Thế hệ nào cũng có vài đứa trẻ không thể bật tắt dị năng của mình thuần thục. Và những đứa trẻ như vậy thường sẽ học cách làm điều đó từ cha mẹ hoặc những người họ hàng lớn tuổi hơn.”"
     },
     {
       "type": "narration",

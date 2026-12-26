@@ -265,7 +265,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Bên ngoài bỗng ồn ào một cách kỳ lạ. Mẹ cậu vén rèm nhìn ra ngoài, rồi quay lại với gương mặt tái mét."
+      "text": "Bên ngoài bỗng ồn ào lạ thường. Mẹ cậu vén rèm nhìn ra ngoài, rồi quay lại với gương mặt tái mét."
     },
     {
       "type": "dialogue",
@@ -305,11 +305,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Bà đã chiến đấu một cách trong sáng chống lại sự phân biệt đối xử, giành được chiến thắng cao quý, thế nhưng sau cùng lại chẳng được tính là một phần của giới thường dân. Họ coi bà là một trong những kẻ áp bức tàn ác và ti tiện — chẳng vì lý do nào khác ngoài việc bà là công chúa của hoàng tộc bị căm ghét."
+      "text": "Bà đã chiến đấu quang minh chính đại chống lại sự phân biệt đối xử, giành được chiến thắng cao quý, thế nhưng sau cùng lại chẳng được tính là một phần của giới thường dân. Họ coi bà là một trong những kẻ áp bức tàn ác và ti tiện — chẳng vì lý do nào khác ngoài việc bà là công chúa của hoàng tộc bị căm ghét."
     },
     {
       "type": "narration",
-      "text": "Phải rồi. Suy cho cùng, trong mắt người dân, Thánh Magnolia cũng chẳng qua chỉ là một kẻ ngoại lai không thuộc về bọn họ mà thôi."
+      "text": "Phải rồi. Dẫu sao trong mắt dân chúng, Thánh Magnolia cũng chẳng qua chỉ là một kẻ ngoại lai không thuộc về bọn họ mà thôi."
     }
   ]
 });

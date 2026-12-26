@@ -117,7 +117,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin và đồng đội cũng cảm thấy mình đã thất bại trong việc ngăn chặn thảm họa này kịp lúc. Suy cho cùng, họ đã nhìn thấy một tháp Pháo Điện Từ Gia Tốc trước cả Svenja và Gilweise hơn một tháng trời. Trong Chiến dịch Ngọn Tháp Ảo Ảnh—và ngay trong lần xuất quân đầu tiên của Lữ đoàn Biệt kích ở Chiến dịch Mê Cung Ngầm Charité. Giá như họ đoán trước được tên lửa vệ tinh, giá như họ nhìn thấy đại họa này ập đến ngay từ lúc đó…"
+      "text": "Shin và đồng đội cũng cảm thấy mình đã thất bại trong việc ngăn chặn thảm họa này kịp lúc. Dẫu sao thì, họ đã nhìn thấy một tháp Pháo Điện Từ Gia Tốc trước cả Svenja và Gilweise hơn một tháng trời. Trong Chiến dịch Ngọn Tháp Ảo Ảnh—và ngay trong lần xuất quân đầu tiên của Lữ đoàn Biệt kích ở Chiến dịch Mê Cung Ngầm Charité. Giá như họ đoán trước được tên lửa vệ tinh, giá như họ nhìn thấy đại họa này ập đến ngay từ lúc đó…"
     },
     {
       "type": "narration",
@@ -445,7 +445,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Shin tiếp tục nói một cách dửng dưng—như thể cậu thực sự, chân thành chẳng mảy may bận tâm, giọng nói phản ánh rõ sự thờ ơ tuyệt đối của cậu dành cho Cộng hòa."
+      "text": "Shin vẫn nói tỉnh bơ—như thể cậu thực sự, chân thành chẳng mảy may bận tâm, giọng nói phản ánh rõ sự thờ ơ tuyệt đối của cậu dành cho Cộng hòa."
     },
     {
       "type": "dialogue",
@@ -457,7 +457,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Ngay từ đầu, tôi chưa bao giờ muốn—và cũng sẽ không bao giờ chọn—trả thù người dân Cộng hòa. Từ hồi còn ở Khu Tám Mươi Sáu, tôi đã chẳng thèm quan tâm tới họ đến mức ấy rồi, và giờ thì lại càng không. Tôi không muốn cứu họ, nhưng tôi cũng chẳng muốn nhìn thấy họ chết. Vì vậy, càng ít dính dáng đến họ bao nhiêu thì càng tốt cho tôi bấy nhiêu.”"
+      "text": "“Ngay từ đầu, tôi chưa bao giờ muốn—và cũng sẽ không bao giờ chọn—trả thù người dân Cộng hòa. Từ hồi còn ở Khu 86, tôi đã chẳng thèm quan tâm tới họ đến mức ấy rồi, và giờ thì lại càng không. Tôi không muốn cứu họ, nhưng tôi cũng chẳng muốn nhìn thấy họ chết. Vì vậy, càng ít dính dáng đến họ bao nhiêu thì càng tốt cho tôi bấy nhiêu.”"
     },
     {
       "type": "narration",
@@ -565,7 +565,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Hồi còn ở Khu Tám Mươi Sáu, cậu vừa căm hận lũ lợn trắng, vừa khinh bỉ chúng gấp bội. Và bây giờ vẫn thế. Nhưng bộ dạng của lũ lợn trắng lúc này đơn giản là quá mức xấu xí. Quá đỗi thảm hại."
+      "text": "Hồi còn ở Khu 86, cậu vừa căm hận lũ lợn trắng, vừa khinh bỉ chúng gấp bội. Và bây giờ vẫn thế. Nhưng bộ dạng của lũ lợn trắng lúc này đơn giản là quá mức xấu xí. Quá đỗi thảm hại."
     },
     {
       "type": "narration",
@@ -733,7 +733,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "…Đợt càn quét của Legion đã tàn sát gia đình và cướp đi nhà cửa của họ. Tất cả bọn họ đều bị nghiền nát một cách tàn nhẫn và thảm khốc dưới cơn sóng thần kim loại cuộn trào ấy. Và kết cục là nước Cộng hòa đã sụp đổ tan hoang một lần trong vô vọng."
+      "text": "…Đợt càn quét của Legion đã tàn sát gia đình và cướp đi nhà cửa của họ. Tất cả bọn họ đều bị nghiền nát tàn nhẫn và thảm khốc dưới cơn sóng thần kim loại cuộn trào ấy. Và kết cục là nước Cộng hòa đã sụp đổ tan hoang một lần trong vô vọng."
     },
     {
       "type": "narration",
@@ -761,7 +761,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cậu cảm thấy lẽ ra mình nên nghĩ rằng họ đáng đời lắm, nhưng cậu lại không nghĩ vậy. Song đồng thời, cậu cũng không thể ghép chồng hình ảnh đau đớn của bản thân thuở nhỏ lên bọn họ được. Bởi vì suy cho cùng…"
+      "text": "Cậu cảm thấy lẽ ra mình nên nghĩ rằng họ đáng đời lắm, nhưng cậu lại không nghĩ vậy. Song đồng thời, cậu cũng không thể ghép chồng hình ảnh đau đớn của bản thân thuở nhỏ lên bọn họ được. Bởi vì vốn dĩ…"
     },
     {
       "type": "dialogue",
@@ -801,7 +801,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Họ thậm chí không dám đối mặt với thứ mà họ thực sự sợ hãi: quân Legion đang đe dọa họ. Họ chỉ biết ngoảnh mặt đi—trốn tránh cả Legion lẫn nỗi sợ của chính mình đối với chúng. Và kết quả của điều đó là bức tường Gran Mur. Là các trại tập trung. Là Khu Tám Mươi Sáu và những Eighty-Six."
+      "text": "Họ thậm chí không dám đối mặt với thứ mà họ thực sự sợ hãi: quân Legion đang đe dọa họ. Họ chỉ biết ngoảnh mặt đi—trốn tránh cả Legion lẫn nỗi sợ của chính mình đối với chúng. Và kết quả của điều đó là bức tường Gran Mur. Là các trại tập trung. Là Khu 86 và những Eighty-Six."
     },
     {
       "type": "narration",
@@ -861,7 +861,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Những bức tường giáp ranh Khu Tám Mươi Sáu đều đã bị phá hủy trong cuộc đại tấn công, chỉ còn sót lại vài tòa nhà và đài quan sát. Đứng trên một trong số đó là Snow Witch, và Anju hiện đang tựa lưng vào lớp giáp của nó, phóng tầm mắt nhìn vào bên trong bức tường."
+      "text": "Những bức tường giáp ranh Khu 86 đều đã bị phá hủy trong cuộc đại tấn công, chỉ còn sót lại vài tòa nhà và đài quan sát. Đứng trên một trong số đó là Snow Witch, và Anju hiện đang tựa lưng vào lớp giáp của nó, phóng tầm mắt nhìn vào bên trong bức tường."
     },
     {
       "type": "narration",
@@ -881,7 +881,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cô có muốn quay lại đây không? Ừm, không hẳn. Chẳng có cảm giác gì giống như đang trở về nhà, và cô cũng chẳng thấy hoài niệm bao nhiêu. Đây chỉ là đất nước nơi cô được sinh ra. So với Khu Tám Mươi Sáu phủ đầy cây cỏ hoang dại thì nơi đây thật bằng phẳng, và đến bây giờ, cô đã quen thuộc với Sankt Jeder ở Liên bang cùng các thành phố lân cận hơn nhiều rồi."
+      "text": "Cô có muốn quay lại đây không? Ừm, không hẳn. Chẳng có cảm giác gì giống như đang trở về nhà, và cô cũng chẳng thấy hoài niệm bao nhiêu. Đây chỉ là đất nước nơi cô được sinh ra. So với Khu 86 phủ đầy cây cỏ hoang dại thì nơi đây thật bằng phẳng, và đến bây giờ, cô đã quen thuộc với Sankt Jeder ở Liên bang cùng các thành phố lân cận hơn nhiều rồi."
     },
     {
       "type": "narration",
@@ -1089,7 +1089,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Đó chính là chàng trai Eighty-Six từng kể cho cậu nghe đôi chút về người cha đã hy sinh tại Khu Tám Mươi Sáu của cậu. Người đã bảo cậu hãy tin tưởng cha mình, bởi ông đã làm điều đúng đắn. Đó là những lời mà ngoài mẹ cậu ra, chưa từng có ai khác chịu nói với cậu."
+      "text": "Đó chính là chàng trai Eighty-Six từng kể cho cậu nghe đôi chút về người cha đã hy sinh tại Khu 86 của cậu. Người đã bảo cậu hãy tin tưởng cha mình, bởi ông đã làm điều đúng đắn. Đó là những lời mà ngoài mẹ cậu ra, chưa từng có ai khác chịu nói với cậu."
     },
     {
       "type": "image",
@@ -1679,7 +1679,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Theo báo cáo của Sư đoàn Thiết giáp số 1, cuộc di tản thường dân Cộng hòa đang diễn ra suôn sẻ. Vì Sư đoàn Thiết giáp số 2 của Siri được triển khai quanh khu vực trước đây từng là Khu Tám Mươi Sáu, từ đó họ không nhìn thấy được cả Gran Mur lẫn chiến tuyến của Liên bang, nên họ chỉ có thể phỏng đoán tình hình."
+      "text": "Theo báo cáo của Sư đoàn Thiết giáp số 1, cuộc di tản thường dân Cộng hòa đang diễn ra suôn sẻ. Vì Sư đoàn Thiết giáp số 2 của Siri được triển khai quanh khu vực trước đây từng là Khu 86, từ đó họ không nhìn thấy được cả Gran Mur lẫn chiến tuyến của Liên bang, nên họ chỉ có thể phỏng đoán tình hình."
     },
     {
       "type": "narration",
@@ -1771,7 +1771,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "thought",
-      "text": "Suy cho cùng, chúng ta chưa từng cứu được họ."
+      "text": "Dẫu sao thì, chúng ta chưa từng cứu được họ."
     },
     {
       "type": "narration",
@@ -1867,7 +1867,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Vì lẽ đó, điều tất yếu xảy ra là dù vẫn chưa sánh ngang được với Morpho, nó vẫn là một tháp pháo khổng lồ có khả năng phóng những viên đạn cực lớn ở vận tốc cực cao—đồng nghĩa kích thước của nó đồ sộ đến mức việc di chuyển giữa các vị trí trở thành vấn đề nan giải. Và vì đây là vũ khí của Liên bang đặt ưu tiên bảo vệ lãnh thổ lên hàng đầu, giải pháp được đề xuất cho bài toán ấy là tận dụng mạng lưới đường sắt trải rộng khắp đất nước. Suy cho cùng, đường sắt ngay từ đầu đã được xây dựng để vận chuyển khối lượng lớn."
+      "text": "Vì lẽ đó, điều tất yếu xảy ra là dù vẫn chưa sánh ngang được với Morpho, nó vẫn là một tháp pháo khổng lồ có khả năng phóng những viên đạn cực lớn ở vận tốc cực cao—đồng nghĩa kích thước của nó đồ sộ đến mức việc di chuyển giữa các vị trí trở thành vấn đề nan giải. Và vì đây là vũ khí của Liên bang đặt ưu tiên bảo vệ lãnh thổ lên hàng đầu, giải pháp được đề xuất cho bài toán ấy là tận dụng mạng lưới đường sắt trải rộng khắp đất nước. Dẫu sao thì, đường sắt ngay từ đầu đã được xây dựng để vận chuyển khối lượng lớn."
     },
     {
       "type": "narration",
@@ -1907,7 +1907,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Với nòng pháo dài ba mươi mét đang khóa chặt vào tọa độ mục tiêu dự kiến, con Morpho thoáng bị phân tâm bởi cảnh báo từ radar của mình. Đây là một đơn vị Legion đạt được trí tuệ nhờ tích hợp mạng lưới thần kinh của một con người đã chết—một Kẻ Chăn Cừu, theo cách loài người gọi chúng. Cũng như nhiều Kẻ Chăn Cừu khác, trú ngụ bên trong nó là nhân cách của một con người đã bỏ mạng tại Khu Tám Mươi Sáu, một đơn vị chỉ huy của đạo quân bóng ma này."
+      "text": "Với nòng pháo dài ba mươi mét đang khóa chặt vào tọa độ mục tiêu dự kiến, con Morpho thoáng bị phân tâm bởi cảnh báo từ radar của mình. Đây là một đơn vị Legion đạt được trí tuệ nhờ tích hợp mạng lưới thần kinh của một con người đã chết—một Kẻ Chăn Cừu, theo cách loài người gọi chúng. Cũng như nhiều Kẻ Chăn Cừu khác, trú ngụ bên trong nó là nhân cách của một con người đã bỏ mạng tại Khu 86, một đơn vị chỉ huy của đạo quân bóng ma này."
     },
     {
       "type": "narration",

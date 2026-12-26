@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Những đơn vị đầu tiên rút lui và trở về lãnh thổ Liên bang là lực lượng hậu cần cùng bộ binh cơ động chậm. Tiếp theo là các cỗ Reginleif tốc độ cao cùng những chiếc Scavenger bám theo sau. Trong quá trình đó, họ hội quân với các cỗ Vánagandr vốn ở lại chốt giữ tại những vị trí trọng yếu nhờ sở hữu khả năng phòng ngự lẫn hỏa lực vượt trội nhất. Họ bắt liên lạc, đón các đơn vị này đi cùng, rồi rút lui qua màn đêm mùa thu một cách nhanh chóng và trơn tru."
+      "text": "Những đơn vị đầu tiên rút lui và trở về lãnh thổ Liên bang là lực lượng hậu cần cùng bộ binh cơ động chậm. Tiếp theo là các cỗ Reginleif tốc độ cao cùng những chiếc Scavenger bám theo sau. Trong quá trình đó, họ hội quân với các cỗ Vánagandr vốn ở lại chốt giữ tại những vị trí trọng yếu nhờ sở hữu khả năng phòng ngự lẫn hỏa lực vượt trội nhất. Họ bắt liên lạc, đón các đơn vị này đi cùng, rồi rút lui qua màn đêm mùa thu nhanh chóng và trơn tru."
     },
     {
       "type": "narration",
@@ -337,7 +337,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "radio",
-      "text": "“Để tôi nói cho cô nghe một chuyện, Đại tá Milizé. Đại tá Wenzel không đủ sành sỏi về chính trị để tự nói với cô đâu; quân đội và binh sĩ suy cho cùng chỉ là công cụ để cai trị. Ý nghĩa tồn tại của họ không nằm ở việc đánh bại kẻ thù. Tôi chẳng có tư cách phán xét xem cô là công cụ của Cộng hòa hay là Nữ hoàng của các Eighty-Six. Nhưng dù cô chọn đứng về phía nào, hãy dùng trí tuệ và chiến thắng của mình vì họ.”"
+      "text": "“Để tôi nói cho cô nghe một chuyện, Đại tá Milizé. Đại tá Wenzel không đủ sành sỏi về chính trị để tự nói với cô đâu; quân đội và binh sĩ rốt cuộc chỉ là công cụ để cai trị. Ý nghĩa tồn tại của họ không nằm ở việc đánh bại kẻ thù. Tôi chẳng có tư cách phán xét xem cô là công cụ của Cộng hòa hay là Nữ hoàng của các Eighty-Six. Nhưng dù cô chọn đứng về phía nào, hãy dùng trí tuệ và chiến thắng của mình vì họ.”"
     },
     {
       "type": "radio",
@@ -401,7 +401,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Suy cho cùng, chính cô là người đã khăng khăng rằng Liên bang có nghĩa vụ không được bỏ rơi các Eighty-Six. Vậy nên đây là trách nhiệm của cô."
+      "text": "Chính cô là người đã khăng khăng rằng Liên bang có nghĩa vụ không được bỏ rơi các Eighty-Six. Vậy nên đây là trách nhiệm của cô."
     },
     {
       "type": "radio",
@@ -545,7 +545,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "dialogue",
-      "text": "“Phải rồi, dĩ nhiên là các người chẳng bảo vệ đâu. Suy cho cùng các người là Eighty-Six mà.” Một kẻ trong đám đông lẩm bẩm, đủ lớn để nghe thấy nhưng lại lẩn khuất giữa đám người để không bị nhận diện."
+      "text": "“Phải rồi, dĩ nhiên là các người chẳng bảo vệ đâu. Các người vốn là Eighty-Six mà.” Một kẻ trong đám đông lẩm bẩm, đủ lớn để nghe thấy nhưng lại lẩn khuất giữa đám người để không bị nhận diện."
     },
     {
       "type": "thought",
@@ -869,7 +869,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ngay khoảnh khắc đó, Dustin theo phản xạ định mở nắp buồng lái của Sagittarius. Suy cho cùng, cậu là một quân nhân Cộng hòa. Shin là quân nhân Liên bang không có nghĩa vụ với đám thường dân này, và không thể bắt cậu ấy chĩa súng vào người dân nước khác. Thế nhưng một người lính Eighty-Six lại phải nhẫn nhịn kiềm chế bản thân, chưa kể còn đưa ra lời khuyên khi cậu ấy hoàn toàn không có bổn phận phải làm vậy."
+      "text": "Ngay khoảnh khắc đó, Dustin theo phản xạ định mở nắp buồng lái của Sagittarius. Dẫu sao thì, cậu là một quân nhân Cộng hòa. Shin là quân nhân Liên bang không có nghĩa vụ với đám thường dân này, và không thể bắt cậu ấy chĩa súng vào người dân nước khác. Thế nhưng một người lính Eighty-Six lại phải nhẫn nhịn kiềm chế bản thân, chưa kể còn đưa ra lời khuyên khi cậu ấy hoàn toàn không có bổn phận phải làm vậy."
     },
     {
       "type": "narration",
@@ -1207,7 +1207,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Bởi suy cho cùng — nếu họ để ý nghĩ rằng việc mình phải chịu đựng đau đớn, dày vò và thảm cảnh này là do chính mình tự chuốc lấy, là quả báo do chính họ gây ra len lỏi vào đầu, thì toàn bộ nỗi đau, sự dày vò và lòng tự thương hại ấy sẽ trở nên quá sức chịu đựng."
+      "text": "Bởi rốt cuộc — nếu họ để ý nghĩ rằng việc mình phải chịu đựng đau đớn, dày vò và thảm cảnh này là do chính mình tự chuốc lấy, là quả báo do chính họ gây ra len lỏi vào đầu, thì toàn bộ nỗi đau, sự dày vò và lòng tự thương hại ấy sẽ trở nên quá sức chịu đựng."
     },
     {
       "type": "thought",

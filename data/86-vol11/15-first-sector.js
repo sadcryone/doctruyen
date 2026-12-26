@@ -9,7 +9,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Sau khi lục quân Cộng hòa bị xóa sổ chín năm về trước, binh lính Cộng hòa hiện tại chẳng kế thừa được truyền thống mà cũng chẳng giữ nổi chút tôn nghiêm nào của nó. Suy cho cùng, đám lính ấy chỉ tồn tại để lấp đầy quân số mà thôi."
+      "text": "Sau khi lục quân Cộng hòa bị xóa sổ chín năm về trước, binh lính Cộng hòa hiện tại chẳng kế thừa được truyền thống mà cũng chẳng giữ nổi chút tôn nghiêm nào của nó. Vốn dĩ, đám lính ấy chỉ tồn tại để lấp đầy quân số mà thôi."
     },
     {
       "type": "narration",

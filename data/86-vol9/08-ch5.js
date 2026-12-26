@@ -169,7 +169,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Xét cho cùng, đó là kết quả của nền giáo dục. Mà giáo dục, theo một khía cạnh nào đó, cũng có thể xem là tẩy não."
+      "text": "Suy rộng ra, đó là kết quả của nền giáo dục. Mà giáo dục, theo một khía cạnh nào đó, cũng có thể xem là tẩy não."
     },
     {
       "type": "narration",
@@ -373,7 +373,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô từng nghe kể chuyện đó đã xảy ra ở các nước khác khi tội ác tại Khu Tám Mươi Sáu bị phơi bày. Cộng hòa—kẻ đã đẩy thảm kịch lên đầu các Eighty-Six—đã phải mang vết nhơ ngàn đời không gột rửa nổi."
+      "text": "Cô từng nghe kể chuyện đó đã xảy ra ở các nước khác khi tội ác tại Khu 86 bị phơi bày. Cộng hòa—kẻ đã đẩy thảm kịch lên đầu các Eighty-Six—đã phải mang vết nhơ ngàn đời không gột rửa nổi."
     },
     {
       "type": "dialogue",
@@ -501,7 +501,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Chúng tôi đã nghe và tiếp nhận tuyên bố từ phía Liên bang. Chúng tôi đánh giá cao sự nhanh trí và thiện chí của cô, Nữ Hoàng thông thái của Lữ đoàn Biệt kích.”"
+      "text": "“Chúng tôi đã nghe và tiếp nhận tuyên bố từ phía Liên bang. Chúng tôi đánh giá cao sự nhanh trí và thiện chí của cô, Nữ hoàng thông thái của Lữ đoàn Biệt kích.”"
     },
     {
       "type": "narration",
@@ -521,7 +521,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Cô biết Hilnå và các Teshat đối xử với mình đầy kính trọng, nhưng dù vậy—trước hết và trên hết, Lena vẫn là chỉ huy chiến thuật của Lữ đoàn Biệt kích. Là Nữ Hoàng Đẫm Máu của họ. Các Eighty-Six là đồng đội, là cấp dưới của cô, và giữ cho họ an toàn là ưu tiên hàng đầu."
+      "text": "Cô biết Hilnå và các Teshat đối xử với mình đầy kính trọng, nhưng dù vậy—trước hết và trên hết, Lena vẫn là chỉ huy chiến thuật của Lữ đoàn Biệt kích. Là Nữ hoàng Đẫm Máu của họ. Các Eighty-Six là đồng đội, là cấp dưới của cô, và giữ cho họ an toàn là ưu tiên hàng đầu."
     },
     {
       "type": "dialogue",
@@ -677,7 +677,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Bắn chết người khác chẳng phải chuyện xa lạ với Shin. Cậu đã bắn hạ không biết bao nhiêu đồng đội bị thương nặng nhưng vẫn còn thoi thóp. Cậu ban cho họ sự giải thoát của cái chết. Đã có nhiều lần trên chiến trường Khu Tám Mươi Sáu, và thậm chí cả ở Liên bang, bất cứ khi nào cần thiết."
+      "text": "Bắn chết người khác chẳng phải chuyện xa lạ với Shin. Cậu đã bắn hạ không biết bao nhiêu đồng đội bị thương nặng nhưng vẫn còn thoi thóp. Cậu ban cho họ sự giải thoát của cái chết. Đã có nhiều lần trên chiến trường Khu 86, và thậm chí cả ở Liên bang, bất cứ khi nào cần thiết."
     },
     {
       "type": "narration",
@@ -909,7 +909,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vậy nên họ buộc phải chiến thắng. Mà một chiến thắng bình thường thôi là chưa đủ. Họ phải thắng một cách áp đảo, vang dội đến mức cả thế giới không thể làm ngơ."
+      "text": "Vậy nên họ buộc phải chiến thắng. Mà một chiến thắng bình thường thôi là chưa đủ. Họ phải thắng áp đảo tuyệt đối, vang dội đến mức cả thế giới không thể làm ngơ."
     },
     {
       "type": "narration",
@@ -1021,7 +1021,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Suy cho cùng, con đường duy nhất của chúng ta… là để lời nguyền này trói buộc và thúc đẩy ta tiến bước.”"
+      "text": "“Rốt cuộc, con đường duy nhất của chúng ta… là để lời nguyền này trói buộc và thúc đẩy ta tiến bước.”"
     },
     {
       "type": "scene-break",
@@ -1253,7 +1253,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Phải,” Lena đáp không chút chần chừ. “Tôi nhận thức rõ điều đó, và mệnh lệnh của tôi vẫn không đổi, Thiếu tá. Với tư cách là Nữ Hoàng phục vụ dưới trướng họ.”"
+      "text": "“Phải,” Lena đáp không chút chần chừ. “Tôi nhận thức rõ điều đó, và mệnh lệnh của tôi vẫn không đổi, Thiếu tá. Với tư cách là Nữ hoàng phục vụ dưới trướng họ.”"
     },
     {
       "type": "thought",
@@ -1261,7 +1261,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "thought",
-      "text": "Bởi ta là Nữ Hoàng của Eighty-Six—và là chiến hữu của họ."
+      "text": "Bởi ta là Nữ hoàng của Eighty-Six—và là chiến hữu của họ."
     },
     {
       "type": "narration",
@@ -1269,63 +1269,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "radio",
-      "text": "“Thế thì phiền rồi đây, Đại tá Milizé. Ngay từ đầu chính tôi là người đã nói bọn tôi sẽ làm việc này. Nếu cô là Nữ Hoàng của Eighty-Six, thì tôi cũng là người anh cả dẫn dắt Trung đoàn Myrmecoleo. Để một người ngoài như cô gánh tiếng xấu thay cho đàn em của tôi sẽ làm tổn thương lòng tự tôn của chúng tôi lắm… Nếu để cô phải nhận hết tội lỗi cho cuộc tàn sát này chỉ vì cô lỡ miệng ra lệnh thì phiền toái to đấy.”"
-    },
-    {
-      "type": "dialogue",
-      "text": "“…”"
-    },
-    {
-      "type": "radio",
-      "text": "“Chúng tôi nhận lệnh, Nữ Hoàng Bạc. Mọi người, có lệnh rồi đấy, lên đường thôi. Toàn thể Myrmecoleo, xuất kích!”"
-    },
-    {
-      "type": "dialogue",
-      "text": "“Trông cậy cả vào anh đấy, Thủ lĩnh Hiệp sĩ Chu Sa. Toàn bộ các đơn vị Lữ đoàn Biệt kích!”"
-    },
-    {
-      "type": "narration",
-      "text": "Cả hai cùng ban lệnh. Thủ lĩnh Hiệp sĩ Chu Sa truyền lệnh cho đoàn quân kiến sư tử của mình, còn Nữ Hoàng Bạc ra lệnh cho đạo quân xương khô mang danh Valkyrie."
-    },
-    {
-      "type": "radio",
-      "text": "“Xé toạc tầng mây, mở đường cho các Valkyrie tiến bước!”"
-    },
-    {
-      "type": "dialogue",
-      "text": "“Tiếp tục hành quân hết tốc lực, đưa Trauerschwan tới vị trí khai hỏa!”"
-    },
-    {
-      "type": "scene-break",
-      "text": "†"
-    },
-    {
-      "type": "narration",
-      "text": "Xem ra lực lượng chủ lực đã chọc thủng vòng vây của Quân đoàn 3 và tiếp tục tiến quân. Shin nhận ra điều đó qua chuyển động của Legion, dù cậu đang ở rất xa ngoài tiền tuyến của Thánh Quốc để giao chiến với Halcyon."
-    },
-    {
-      "type": "narration",
-      "text": "Các đơn vị tuyến đầu của Legion tách khỏi trận đánh với các sư đoàn thuộc Quân đoàn 3 để kéo về khu phế tích thành phố nơi họ đang giao tranh."
-    },
-    {
-      "type": "dialogue",
-      "text": "“Lena, có một đơn vị Legion đang tập hợp từ hướng tiến quân của lực lượng chủ lực.”"
-    },
-    {
-      "type": "narration",
-      "text": "Đơn vị Legion ấy ít hơn dự đoán. Vì Quân đoàn 3 đã chặn bước tiến của chủ lực, cậu cứ ngỡ Legion sẽ phái một đạo quân đông đảo hơn nhiều tới đánh chặn Lữ đoàn Biệt kích. Có lẽ Quân đoàn 2 đã tung lực lượng kìm chân Legion, hoặc có lẽ trận đánh giữa Legion và Quân đoàn 3 vẫn đang tiếp diễn. Dù là khả năng nào…"
-    },
-    {
-      "type": "dialogue",
-      "text": "“Và tôi nghĩ bên đó khó lòng tránh khỏi việc phải đụng độ ba con trong số chúng. Hãy lệnh cho lực lượng chủ lực chuẩn bị chiến đấu đi.”"
-    },
-    {
-      "type": "radio",
       "text": "“Thế thì phiền đấy, Đại tá Milizé. Ngay từ đầu chính tôi là người mở lời làm việc này. Nếu cô là Nữ hoàng của các Eighty-Six, thì tôi là người anh cả dẫn dắt Trung đoàn Myrmecoleo. Để một người ngoài như cô gánh tiếng xấu thay cho mấy đứa em của tôi thì mất mặt lắm… Sẽ rất phiền nếu chúng tôi để cô chịu tội vạ cho cuộc thảm sát này chỉ vì cô tình cờ ra lệnh cho chúng tôi.”"
     },
     {
       "type": "dialogue",
-      "text": "“…“"
+      "text": "“…”"
     },
     {
       "type": "radio",
@@ -1501,7 +1449,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Đúng là giọng điệu lạnh lùng của Shana. Câu đầu tiên cô ấy nói khi hai người mới gặp. Hồi đó họ lúc nào cũng chí chóe cãi nhau. Kể cả sau khi tất cả đồng đội ở quận đầu tiên tại Khu 86 chết sạch chỉ còn lại hai người, họ vẫn cứ cãi nhau."
+      "text": "Đúng là giọng điệu lạnh lùng của Shana. Câu đầu tiên cô bạn nói khi hai người mới gặp. Hồi đó họ lúc nào cũng chí chóe cãi nhau. Kể cả sau khi tất cả đồng đội ở quận đầu tiên tại Khu 86 chết sạch chỉ còn lại hai người, họ vẫn cứ cãi nhau."
     },
     {
       "type": "thought",
@@ -1913,7 +1861,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Suy cho cùng thì vừa rồi cô cũng điên rồ thật. Shin khẽ liếc nhanh về phía cô."
+      "text": "Mà công nhận vừa rồi cô cũng liều mạng thật. Shin khẽ liếc nhanh về phía cô."
     },
     {
       "type": "dialogue",
@@ -1953,7 +1901,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“…“"
+      "text": "“…”"
     },
     {
       "type": "dialogue",
@@ -2021,7 +1969,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Chừng nào nó còn án ngữ ở đó, sự chú ý của Thánh Quốc bắt buộc phải dồn hết vào nó. Suy cho cùng, lãnh thổ Legion luôn bị lũ Eintagsfliege phong tỏa kín mít, còn khu vực trống cùng hiểm họa tro bụi thì khước từ mọi sự sống bước vào."
+      "text": "Chừng nào nó còn án ngữ ở đó, sự chú ý của Thánh Quốc bắt buộc phải dồn hết vào nó. Vốn dĩ lãnh thổ Legion luôn bị lũ Eintagsfliege phong tỏa kín mít, còn khu vực trống cùng hiểm họa tro bụi thì khước từ mọi sự sống bước vào."
     },
     {
       "type": "paragraph",
@@ -2105,7 +2053,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Suy cho cùng, phía cô cũng đâu có nhàn hạ gì. Cô cũng lao lực rã rời và lo sốt vó cho cậu chứ bộ."
+      "text": "Mà phía cô cũng đâu có nhàn hạ gì cho cam. Cô cũng lao lực rã rời và lo sốt vó cho cậu chứ bộ."
     },
     {
       "type": "paragraph",

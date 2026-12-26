@@ -405,7 +405,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cậu đã ghim kín ống tay áo trái trống không bằng một chiếc kim băng. Một nữ y tá gần đó liếc nhìn khi cậu lấy hai ly cà phê, nhưng thấy cậu dùng khay bưng đi nên cô không nói gì. Điều đó khiến cậu thấy thỏa mãn một cách kỳ lạ."
+      "text": "Cậu đã ghim kín ống tay áo trái trống không bằng một chiếc kim băng. Một nữ y tá gần đó liếc nhìn khi cậu lấy hai ly cà phê, nhưng thấy cậu dùng khay bưng đi nên cô không nói gì. Điều đó khiến cậu thấy thỏa mãn kỳ lạ."
     },
     {
       "type": "narration",
@@ -641,7 +641,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Cách Shin hồi tưởng lại chuyện đó một cách thờ ơ và thẳng thừng khiến Raiden nhíu mày. Nếu là Raiden—chà, nếu bất kỳ ai ở vào vị trí của Shin lúc ấy, họ cũng sẽ bị thông điệp của Phönix làm phân tâm thôi. Và cả những chuyện xảy ra sau đó nữa."
+      "text": "Cách Shin nhắc lại chuyện đó tỉnh bơ không chút né tránh khiến Raiden nhíu mày. Nếu là Raiden—chà, nếu bất kỳ ai ở vào vị trí của Shin lúc ấy, họ cũng sẽ bị thông điệp của Phönix làm phân tâm thôi. Và cả những chuyện xảy ra sau đó nữa."
     },
     {
       "type": "dialogue",
@@ -865,7 +865,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Khi những pháo đài thiên nhiên bất khả xâm phạm đã bị chinh phục mà chẳng có thêm tin tức nào về tình hình quê hương, ngay cả những người lính dày dạn của Liên hiệp Vương quốc và Liên minh cũng khó lòng giữ vững tâm trí. Xét cho cùng, các chiến dịch của Liên bang đối với họ là cuộc chiến của nước khác, và nếu bất kỳ đồng đội nào của họ bỏ mạng lúc này, nó có thể châm ngòi cho xung đột và binh biến. Điều này đồng nghĩa với việc Liên bang không thể tùy tiện đẩy hai đơn vị này ra trận."
+      "text": "Khi những pháo đài thiên nhiên bất khả xâm phạm đã bị chinh phục mà chẳng có thêm tin tức nào về tình hình quê hương, ngay cả những người lính dày dạn của Liên hiệp Vương quốc và Liên minh cũng khó lòng giữ vững tâm trí. Dẫu sao thì, các chiến dịch của Liên bang đối với họ là cuộc chiến của nước khác, và nếu bất kỳ đồng đội nào của họ bỏ mạng lúc này, nó có thể châm ngòi cho xung đột và binh biến. Điều này đồng nghĩa với việc Liên bang không thể tùy tiện đẩy hai đơn vị này ra trận."
     },
     {
       "type": "narration",
@@ -933,7 +933,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Xét cho cùng, mười một năm trước, ngay sau cuộc sơ tán ấy, Cộng hòa đã bắt đầu tống giam các Eighty-Six vào trại tập trung, và tất cả mọi người ở đây trừ cậu và Frederica đều là Eighty-Six, những người thấu hiểu nỗi đau của kiếp sống đó."
+      "text": "Dẫu sao thì, mười một năm trước, ngay sau cuộc sơ tán ấy, Cộng hòa đã bắt đầu tống giam các Eighty-Six vào trại tập trung, và tất cả mọi người ở đây trừ cậu và Frederica đều là Eighty-Six, những người thấu hiểu nỗi đau của kiếp sống đó."
     },
     {
       "type": "dialogue",

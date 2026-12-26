@@ -367,7 +367,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Xét về hệ thống chỉ huy, Tiểu đoàn 3 không có quan hệ cấp bậc trực tiếp với Lữ đoàn Biệt kích, nên chẳng có lý do gì Shin lại kết nối vô tuyến với Hilnå. Thế nhưng giọng của Hilnå vẫn truyền tới tai cậu, vang vọng một cách rõ mồn một."
+      "text": "Về mặt hệ thống chỉ huy, Tiểu đoàn 3 không có quan hệ cấp bậc trực tiếp với Lữ đoàn Biệt kích, nên chẳng có lý do gì Shin lại kết nối vô tuyến với Hilnå. Thế nhưng giọng của Hilnå vẫn truyền tới tai cậu, vang vọng một cách rõ mồn một."
     },
     {
       "type": "narration",
@@ -431,7 +431,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ấy thế mà họ vẫn chưa từng mảy may nghi ngờ. Những đứa trẻ binh sĩ từng bị đày ải vào Khu 86 chết chóc của Cộng hòa, những kẻ đã chiến đấu và bám víu lấy sự sống mà không hề đầu hàng tuyệt vọng. Họ không biết rằng suy cho cùng, chiến tranh chẳng qua chỉ là một thủ đoạn tàn khốc, xấu xí mà con người dùng để giải quyết tranh chấp giữa đồng loại với nhau."
+      "text": "Ấy thế mà họ vẫn chưa từng mảy may nghi ngờ. Những đứa trẻ binh sĩ từng bị đày ải vào Khu 86 chết chóc của Cộng hòa, những kẻ đã chiến đấu và bám víu lấy sự sống mà không hề đầu hàng tuyệt vọng. Họ không biết rằng vốn dĩ, chiến tranh chẳng qua chỉ là một thủ đoạn tàn khốc, xấu xí mà con người dùng để giải quyết tranh chấp giữa đồng loại với nhau."
     },
     {
       "type": "dialogue",
@@ -447,7 +447,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Suy cho cùng, Trung đoàn Tự do Myrmecoleo được lập ra như một công cụ phục vụ cho xung đột. Để giới quý tộc dùng họ giật lại quyền kiểm soát quân đội từ tay giới dân sự. Để dòng máu Pyrope đỏ thẫm cao quý giành lại danh hiệu anh hùng từ tay đứa con lai Onyx. Và để đảm bảo những kẻ mang dòng máu Pyrope nhưng đã tự làm vấy bẩn mình khi chấp nhận làm sĩ quan bình thường vẫn có thể tồn tại như một lực lượng vũ trang, giữ trọn danh dự của người lính."
+      "text": "Vốn dĩ, Trung đoàn Tự do Myrmecoleo được lập ra như một công cụ phục vụ cho xung đột. Để giới quý tộc dùng họ giật lại quyền kiểm soát quân đội từ tay giới dân sự. Để dòng máu Pyrope đỏ thẫm cao quý giành lại danh hiệu anh hùng từ tay đứa con lai Onyx. Và để đảm bảo những kẻ mang dòng máu Pyrope nhưng đã tự làm vấy bẩn mình khi chấp nhận làm sĩ quan bình thường vẫn có thể tồn tại như một lực lượng vũ trang, giữ trọn danh dự của người lính."
     },
     {
       "type": "dialogue",
@@ -511,7 +511,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Mọi thứ luôn diễn ra một cách tự nhiên đến thế, như thể lợi dụng và bị lợi dụng là bản chất cố hữu của thế giới này."
+      "text": "Mọi thứ luôn diễn ra tự nhiên đến thế, như thể lợi dụng và bị lợi dụng là bản chất cố hữu của thế giới này."
     },
     {
       "type": "narration",
@@ -519,7 +519,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Phải rồi. Suy cho cùng, con người—cả thế giới này—đều như thế cả. Lạnh lùng, tàn nhẫn, vô tâm và đê tiện. Đây là nơi mà càng ôm nhiều hy vọng, bạn càng mất mát đau đớn."
+      "text": "Phải rồi. Vốn dĩ, con người—cả thế giới này—đều như thế cả. Lạnh lùng, tàn nhẫn, vô tâm và đê tiện. Đây là nơi mà càng ôm nhiều hy vọng, bạn càng mất mát đau đớn."
     },
     {
       "type": "narration",
@@ -715,7 +715,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ngay khoảnh khắc tiếp theo, nữ sĩ quan kiểm soát ngồi cạnh cô đạp văng chiếc ghế và bật dậy. Cô ta mặc quân phục màu thép, ngụy trang khéo léo khiến Thánh Quốc đinh ninh rằng cô là một nhân viên kiểm soát bình thường. Thoạt nhìn, cô trông giống hệt một con người bằng xương bằng thịt. Thứ duy nhất tố cáo sự khác biệt là màu tóc rực rỡ, đôi mắt vô hồn như thủy tinh. Và tất nhiên, viên tinh thể bán thần kinh khảm trên trán."
+      "text": "Ngay khoảnh khắc tiếp theo, nữ sĩ quan kiểm soát ngồi cạnh cô đạp văng chiếc ghế và bật dậy. Cô ta mặc quân phục màu xanh thép, ngụy trang khéo léo khiến Thánh Quốc đinh ninh rằng cô là một nhân viên kiểm soát bình thường. Thoạt nhìn, cô trông giống hệt một con người bằng xương bằng thịt. Thứ duy nhất tố cáo sự khác biệt là màu tóc rực rỡ, đôi mắt vô hồn như thủy tinh. Và tất nhiên, viên tinh thể bán thần kinh khảm trên trán."
     },
     {
       "type": "narration",
@@ -982,50 +982,6 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
       "text": "Nghe cuộc đối thoại qua vô tuyến và gần như mường tượng ra được nụ cười nhăn nhở khoe răng của gã phi công Vánagandr, Frederica thoáng cảm thấy hơi miễn cưỡng. Nhưng sau khi tận mắt chứng kiến cảnh tượng vừa rồi, cô bé cũng khẽ hé môi nói lời cảm tạ."
     },
     {
-      "type": "narration",
-      "text": "Cô bé đang ngồi trong một khoang điều khiển chân của Trauerschwan, ẩn mình phía sau đội hình Reginleif. Nhóm của Lena vẫn đang trên đường thoát thân, còn những người thay thế cô—các chỉ huy đội—đều đang bận tối mắt giữa trận tiền. Dù chỉ là Linh vật chẳng có chút quyền hạn nào, ít nhất cô cũng nên thay mặt họ cảm ơn một tiếng."
-    },
-    {
-      "type": "narration",
-      "text": "Giáp trước của Vánagandr dư sức đỡ được cả đạn pháo tăng 120 mm, nên tuy có hơi ngứa miệng muốn nhắc nhở bọn họ đừng làm liều, cô cũng tự hiểu nói thế thì thật vô duyên."
-    },
-    {
-      "type": "narration",
-      "text": "Nhưng Svenja, người có lẽ cũng nhìn thấy cảnh tượng hệt như Frederica, đã chen ngang vào sóng liên lạc trước cả khi cô bé kịp mở lời. Mà lại còn chen ngang một cách hết sức vô lễ."
-    },
-    {
-      "type": "radio",
-      "text": "“Thấy chưa hả, đám Eighty-Six?! Những chiếc Vánagandr của Trung đoàn Myrmecoleo sẽ làm khiên chắn cho các ngươi, thế nên cứ việc co ro mà núp ở hàng sau đi! Những chiến mã đỏ thẫm của chúng ta sẽ không để bất kỳ mũi tên hèn hạ nào lọt qua đâu—”"
-    },
-    {
-      "type": "narration",
-      "text": "Frederica quát trả lại ngay lập tức. Sao một con Linh vật của đơn vị khác lại dám ăn nói kiểu đó với họ chứ?!"
-    },
-    {
-      "type": "dialogue",
-      "text": "“Là *giáp trước* của các ngươi thì có! Mấy cỗ Vánagandr chậm chạp ì ạch của các ngươi chỉ giỏi đem ra dựng tường thôi. Mà gạt chuyện đó sang một bên, ngay cả quyền hạn với chính đơn vị mình ngươi còn chẳng có, chứ đừng nói tới quyền ra lệnh cho đơn vị khác. Biết điều thì cúi đầu ngậm miệng lại đi, thứ đồ trang sức tầm thường kia!”"
-    },
-    {
-      "type": "radio",
-      "text": "“Hí?!”"
-    },
-    {
-      "type": "narration",
-      "text": "Dẫu Frederica đã gào lên hết hơi không chút kiêng nể, chất giọng của cô vẫn chỉ là giọng một bé gái mới chớm tuổi thiếu niên. Ấy thế mà vẫn đủ sức khiến Svenja giật nảy mình rúm ró lại, nghe rõ mồn một qua vô tuyến. Khi Frederica nhướng mày lên, đầu dây bên kia lập tức chuyển sang giọng của Gilwiese."
-    },
-    {
-      "type": "radio",
-      "text": "“Ngài nói rất phải. Thành thật xin lỗi vì chúng tôi đã gây nhầm lẫn về hệ thống chỉ huy. Tuy nhiên, tôi rất mong ngài có thể kiềm chế, đừng lớn tiếng với Công chúa của chúng tôi. Cô ấy rất nhạy cảm với tiếng quát tháo.”"
-    },
-    {
-      "type": "dialogue",
-      "text": "“…Chà, ta đoán cũng chẳng có hại gì đâu, vì vốn dĩ chẳng có Processor nào thèm nghe ả ta nói cả.”"
-    },
-    {
-      "type": "narration",
-      "text": "Suy cho cùng, các Eighty-Six hẳn đã quá quen với việc thỉnh thoảng có Handler của Cộng hòa lảm nhảm qua Cộng hưởng Tri giác và vô tuyến rồi. Họ không chỉ phớt lờ lời lẽ của một con Linh vật xa lạ; ngay từ đầu họ chẳng thèm để lọt tai lấy một chữ."
-    },
-    {
       "type": "paragraph",
       "text": "Cô bé đang ngồi bên trong một trong những khoang điều khiển chân của Trauerschwan, ẩn sau đội hình Reginleif. Nhóm của Lena vẫn đang trên đường tháo chạy, còn những người thay thế tạm thời là các chỉ huy phân đội đều đang giữa tâm bão giao tranh. Dẫu chỉ là Linh vật không có thực quyền, ít nhất cô bé cũng phải thay mặt họ nói một lời cảm ơn."
     },
@@ -1055,7 +1011,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Dẫu đã hét hết hơi không chút kiêng nể, giọng Frederica suy cho cùng vẫn là giọng một cô bé mới chớm tuổi thiếu niên. Ấy thế mà vẫn thừa sức khiến Svenja giật bắn mình co rúm lại, tiếng rên rỉ lọt rõ qua vô tuyến. Khi Frederica khẽ nhướng mày, đầu dây bên kia lập tức chuyển sang giọng Gilwiese."
+      "text": "Dẫu đã hét hết hơi không chút kiêng nể, giọng Frederica xét cho cùng vẫn là giọng một cô bé mới chớm tuổi thiếu niên. Ấy thế mà vẫn thừa sức khiến Svenja giật bắn mình co rúm lại, tiếng rên rỉ lọt rõ qua vô tuyến. Khi Frederica khẽ nhướng mày, đầu dây bên kia lập tức chuyển sang giọng Gilwiese."
     },
     {
       "type": "radio",
@@ -1067,7 +1023,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Suy cho cùng, các Eighty-Six vốn đã quen với cảnh đám Handler của Cộng hòa thỉnh thoảng lải nhải vô nghĩa qua Cộng hưởng Tri giác và vô tuyến. Họ chẳng thèm bỏ ngoài tai lời một con Linh vật xa lạ; ngay từ đầu họ vốn chẳng buồn nghe ả nói gì."
+      "text": "Dẫu sao các Eighty-Six vốn cũng quen với cảnh đám Handler của Cộng hòa thỉnh thoảng lải nhải vô nghĩa qua Cộng hưởng Tri giác và vô tuyến. Họ chẳng thèm bỏ ngoài tai lời một con Linh vật xa lạ; ngay từ đầu họ vốn chẳng buồn nghe ả nói gì."
     },
     {
       "type": "paragraph",
@@ -1151,7 +1107,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Nhưng suy cho cùng, nó vẫn chỉ là một cỗ máy. Phải có ai đó ở Liên bang đeo Thiết bị RAID cài sẵn tần số liên lạc với Sư đoàn Thiết giáp số 1, và người đó phải đang bật máy đúng ngay lúc này. Mà kể cả Gilwiese và Svenja có báo được cho ai đó ở Liên bang, quân tiếp viện cũng chẳng thể tới kịp."
+      "text": "Nhưng rốt cuộc nó vẫn chỉ là một cỗ máy. Phải có ai đó ở Liên bang đeo Thiết bị RAID cài sẵn tần số liên lạc với Sư đoàn Thiết giáp số 1, và người đó phải đang bật máy đúng ngay lúc này. Mà kể cả Gilwiese và Svenja có báo được cho ai đó ở Liên bang, quân tiếp viện cũng chẳng thể tới kịp."
     },
     {
       "type": "paragraph",
@@ -1163,7 +1119,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Chẳng ai bận tâm nếu một đơn vị toàn dân thường bị xóa sổ. Suy cho cùng, Trung đoàn Myrmecoleo cũng chỉ là quân tốt thí mạng, đối với cả Liên bang lẫn chính chủ nhân của họ. Sự mất mát của họ sẽ chẳng khiến ai day dứt lâu dài."
+      "text": "Chẳng ai bận tâm nếu một đơn vị toàn dân thường bị xóa sổ. Trung đoàn Myrmecoleo rốt cuộc cũng chỉ là quân tốt thí mạng, đối với cả Liên bang lẫn chính chủ nhân của họ. Sự mất mát của họ sẽ chẳng khiến ai day dứt lâu dài."
     },
     {
       "type": "dialogue",
@@ -1199,7 +1155,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Đó chính là điểm cấn nhất trong đầu Lena. Suy cho cùng, con Halcyon mới chỉ bị buộc phải bất động tạm thời do quá nhiệt. Nó là khẩu đại pháo đáng sợ đang kề sát ngay thánh đường của Thánh Quốc; tiêu diệt nó lẽ ra phải là ưu tiên hàng đầu. Không chỉ vẫn còn nguyên vẹn ngoài kia, quân đội của họ hiện vẫn đang kẹt cứng trong cuộc giao tranh với tuyến đầu của Legion."
+      "text": "Đó chính là điểm cấn nhất trong đầu Lena. Bởi con Halcyon mới chỉ bị buộc phải bất động tạm thời do quá nhiệt. Nó là khẩu đại pháo đáng sợ đang kề sát ngay thánh đường của Thánh Quốc; tiêu diệt nó lẽ ra phải là ưu tiên hàng đầu. Không chỉ vẫn còn nguyên vẹn ngoài kia, quân đội của họ hiện vẫn đang kẹt cứng trong cuộc giao tranh với tuyến đầu của Legion."
     },
     {
       "type": "paragraph",
@@ -1423,7 +1379,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "paragraph",
-      "text": "Cùng một mối nghi hoặc, bức bối và phẫn nộ ấy vốn vẫn âm ỉ trong lòng từng người Eighty-Six, và lời của Mitsuda đã khơi bùng nó dậy. Suy cho cùng, họ có nghĩa vụ phải chiến đấu vì những kẻ như thế này không? Hay ít nhất, có đáng chiến đấu vì hạng người này nữa không? Chỉ vì chiến đấu đến chết là bản chất của họ, chỉ vì họ tự hào về điều đó, đâu có nghĩa họ phải ngoan ngoãn cúi đầu nghe sai bảo. Khi có kẻ lừa lọc, chĩa súng vào họ rồi đòi họ đánh thuê cho chúng, họ hoàn toàn có quyền từ chối."
+      "text": "Cùng một mối nghi hoặc, bức bối và phẫn nộ ấy vốn vẫn âm ỉ trong lòng từng người Eighty-Six, và lời của Mitsuda đã khơi bùng nó dậy. Dẫu sao thì, họ có nghĩa vụ phải chiến đấu vì những kẻ như thế này không? Hay ít nhất, có đáng chiến đấu vì hạng người này nữa không? Chỉ vì chiến đấu đến chết là bản chất của họ, chỉ vì họ tự hào về điều đó, đâu có nghĩa họ phải ngoan ngoãn cúi đầu nghe sai bảo. Khi có kẻ lừa lọc, chĩa súng vào họ rồi đòi họ đánh thuê cho chúng, họ hoàn toàn có quyền từ chối."
     },
     {
       "type": "paragraph",
@@ -1783,7 +1739,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Định mệnh đã xô đẩy các Eighty-Six! Suy cho cùng, chẳng phải họ bị chính mẫu quốc Cộng hòa ruồng bỏ, bị ép phải sống trên chiến trường hay sao? Nếu chiến tranh đã tước đoạt mọi thứ của họ, nếu cả cuộc đời họ chẳng còn gì ngoài những vết sẹo của sự mất mát… thì họ không thể rũ bỏ định mệnh ấy được! Họ không thể *chữa lành* những vết sẹo đó!”"
+      "text": "“Định mệnh đã xô đẩy các Eighty-Six! Dẫu sao thì, chẳng phải họ bị chính mẫu quốc Cộng hòa ruồng bỏ, bị ép phải sống trên chiến trường hay sao? Nếu chiến tranh đã tước đoạt mọi thứ của họ, nếu cả cuộc đời họ chẳng còn gì ngoài những vết sẹo của sự mất mát… thì họ không thể rũ bỏ định mệnh ấy được! Họ không thể *chữa lành* những vết sẹo đó!”"
     },
     {
       "type": "paragraph",

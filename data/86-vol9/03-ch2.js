@@ -185,7 +185,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Tiên Tri là cách chúng tôi gọi những người được ban cho dị năng của tộc Heliodor, thưa Đại tá. Có thể miêu tả năng lực đó là khả năng cảm nhận trước các mối nguy hiểm đang tiến lại gần bản thân, thân quyến và đồng đội của mình. Không giống thuật thấu thị của tộc Pyrope hay khả năng tiên đoán tương lai của tộc Sapphira, họ không thể quan sát trực diện mối đe dọa một cách hữu hình, nhưng bù lại, bán kính phát hiện hiệu quả rộng lớn hơn rất nhiều. Các sĩ quan Tiên Tri thế hệ chúng tôi có thể cảm nhận được toàn bộ khu vực quanh các quốc gia thân hữu ở vùng cực tây.”"
+      "text": "“Tiên Tri là tên chúng tôi gọi những người được ban cho dị năng của tộc Heliodor, thưa Đại tá. Có thể miêu tả năng lực đó là khả năng cảm nhận trước các mối nguy hiểm đang tiến lại gần bản thân, thân quyến và đồng đội của mình. Không giống thuật thấu thị của tộc Pyrope hay khả năng tiên đoán tương lai của tộc Sapphira, họ không thể quan sát trực diện mối đe dọa một cách hữu hình, nhưng bù lại, bán kính phát hiện hiệu quả rộng lớn hơn rất nhiều. Các sĩ quan Tiên Tri thế hệ chúng tôi có thể cảm nhận được toàn bộ khu vực quanh các quốc gia thân hữu ở vùng cực tây.”"
     },
     {
       "type": "dialogue",
@@ -305,11 +305,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Rito vội liếc mắt sang đám binh sĩ. Những người lính Thánh Quốc đang đi lại bên ngoài nhà chứa đều trùm kín từ đầu đến chân trong bộ phi hành phục màu xám ngọc trai bọc kín toàn thân, lại còn đeo thêm mặt nạ và kính bảo hộ che khuất hoàn toàn gương mặt. Họ điều khiển những chiếc Feldreß mang hình thù kỳ lạ với cùng tông màu xám ngọc trai như quân phục."
+      "text": "Rito vội liếc mắt sang đám binh sĩ. Những người lính Thánh Quốc đang đi lại bên ngoài nhà chứa đều trùm kín từ đầu đến chân trong bộ đồ điều khiển màu xám ngọc trai bọc kín toàn thân, lại còn đeo thêm mặt nạ và kính bảo hộ che khuất hoàn toàn gương mặt. Họ điều khiển những chiếc Feldreß mang hình thù kỳ lạ với cùng tông màu xám ngọc trai như quân phục."
     },
     {
       "type": "narration",
-      "text": "Khung cảnh ấy trông chẳng khác nào một hàng chiến mã lộng lẫy, được cưỡi bởi những kỵ sĩ không mặt giữa cơn mưa tuyết tro tàn."
+      "text": "Khung cảnh ấy trông chẳng khác nào một hàng chiến mã lộng lẫy, chở theo những kỵ sĩ không mặt giữa cơn mưa tuyết tro tàn."
     },
     {
       "type": "radio",
@@ -597,7 +597,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nói một cách đơn giản nhất, đó là một cô bé *đỏ rực từ đầu tới chân*."
+      "text": "Nói ngắn gọn thì đó là một cô bé *đỏ rực từ đầu tới chân*."
     },
     {
       "type": "narration",
@@ -613,7 +613,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Á…!” Cô bé Linh vật thốt lên đầy sửng sốt một cách chân thật đến bất ngờ."
+      "text": "“Á…!” Cô bé Linh vật thốt lên đầy sửng sốt, ngây ngô hết chỗ nói đến bất ngờ."
     },
     {
       "type": "narration",
@@ -671,7 +671,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lớp sơn của nó không phải màu thép xám của Liên bang, mà là một sắc đỏ chu sa chói lọi."
+      "text": "Lớp sơn của nó không phải màu xanh thép của Liên bang, mà là một sắc đỏ chu sa chói lọi."
     },
     {
       "type": "narration",
@@ -739,7 +739,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Xét cho cùng thì họ là những đồng đội đã cùng nhau sống sót qua chiến trường Khu Tám Mươi Sáu mà.” Lena mỉm cười đáp, giọng thoáng chút tự hào. “Nhưng về câu hỏi của em… Chị xin lỗi, chị là sĩ quan của Cộng hòa nên không nắm rõ nội tình liên quan đến quân đội Liên bang.”"
+      "text": "“Xét cho cùng thì họ là những đồng đội đã cùng nhau sống sót qua chiến trường Khu 86 mà.” Lena mỉm cười đáp, giọng thoáng chút tự hào. “Nhưng về câu hỏi của em… Chị xin lỗi, chị là sĩ quan của Cộng hòa nên không nắm rõ nội tình liên quan đến quân đội Liên bang.”"
     },
     {
       "type": "narration",
@@ -827,7 +827,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Vì suy cho cùng họ khinh miệt tất cả mọi người bình đẳng như nhau, nên Bernholdt biết điều mà chẳng thèm chấp nhặt làm gì. May mắn là cô bé kia cũng chẳng có vẻ gì phật ý, trái lại còn lon ton chạy sang chỗ các Processor của phi đội Scythe để ban phước cho họ."
+      "text": "Vì xét tận cùng họ khinh miệt tất cả mọi người bình đẳng như nhau, nên Bernholdt biết điều mà chẳng thèm chấp nhặt làm gì. May mắn là cô bé kia cũng chẳng có vẻ gì phật ý, trái lại còn lon ton chạy sang chỗ các Processor của phi đội Scythe để ban phước cho họ."
     },
     {
       "type": "dialogue",
@@ -847,7 +847,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Viên sĩ quan dẫn đầu đoàn người đó toát lên chuẩn mực của một nữ kỵ sĩ quý tộc, mái tóc vàng óng tết gọn gàng. Đám sĩ quan nam trẻ tuổi bước theo sau cô ta đều chải tóc bóng mượt, móng tay cắt tỉa tỉ mỉ, khoác trên mình bộ phi hành phục vừa vặn ôm sát thân hình."
+      "text": "Viên sĩ quan dẫn đầu đoàn người đó toát lên chuẩn mực của một nữ kỵ sĩ quý tộc, mái tóc vàng óng tết gọn gàng. Đám sĩ quan nam trẻ tuổi bước theo sau cô ta đều chải tóc bóng mượt, móng tay cắt tỉa tỉ mỉ, khoác trên mình bộ đồ điều khiển vừa vặn ôm sát thân hình."
     },
     {
       "type": "narration",
@@ -899,7 +899,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Quyết định chuyện này chẳng liên quan gì đến mình, Raiden chui tọt vào buồng lái chiếc Wehrwolf ngồi yên vị, bỏ mặc Shin kẹt cứng giữa làn đạn đấu khẩu của hai cô bé. Nói chính xác hơn là Frederica đã túm chặt lấy tay áo bộ phi hành phục của cậu, cắt đứt mọi đường tẩu thoát."
+      "text": "Quyết định chuyện này chẳng liên quan gì đến mình, Raiden chui tọt vào buồng lái chiếc Wehrwolf ngồi yên vị, bỏ mặc Shin kẹt cứng giữa làn đạn đấu khẩu của hai cô bé. Nói chính xác hơn là Frederica đã túm chặt lấy tay áo bộ đồ điều khiển của cậu, cắt đứt mọi đường tẩu thoát."
     },
     {
       "type": "dialogue",
@@ -943,7 +943,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Người đàn ông ấy sở hữu vóc dáng mảnh khảnh cùng những đường nét thanh tú đặc trưng của tầng lớp quý tộc Đế quốc xưa. Bộ phi hành phục bọc giáp của anh ta có thiết kế giống hệt quân phục tiêu chuẩn của Liên bang, nhưng được phối thêm sắc đỏ chu sa. Huy hiệu đơn vị trên ngực anh ta mang hình một con quái vật kỳ dị lai giữa sư tử và kiến khổng lồ."
+      "text": "Người đàn ông ấy sở hữu vóc dáng mảnh khảnh cùng những đường nét thanh tú đặc trưng của tầng lớp quý tộc Đế quốc xưa. Bộ đồ điều khiển bọc giáp của anh ta có thiết kế giống hệt quân phục tiêu chuẩn của Liên bang, nhưng được phối thêm sắc đỏ chu sa. Huy hiệu đơn vị trên ngực anh ta mang hình một con quái vật kỳ dị lai giữa sư tử và kiến khổng lồ."
     },
     {
       "type": "narration",
@@ -1075,7 +1075,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nó đã cướp mất gia đình cậu, cướp mất biết bao huynh đệ tỷ muội vào sinh ra tử cùng cậu. Khu Tám Mươi Sáu đã tước đoạt tương lai lẫn tự do của cậu. Đó là một thảm họa tàn khốc thuần túy. Cũng giống như vòng xoáy bạo lực bằng sắt thép vừa chém lìa một phần cánh tay của Theo, cắt phăng luôn cả một phần tương lai của cậu bạn ấy."
+      "text": "Nó đã cướp mất gia đình cậu, cướp mất biết bao huynh đệ tỷ muội vào sinh ra tử cùng cậu. Khu 86 đã tước đoạt tương lai lẫn tự do của cậu. Đó là một thảm họa tàn khốc thuần túy. Cũng giống như vòng xoáy bạo lực bằng sắt thép vừa chém lìa một phần cánh tay của Theo, cắt phăng luôn cả một phần tương lai của cậu bạn ấy."
     },
     {
       "type": "dialogue",
@@ -1111,7 +1111,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Khi Gilwiese nói những lời ấy với vẻ mặt nghiêm trang, Svenja bèn kéo nhẹ tay áo bộ phi hành phục màu đỏ chu sa của gã mà phụng phịu."
+      "text": "Khi Gilwiese nói những lời ấy với vẻ mặt nghiêm trang, Svenja bèn kéo nhẹ tay áo bộ đồ điều khiển màu đỏ chu sa của gã mà phụng phịu."
     },
     {
       "type": "dialogue",
@@ -1143,7 +1143,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lữ đoàn Biệt kích. Những Eighty-Six đã cùng nhau sống và chết trên chiến trường Khu Tám Mươi Sáu. Ngẫm nghĩ một thoáng, Shin gật đầu. Ở khía cạnh đó, Gilwiese nói đúng. Trung đoàn Myrmecoleo và các Eighty-Six có nét tương đồng trong mối quan hệ ấy. Họ không ràng buộc bởi huyết thống, mà trở thành huynh đệ nhờ cùng lấy một chiến trường làm nhà và lấy chung một niềm kiêu hãnh làm sợi dây gắn kết."
+      "text": "Lữ đoàn Biệt kích. Những Eighty-Six đã cùng nhau sống và chết trên chiến trường Khu 86. Ngẫm nghĩ một thoáng, Shin gật đầu. Ở khía cạnh đó, Gilwiese nói đúng. Trung đoàn Myrmecoleo và các Eighty-Six có nét tương đồng trong mối quan hệ ấy. Họ không ràng buộc bởi huyết thống, mà trở thành huynh đệ nhờ cùng lấy một chiến trường làm nhà và lấy chung một niềm kiêu hãnh làm sợi dây gắn kết."
     },
     {
       "type": "dialogue",
@@ -1203,7 +1203,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một nhóm người mặc phi hành phục màu đỏ chu sa tiến lại gần, tiếng ủng quân đội nện vang trên sàn. Nữ sĩ quan tóc vàng dẫn đầu, mang quân hàm đại úy, giơ tay chào điều lệnh trong khi liếc nhìn Shin và Frederica một cách khá lộ liễu."
+      "text": "Một nhóm người mặc đồ điều khiển màu đỏ chu sa tiến lại gần, tiếng ủng quân đội nện vang trên sàn. Nữ sĩ quan tóc vàng dẫn đầu, mang quân hàm đại úy, giơ tay chào điều lệnh trong khi liếc nhìn Shin và Frederica một cách khá lộ liễu."
     },
     {
       "type": "dialogue",
@@ -1523,7 +1523,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Suy cho cùng, nó là một mẫu thử nghiệm được lôi thẳng từ phòng thí nghiệm ra. Nó không được thiết kế cho thực chiến và được che chắn bằng những tấm giáp chống bụi trông như vừa bị gắn vội lên. Cặp chân của nó cứ như một đống linh kiện ngẫu nhiên ghép bừa lại với nhau, mỗi mảnh một lớp sơn và độ phai màu khác biệt. Buồng điều khiển cho hai chân đặt bất đối xứng ở cả hai bên, như thể phô bày việc chúng được chế tạo chắp vá sau khi hoàn thiện thân chính. Hàng tá dây cáp thòng lòng rủ ra từ đó như những mạch máu, bò ngược lên rồi nối thẳng vào Gunslinger."
+      "text": "Dẫu sao thì, nó là một mẫu thử nghiệm được lôi thẳng từ phòng thí nghiệm ra. Nó không được thiết kế cho thực chiến và được che chắn bằng những tấm giáp chống bụi trông như vừa bị gắn vội lên. Cặp chân của nó cứ như một đống linh kiện ngẫu nhiên ghép bừa lại với nhau, mỗi mảnh một lớp sơn và độ phai màu khác biệt. Buồng điều khiển cho hai chân đặt bất đối xứng ở cả hai bên, như thể phô bày việc chúng được chế tạo chắp vá sau khi hoàn thiện thân chính. Hàng tá dây cáp thòng lòng rủ ra từ đó như những mạch máu, bò ngược lên rồi nối thẳng vào Gunslinger."
     },
     {
       "type": "narration",
@@ -1591,7 +1591,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Tảng băng trôi ấy chính là nỗi bất an của cô. Thực lòng mà nói, cô đang lo lắng đến tột độ. Suy cho cùng, cậu tin tưởng cô đến mức đặt cả trọng trách nặng nề này lên đôi vai cô. Cậu tin rằng cô đủ giỏi. Dù có chuyện gì xảy ra, cô cũng không thể làm cậu thất vọng."
+      "text": "Tảng băng trôi ấy chính là nỗi bất an của cô. Thực lòng mà nói, cô đang lo lắng đến tột độ. Dẫu sao thì, cậu tin tưởng cô đến mức đặt cả trọng trách nặng nề này lên đôi vai cô. Cậu tin rằng cô đủ giỏi. Dù có chuyện gì xảy ra, cô cũng không thể làm cậu thất vọng."
     },
     {
       "type": "narration",
@@ -1611,7 +1611,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nói theo một cách nào đó, đó là tất cả những gì cô có. Ngoài lòng tự tôn và kỹ năng tôi luyện để được ở bên cạnh cậu, cô chẳng còn gì khác."
+      "text": "Nói thẳng ra, đó là tất cả những gì cô có. Ngoài lòng tự tôn và kỹ năng tôi luyện để được ở bên cạnh cậu, cô chẳng còn gì khác."
     },
     {
       "type": "dialogue",
@@ -1723,7 +1723,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Giờ hỏi câu này có hơi muộn màng, nhưng anh được điều động tới Lữ đoàn Biệt kích với tư cách là huấn luyện viên, đúng không, Đại úy Olivia?”"
+      "text": "“Giờ hỏi câu này có hơi muộn màng, nhưng anh được điều động tới Lữ đoàn Biệt kích trên danh nghĩa huấn luyện viên, đúng không, Đại úy Olivia?”"
     },
     {
       "type": "narration",

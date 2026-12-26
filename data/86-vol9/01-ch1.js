@@ -229,7 +229,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“…Chắc thế cũng là một cách để ra đi.”"
+      "text": "“…Chắc thế cũng là một lối thoát.”"
     },
     {
       "type": "narration",
@@ -293,7 +293,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Lena lén liếc nhìn Shiden. Con mắt trái nhợt nhạt như tuyết phủ trong bóng râm của cô ấy dường như bừng sáng giữa khoảng tối mờ ảo. Ánh mắt ấy nhìn lại Lena khi Shiden khẽ gật đầu dứt khoát."
+      "text": "Lena lén liếc nhìn Shiden. Con mắt trái nhợt nhạt như tuyết phủ trong bóng râm của cô bạn dường như bừng sáng giữa khoảng tối mờ ảo. Ánh mắt ấy nhìn lại Lena khi Shiden khẽ gật đầu dứt khoát."
     },
     {
       "type": "narration",
@@ -1093,51 +1093,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Kurena theo phản xạ trừng mắt nhìn thẳng về phía trước, chạm phải ánh nhìn của một bóng người mặc bộ đồ bay màu thép hệt như mình. Một cô gái Eighty-Six, một trong các trung đội trưởng thuộc phi đội Brísingamen của Shiden và Shana. Mika."
-    },
-    {
-      "type": "dialogue",
-      "text": "“Nhà ăn trên tàu ghi sổ hết những ai tới ăn lẫn *những ai không tới*. Cả đám đầu bếp đang cuống hết cả lên vì có một cô nàng mãi chẳng thấy ló mặt ra đấy.”"
-    },
-    {
-      "type": "narration",
-      "text": "Mika dúi một khay đồ ăn nguội ngắt về phía Kurena, nhưng Kurena cộc cằn ngoảnh mặt đi. Chân mày Mika khẽ giật."
-    },
-    {
-      "type": "dialogue",
-      "text": "“Với lại—tôi biết thừa cô đang cố tình lờ tịt sự thật này—tàu cập bến từ đời nào rồi. Thương binh được chuyển đi hết cả, giờ người ta cần khiêng lũ Juggernaut ra ngoài. Toàn bộ Processor đều đang chuẩn bị rời tàu, trừ những người nằm viện ở đây… Phải nói toẹt ra cô mới hiểu à? Cô cứ ngồi lì trong đấy ủ rũ là đang ngáng đường làm việc của họ đấy. Còn buổi báo cáo tổng kết nữa thì sao? Hai sĩ quan chỉ huy bên đội cô đều mất khả năng chiến đấu, Raiden phải đứng ra làm chỉ huy chiến dịch thay. Trong khi đó cô lại ngồi đây trốn việc dù chẳng bị thương tích gì.”"
-    },
-    {
-      "type": "narration",
-      "text": "Kurena trông thấy vài gương mặt quen thuộc trong tổ bảo trì đang đứng cách đó không xa nhìn sang phía họ. Cô nhận ra—có lẽ hơi muộn màng—rằng toàn bộ Juggernaut khác của phi đội Spearhead đều đã được chuyển khỏi tàu hết rồi. Hẳn họ đã chừa lại chiếc của cô sau cùng vì nể tình cho cô."
-    },
-    {
-      "type": "narration",
-      "text": "Và đúng như lời Mika nói, Shin đang bất tỉnh, Raiden phải thay cậu gánh vác công việc, còn Theo… vừa được vớt lên là đã phải đưa thẳng vào phòng mổ. Cả ba người họ đều vắng mặt mà Kurena lại cứ cố thủ trong buồng lái, thành ra những sĩ quan cấp cao nhất còn lại để lo liệu buổi báo cáo tổng kết chỉ có Anju và trung đội trưởng Trung đội 4. Cô thừa sức tưởng tượng cảnh đó chật vật đến mức nào."
-    },
-    {
-      "type": "narration",
-      "text": "Cô trừng mắt nhìn Mika, cố rũ bỏ cảm giác tội lỗi. Như muốn bảo đối phương thôi ngay cái giọng nói lý lẽ ấy đi."
-    },
-    {
-      "type": "dialogue",
-      "text": "“…Nói luôn đi. Chuyện này đâu phải vì tôi gây phiền phức cho người khác; cô chỉ ghét tôi thôi. Nói thẳng ra đi. Cái chết của Shana là lỗi tại tôi—đấy là điều cô *muốn* nói chứ gì?!”"
-    },
-    {
-      "type": "narration",
-      "text": "Mika bỗng vươn tay túm lấy cổ áo quân phục của Kurena, giật mạnh cô lại gần."
-    },
-    {
-      "type": "dialogue",
-      "text": "“Đấy là điều *cô* muốn tôi nói thì có,”"
-    },
-    {
-      "type": "narration",
-      "text": "Mika gằn giọng, mặt kề sát đến mức mũi hai người gần như chạm vào nhau."
-    },
-    {
-      "type": "narration",
-      "text": "Kurena theo phản xạ trừng mắt nhìn thẳng về phía trước, chạm mặt một bóng người mặc bộ đồ bay màu thép giống hệt mình. Một cô gái Eighty-Six, một trong các trung đội trưởng thuộc phi đội Brísingamen của Shiden và Shana. Mika."
+      "text": "Kurena theo phản xạ trừng mắt nhìn thẳng về phía trước, chạm mặt một bóng người mặc bộ đồ điều khiển màu xanh thép giống hệt mình. Một cô gái Eighty-Six, một trong các trung đội trưởng thuộc phi đội Brísingamen của Shiden và Shana. Mika."
     },
     {
       "type": "dialogue",
@@ -1149,11 +1105,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Với lại—tao biết thừa mày đang cố tình lờ đi—tàu cập cảng từ đời nào rồi. Thương binh cũng được chuyển đi hết cả, giờ người ta cần khiêng đám Juggernaut xuống tàu. Tất cả Xử Lý Viên đều đang chuẩn bị lên bờ, trừ những đứa phải nằm viện ở đây… Chẳng lẽ bắt tao phải nói toẹt ra à? Mày ngồi lì trong này ủ rũ chỉ tổ vướng chân người ta làm việc thôi. Còn buổi báo cáo tổng kết nữa thì sao? Hai chỉ huy của phi đội mày đều mất khả năng chiến đấu rồi, Raiden phải đứng ra làm chỉ huy tác chiến thay. Trong khi đó thì mày lại ngồi đây lười biếng trốn việc, dù trên người chẳng xước lấy một miếng.”"
+      "text": "“Với lại—tôi biết thừa cậu đang cố tình lờ đi—tàu cập cảng từ đời nào rồi. Thương binh cũng được chuyển đi hết cả, giờ người ta cần chuyển đám Juggernaut xuống tàu. Tất cả Processor đều đang chuẩn bị lên bờ, trừ những người phải nằm viện ở đây… Chẳng lẽ bắt tôi phải nói toẹt ra à? Cậu cứ ngồi lì trong này ủ rũ chỉ tổ vướng chân người ta làm việc thôi. Còn buổi báo cáo tổng kết nữa thì sao? Hai chỉ huy của phi đội cậu đều mất khả năng chiến đấu rồi, Raiden phải đứng ra làm chỉ huy tác chiến thay. Trong khi đó thì cậu lại ngồi đây trốn việc, dù trên người chẳng xước lấy một miếng.”"
     },
     {
       "type": "narration",
-      "text": "Kurena thoáng thấy vài gương mặt quen thuộc trong tổ bảo dưỡng đang đứng nhìn về phía mình từ đằng xa. Cô nhận ra—có lẽ hơi muộn màng—rằng tất cả các Juggernaut khác của phi đội Spearhead đều đã được chuyển khỏi tàu. Hẳn là họ đã để cỗ máy của cô lại cuối cùng vì muốn giữ ý cho cô."
+      "text": "Kurena thoáng thấy vài gương mặt quen thuộc trong tổ bảo trì đang đứng nhìn về phía mình từ đằng xa. Cô nhận ra—có lẽ hơi muộn màng—rằng tất cả các Juggernaut khác của phi đội Spearhead đều đã được chuyển khỏi tàu. Hẳn là họ đã để cỗ máy của cô lại cuối cùng vì muốn giữ ý cho cô."
     },
     {
       "type": "narration",
@@ -1165,7 +1121,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“…Thì cứ nói thẳng ra đi. Chẳng phải tại tao làm phiền mọi người đâu, chỉ là mày ghét tao thôi chứ gì. Nói đi. Cái chết của Shana là lỗi tại tao—đó là điều mày muốn nói, đúng không?!”"
+      "text": "“…Thì cứ nói thẳng ra đi. Chẳng phải tại tôi làm phiền mọi người đâu, chỉ là cậu ghét tôi thôi chứ gì. Nói đi. Cái chết của Shana là lỗi tại tôi—đó là điều cậu muốn nói, đúng không?!”"
     },
     {
       "type": "narration",
@@ -1173,15 +1129,15 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Đấy là điều mày muốn tao nói thì có,” Mika gằn giọng, mặt kề sát đến mức mũi hai người suýt chạm nhau, đôi đồng tử vàng trong cặp mắt xanh Aventura ánh lên tia giận dữ lạnh băng. “Nhưng đừng hòng tao chiều theo cái trò đó của mày… Shana chết vì cậu ấy đã chiến đấu. Cậu ấy tự mình lựa chọn chiến đấu đến hơi thở cuối cùng. Và mày… không có tư cách gánh lấy trách nhiệm cho chuyện đó.”"
+      "text": "“Đấy là điều cậu muốn tôi nói thì có,” Mika gằn giọng, mặt kề sát đến mức mũi hai người suýt chạm nhau, đôi đồng tử vàng trong cặp mắt xanh Aventura ánh lên tia giận dữ lạnh băng. “Nhưng đừng hòng tôi chiều theo cái trò đó của cậu… Shana chết vì cậu ấy đã chiến đấu. Cậu ấy tự mình lựa chọn chiến đấu đến hơi thở cuối cùng. Và cậu… không có tư cách gánh lấy trách nhiệm cho chuyện đó.”"
     },
     {
       "type": "thought",
-      "text": "Mày chỉ đang tự đổ hết tội lỗi lên đầu để mà tự thương hại bản thân thôi… Để người khác trút giận lên mình chỉ là cách trốn tránh dễ dãi. Tao tuyệt đối không để chuyện đó xảy ra đâu."
+      "text": "Cậu chỉ đang tự đổ hết tội lỗi lên đầu để tự thương hại bản thân thôi… Để người khác trút giận lên mình chỉ là cách trốn tránh dễ dãi. Tôi tuyệt đối không để chuyện đó xảy ra đâu."
     },
     {
       "type": "dialogue",
-      "text": "“Không phải mày. Không phải cái đứa giữa lúc tác chiến còn chẳng bóp nổi cò chỉ vì lo lắng cho Shin mất tích hay Theo bị thương. Không phải mày…! Mày bị làm sao thế hả?! Shin vẫn sống, Theo cũng vẫn sống, đồ khốn! Bọn mày thế là còn nhẹ chán rồi! Bên tao mất Shana, Alto, Sanna, Hani, cả Meryo nữa! Không một ai trong số họ quay về nữa đâu! Nhưng bọn mình vẫn còn sống, nên bây giờ không phải lúc để mày ngồi bó gối tự kỷ ở đây!”"
+      "text": "“Không phải cậu. Không phải cái người giữa lúc tác chiến còn chẳng bóp nổi cò chỉ vì lo lắng cho Shin mất tích hay Theo bị thương. Không phải cậu…! Cậu bị làm sao thế hả?! Shin vẫn sống, Theo cũng vẫn sống, chết tiệt chứ! Bên cậu thế là còn nhẹ chán rồi! Bên tôi mất Shana, Alto, Sanna, Hani, cả Meryo nữa! Không một ai trong số họ quay về nữa đâu! Nhưng chúng ta vẫn còn sống, nên bây giờ không phải lúc để cậu ngồi bó gối tự dằn vặt ở đây!”"
     },
     {
       "type": "narration",
@@ -1193,7 +1149,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Mày gọi thế là ‘nhẹ chán’ à?! Thế thì tốt đẹp hơn chỗ nào chứ?!”"
+      "text": "“Cậu gọi thế là ‘nhẹ chán’ à?! Thế thì tốt đẹp hơn chỗ nào chứ?!”"
     },
     {
       "type": "thought",
@@ -1221,7 +1177,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Làm sao mà tao bình tĩnh cho nổi…?”"
+      "text": "“Làm sao mà tôi bình tĩnh cho nổi…?”"
     },
     {
       "type": "narration",
@@ -1229,9 +1185,9 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "image",
-      "src": "images/86-vol9/ch1_lena_kurena.jpg",
-      "caption": "Lena và Kurena đối diện nhau giữa những nỗi niềm riêng",
-      "alt": "Minh họa Chương 1: Lena và Kurena"
+      "src": "images/86-vol9/ch1_mika_kurena.jpg",
+      "caption": "Mika túm cổ áo Kurena trong cơn giận dữ",
+      "alt": "Minh họa Chương 1: Mika và Kurena"
     },
     {
       "type": "dialogue",
@@ -1267,7 +1223,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Giống như những ngày xưa ở Khu Tám Mươi Sáu, mỗi khi Kurena bị nhấn chìm trong cơn giận dữ và uất hận đối với lũ lợn trắng. Cậu luôn ở ngay bên cạnh, lặng lẽ xoa dịu cô bằng giọng nói điềm tĩnh, thanh thản ấy."
+      "text": "Giống như những ngày xưa ở Khu 86, mỗi khi Kurena bị nhấn chìm trong cơn giận dữ và uất hận đối với lũ lợn trắng. Cậu luôn ở ngay bên cạnh, lặng lẽ xoa dịu cô bằng giọng nói điềm tĩnh, thanh thản ấy."
     },
     {
       "type": "narration",
@@ -1299,7 +1255,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Sau khi nhận báo cáo tình hình các Xử Lý Viên bị thương nặng như Theo và Yuuto, Lena quay lại tàu Stella Maris để thăm thương binh. Cô bước dọc theo hành lang chật hẹp của siêu hàng không mẫu hạm. Ngay khi sắp rẽ vào khu y tế, cô suýt va phải Kurena đang lao vụt ra ngoài và vội vã né tránh mình."
+      "text": "Sau khi nhận báo cáo tình hình các Processor bị thương nặng như Theo và Yuuto, Lena quay lại tàu Stella Maris để thăm thương binh. Cô bước dọc theo hành lang chật hẹp của siêu hàng không mẫu hạm. Ngay khi sắp rẽ vào khu y tế, cô suýt va phải Kurena đang lao vụt ra ngoài và vội vã né tránh mình."
     },
     {
       "type": "narration",
@@ -1439,7 +1395,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nhẹ nhàng gãi đầu con mèo, cô bế nó lên tay. Nhiều năm trước, Daiya đã nhặt được nó ở Khu Tám Mươi Sáu. Hồi ấy nó mới chỉ là một con mèo con, vậy mà chẳng hiểu sao dù Daiya là người tìm thấy, nó lại cứ quấn lấy Shin không rời. Mỗi khi Shin nghỉ tay khỏi công việc thường nhật giữa những ngày chiến đấu với Legion, con mèo nhỏ lại ngồi vào chỗ quen thuộc bên cạnh cậu. Nó hay đưa chân vờn mấy trang sách Shin đang đọc, nhưng cậu chẳng bao giờ xua đuổi nó cả."
+      "text": "Nhẹ nhàng gãi đầu con mèo, cô bế nó lên tay. Nhiều năm trước, Daiya đã nhặt được nó ở Khu 86. Hồi ấy nó mới chỉ là một con mèo con, vậy mà chẳng hiểu sao dù Daiya là người tìm thấy, nó lại cứ quấn lấy Shin không rời. Mỗi khi Shin nghỉ tay khỏi công việc thường nhật giữa những ngày chiến đấu với Legion, con mèo nhỏ lại ngồi vào chỗ quen thuộc bên cạnh cậu. Nó hay đưa chân vờn mấy trang sách Shin đang đọc, nhưng cậu chẳng bao giờ xua đuổi nó cả."
     },
     {
       "type": "narration",
@@ -1459,7 +1415,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Phần lớn thời gian, Shin vẫn ngồi cùng Kurena và các thành viên Spearhead khác ở dãy ghế quen thuộc cuối phòng chờ, nhưng gần đây cậu bắt đầu lui tới phòng tự học của căn cứ nhiều hơn. Chẳng bao lâu sau, Raiden và Anju cũng làm theo. Rồi các Xử Lý Viên khác của Spearhead cũng thế."
+      "text": "Phần lớn thời gian, Shin vẫn ngồi cùng Kurena và các thành viên Spearhead khác ở dãy ghế quen thuộc cuối phòng chờ, nhưng gần đây cậu bắt đầu lui tới phòng tự học của căn cứ nhiều hơn. Chẳng bao lâu sau, Raiden và Anju cũng làm theo. Rồi các Processor khác của Spearhead cũng thế."
     },
     {
       "type": "dialogue",
@@ -1499,7 +1455,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Hoàn thành nhiệm vụ, đã đến lúc họ phải rời khỏi Liên minh Hạm Quốc. Nhưng ngay cả vào ngày khởi hành, bầu không khí giữa các Xử Lý Viên của Lữ đoàn Biệt kích vẫn ảm đạm nặng nề. Đúng là họ đã hoàn thành mục tiêu tác chiến ban đầu được giao khi mới đặt chân tới đây. Noctiluca đã chạy thoát, phải, nhưng đó là diễn biến nằm ngoài dự tính. Thành thử ra, việc đánh đuổi được nó đi vốn dĩ đã là một chiến công đáng khen ngợi rồi."
+      "text": "Hoàn thành nhiệm vụ, đã đến lúc họ phải rời khỏi Liên minh Hạm Quốc. Nhưng ngay cả vào ngày khởi hành, bầu không khí giữa các Processor của Lữ đoàn Biệt kích vẫn ảm đạm nặng nề. Đúng là họ đã hoàn thành mục tiêu tác chiến ban đầu được giao khi mới đặt chân tới đây. Noctiluca đã chạy thoát, phải, nhưng đó là diễn biến nằm ngoài dự tính. Thành thử ra, việc đánh đuổi được nó đi vốn dĩ đã là một chiến công đáng khen ngợi rồi."
     },
     {
       "type": "narration",
@@ -1547,11 +1503,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ngay cả hồi còn ở Khu Tám Mươi Sáu, Shin cũng thường xuyên bị thương mỗi khi bày ra mấy trò liều mạng trên chiến trường. Thế nên sau nhiều năm làm phó chỉ huy cho cậu, Raiden đã quen với việc phải xử lý đống giấy tờ thay cậu vì hoàn cảnh bắt buộc."
+      "text": "Ngay cả hồi còn ở Khu 86, Shin cũng thường xuyên bị thương mỗi khi bày ra mấy trò liều mạng trên chiến trường. Thế nên sau nhiều năm làm phó chỉ huy cho cậu, Raiden đã quen với việc phải xử lý đống giấy tờ thay cậu vì hoàn cảnh bắt buộc."
     },
     {
       "type": "narration",
-      "text": "Nhưng khác với Khu Tám Mươi Sáu, nơi họ chỉ bị coi như linh kiện dùng một lần, Liên bang lại xem họ là những người lính đáng trân trọng. Vì thế Raiden không được phép làm báo cáo qua loa cho có. Ngay cả khi một số sĩ quan tham mưu đã gánh bớt phần nào công việc, đống hồ sơ vẫn còn chất cao như núi."
+      "text": "Nhưng khác với Khu 86, nơi họ chỉ bị coi như linh kiện dùng một lần, Liên bang lại xem họ là những người lính đáng trân trọng. Vì thế Raiden không được phép làm báo cáo qua loa cho có. Ngay cả khi một số sĩ quan tham mưu đã gánh bớt phần nào công việc, đống hồ sơ vẫn còn chất cao như núi."
     },
     {
       "type": "narration",
@@ -1595,7 +1551,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Đối với cả cậu và Anju, cũng như Kurena hiện không có mặt ở đây… và dĩ nhiên cả Shin nữa. Cái chết của một người bạn vốn chẳng phải chuyện hiếm ở Khu Tám Mươi Sáu, và sự thật đó cũng chẳng thay đổi bao nhiêu kể từ khi họ sang Liên bang."
+      "text": "Đối với cả cậu và Anju, cũng như Kurena hiện không có mặt ở đây… và dĩ nhiên cả Shin nữa. Cái chết của một người bạn vốn chẳng phải chuyện hiếm ở Khu 86, và sự thật đó cũng chẳng thay đổi bao nhiêu kể từ khi họ sang Liên bang."
     },
     {
       "type": "narration",
@@ -1615,7 +1571,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Ngày hôm sau chiến dịch, thủy thủ đoàn của siêu hàng không mẫu hạm và người dân thị trấn đều mang hoa ra bờ biển để chia sẻ nỗi đau cùng các Xử Lý Viên—đến bên bờ của chính vùng biển đã nuốt chửng biết bao sinh mạng, và cả bàn tay của Theo."
+      "text": "Ngày hôm sau chiến dịch, thủy thủ đoàn của siêu hàng không mẫu hạm và người dân thị trấn đều mang hoa ra bờ biển để chia sẻ nỗi đau cùng các Processor—đến bên bờ của chính vùng biển đã nuốt chửng biết bao sinh mạng, và cả bàn tay của Theo."
     },
     {
       "type": "dialogue",
@@ -1807,7 +1763,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Cậu biết không, hồi trước… Lúc còn ở Khu Tám Mươi Sáu, trước khi tôi gặp cậu cơ, có một đứa cùng đội tôi bị thổi bay nguyên cả cánh tay giữa trận. Và tôi đã phải nhặt nó lên. Lẽ ra tôi phải nhớ cánh tay người nặng thế nào chứ, vì tôi từng phải nhặt một cái rồi mà… Thế mà tôi lại quên mất tiêu.”"
+      "text": "“Cậu biết không, hồi trước… Lúc còn ở Khu 86, trước khi tôi gặp cậu cơ, có một đứa cùng đội tôi bị thổi bay nguyên cả cánh tay giữa trận. Và tôi đã phải nhặt nó lên. Lẽ ra tôi phải nhớ cánh tay người nặng thế nào chứ, vì tôi từng phải nhặt một cái rồi mà… Thế mà tôi lại quên mất tiêu.”"
     },
     {
       "type": "narration",
@@ -1819,7 +1775,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Chế độ y tế ở Khu Tám Mươi Sáu chỉ có bấy nhiêu thôi. Sau cùng thì, Eighty-Six đâu có được coi là con người. Những vết thương nhẹ được băng bó cốt để ai còn quay lại chiến đấu được thì tiếp tục ra trận. Còn những kẻ bị thương nặng cần nằm viện điều trị thì mặc xác cho tự sinh tự diệt. Kể cả trong những trường hợp chỉ cần chữa trị tử tế là giữ được mạng sống. Cộng hòa ghét nhất là phải lãng phí tài nguyên để sửa chữa những món công cụ đã hỏng."
+      "text": "Chế độ y tế ở Khu 86 chỉ có bấy nhiêu thôi. Sau cùng thì, Eighty-Six đâu có được coi là con người. Những vết thương nhẹ được băng bó cốt để ai còn quay lại chiến đấu được thì tiếp tục ra trận. Còn những kẻ bị thương nặng cần nằm viện điều trị thì mặc xác cho tự sinh tự diệt. Kể cả trong những trường hợp chỉ cần chữa trị tử tế là giữ được mạng sống. Cộng hòa ghét nhất là phải lãng phí tài nguyên để sửa chữa những món công cụ đã hỏng."
     },
     {
       "type": "dialogue",
@@ -1827,11 +1783,11 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Một vết thương lẽ ra đã bị bỏ mặc cho chết. Một vết thương mà khi ở ngoài Khu Tám Mươi Sáu, đã được cứu chữa như một lẽ hiển nhiên."
+      "text": "Một vết thương lẽ ra đã bị bỏ mặc cho chết. Một vết thương mà khi ở ngoài Khu 86, đã được cứu chữa như một lẽ hiển nhiên."
     },
     {
       "type": "dialogue",
-      "text": "“Nhưng tôi không phải chết. Tôi đã được cứu, và cũng chẳng có ai bảo tôi tự kết liễu đời mình cả… Nơi này thực sự không phải Khu Tám Mươi Sáu nữa rồi. Tôi đã thực sự rời khỏi chiến trường đó rồi. Phải mất đến tận lúc này tôi mới ngộ ra, nhưng giờ thì… cảm giác thật lắm.”"
+      "text": "“Nhưng tôi không phải chết. Tôi đã được cứu, và cũng chẳng có ai bảo tôi tự kết liễu đời mình cả… Nơi này thực sự không phải Khu 86 nữa rồi. Tôi đã thực sự rời khỏi chiến trường đó rồi. Phải mất đến tận lúc này tôi mới ngộ ra, nhưng giờ thì… cảm giác thật lắm.”"
     },
     {
       "type": "narration",
@@ -2115,7 +2071,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Quay trở lại Khu Tám Mươi Sáu thêm một lần nữa để ngắm hoa nở rộ."
+      "text": "Quay trở lại Khu 86 thêm một lần nữa để ngắm hoa nở rộ."
     },
     {
       "type": "narration",
@@ -2143,7 +2099,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Nụ hôn của cô là lời thề ước dành cho Tử Thần. Nụ hôn của Nữ Hoàng Đẫm Máu, để mang tới một phép màu."
+      "text": "Nụ hôn của cô là lời thề ước dành cho Tử Thần. Nụ hôn của Nữ hoàng Đẫm Máu, để mang tới một phép màu."
     },
     {
       "type": "dialogue",

@@ -38,7 +38,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Chiến thuật của Legion vốn luôn lạnh lùng loại bỏ các đơn vị địch một cách máy móc, bắt đầu từ những mục tiêu có mức độ uy hiếp cao nhất. Nhưng những gì chúng đang làm lúc này lại là sự đảo lộn hoàn toàn phi lý đối với chính chiến thuật của mình."
+      "text": "Chiến thuật của Legion vốn luôn lạnh lùng triệt hạ từng đơn vị địch lạnh lùng như một cỗ máy, bắt đầu từ những mục tiêu có mức độ uy hiếp cao nhất. Nhưng những gì chúng đang làm lúc này lại là sự đảo lộn hoàn toàn phi lý đối với chính chiến thuật của mình."
     },
     {
       "type": "narration",
@@ -680,7 +680,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Suy cho cùng, nếu quân đội Liên bang vẫn cố thủ trong tường thành và kháng cự tử thủ, đám Shepherd sẽ không thể thỏa sức tận hưởng cuộc tàn sát thường dân Cộng hòa."
+      "text": "Bởi nếu quân đội Liên bang vẫn cố thủ trong tường thành và kháng cự tử thủ, đám Shepherd sẽ không thể thỏa sức tận hưởng cuộc tàn sát thường dân Cộng hòa."
     },
     {
       "type": "narration",

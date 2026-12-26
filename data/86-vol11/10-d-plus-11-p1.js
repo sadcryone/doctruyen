@@ -601,7 +601,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol11", {
     },
     {
       "type": "narration",
-      "text": "Ngay cả khi thực sự có bóng ma nào gọi tên Aldrecht, Shin cũng sẽ không giấu giếm. Suy cho cùng, chính Shin cũng đã lang thang suốt năm năm trời để tìm kiếm anh trai mình, người vẫn bị giam cầm nơi chiến trường. Vậy nên nếu Aldrecht thực sự bị gọi tên — nếu có một bóng ma gọi tên ông — sao Shin lại phải giấu?"
+      "text": "Ngay cả khi thực sự có bóng ma nào gọi tên Aldrecht, Shin cũng sẽ không giấu giếm. Vốn dĩ chính Shin cũng đã lang thang suốt năm năm trời để tìm kiếm anh trai mình, người vẫn bị giam cầm nơi chiến trường. Vậy nên nếu Aldrecht thực sự bị gọi tên — nếu có một bóng ma gọi tên ông — sao Shin lại phải giấu?"
     },
     {
       "type": "narration",

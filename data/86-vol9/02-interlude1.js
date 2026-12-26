@@ -17,7 +17,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Chẳng phải đã đến lúc cô nên nói chuyện với Nouzen giống hệt như cách cô nói với tôi rồi sao? Suy cho cùng, đó mới là bản chất thật của một cỗ máy Legion mà. Mới vài ngày trước cô còn cười đùa với cậu ta—và cậu ta vẫn chưa nhận ra việc đó khiến cô quá tải đến mức nào đâu…”"
+      "text": "“Chẳng phải đã đến lúc cô nên nói chuyện với Nouzen giống hệt như cách cô nói với tôi rồi sao? Dẫu sao thì đó mới là bản chất thật của một cỗ máy Legion mà. Mới vài ngày trước cô còn cười đùa với cậu ta—và cậu ta vẫn chưa nhận ra việc đó khiến cô quá tải đến mức nào đâu…”"
     },
     {
       "type": "telepathy",
@@ -77,7 +77,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "narration",
-      "text": "Legion là những cỗ máy giết chóc. Bộ xử lý trung tâm của một đơn vị suy cho cùng cũng chỉ là một linh kiện. Chẳng có lý do gì khiến việc thay mới nó khi cần lại không nằm trong phương án cả."
+      "text": "Legion là những cỗ máy giết chóc. Bộ xử lý trung tâm của một đơn vị rốt cuộc cũng chỉ là một linh kiện. Chẳng có lý do gì khiến việc thay mới nó khi cần lại không nằm trong phương án cả."
     },
     {
       "type": "dialogue",
@@ -245,7 +245,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol9", {
     },
     {
       "type": "dialogue",
-      "text": "“Đám Pyrope cũng có mưu đồ riêng, giống hệt phe ta thôi. Xét cho cùng, Sư đoàn Thiết giáp số 1 có Đại úy Nouzen. Cậu ta được Tổng thống lâm thời Ernst Zimmerman bảo trợ. Và quan trọng hơn cả, cậu ta mang họ Nouzen.”"
+      "text": "“Đám Pyrope cũng có mưu đồ riêng, giống hệt phe ta thôi. Dẫu sao Sư đoàn Thiết giáp số 1 có Đại úy Nouzen. Cậu ta được Tổng thống lâm thời Ernst Zimmerman bảo trợ. Và quan trọng hơn cả, cậu ta mang họ Nouzen.”"
     },
     {
       "type": "narration",

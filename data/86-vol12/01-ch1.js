@@ -1395,7 +1395,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "Vừa mở cửa, đập vào mắt Thoma là bộ quân phục màu thép quen thuộc của Liên bang, nhưng những người đứng trước thềm lại thuộc một lực lượng lạ lẫm. Trên băng tay của họ khắc hai chữ *MP*. Quân cảnh đến tận nhà riêng của Thoma vào ngày nghỉ để làm gì chứ?"
+      "text": "Vừa mở cửa, đập vào mắt Thoma là bộ quân phục màu xanh thép quen thuộc của Liên bang, nhưng những người đứng trước thềm lại thuộc một lực lượng lạ lẫm. Trên băng tay của họ khắc hai chữ *MP*. Quân cảnh đến tận nhà riêng của Thoma vào ngày nghỉ để làm gì chứ?"
     },
     {
       "type": "dialogue",

@@ -277,7 +277,7 @@ window.NOVEL_LIBRARY.registerChapter("86-vol12", {
     },
     {
       "type": "narration",
-      "text": "...và thấy mình đang nhìn thẳng vào nòng khẩu súng trường tấn công hạng nặng trên tay một người phụ nữ khoác bộ giáp toàn thân màu thép."
+      "text": "...và thấy mình đang nhìn thẳng vào nòng khẩu súng trường tấn công hạng nặng trên tay một người phụ nữ khoác bộ giáp toàn thân màu xanh thép."
     },
     {
       "type": "dialogue",
